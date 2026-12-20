@@ -1,0 +1,6576 @@
+{
+ "meta": {
+  "title": "文法確認問題（scripts/qsrc から scripts/make_questions.mjs で生成）",
+  "count": 329
+ },
+ "questions": [
+  {
+   "id": "Q01-01",
+   "grammarId": "G01",
+   "lesson": 1,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "（　）是学生。",
+   "promptJa": "彼女たちは学生です。",
+   "choices": [
+    "他们",
+    "我们",
+    "你们",
+    "她们"
+   ],
+   "answer": 3,
+   "explanation": "「彼女たち」は 她们（tāmen）。他们 は「彼ら」（1番）。",
+   "zh": "她们是学生。",
+   "py": "Tāmen shì xuésheng.",
+   "ja": "彼女たちは学生です。"
+  },
+  {
+   "id": "Q01-02",
+   "grammarId": "G01",
+   "lesson": 1,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "（　）是老师吗？",
+   "promptJa": "あなた（敬称）は先生ですか。",
+   "choices": [
+    "她",
+    "它",
+    "你们",
+    "您"
+   ],
+   "answer": 3,
+   "explanation": "您 nín は 你 の敬称（1番）。",
+   "zh": "您是老师吗？",
+   "py": "Nín shì lǎoshī ma?",
+   "ja": "あなた（敬称）は先生ですか。"
+  },
+  {
+   "id": "Q01-03",
+   "grammarId": "G01",
+   "lesson": 1,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "她们不是老师。",
+   "answer": true,
+   "explanation": "她 ＋ 们 で「彼女たち」（1番）。正しい文。",
+   "zh": "她们不是老师。",
+   "py": "Tāmen bú shì lǎoshī.",
+   "ja": "彼女たちは先生ではありません。"
+  },
+  {
+   "id": "Q01-04",
+   "grammarId": "G01",
+   "lesson": 1,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "私たちは中国人です。",
+   "tokens": [
+    "我们",
+    "是",
+    "中国人"
+   ],
+   "answers": [
+    [
+     "我们",
+     "是",
+     "中国人"
+    ]
+   ],
+   "explanation": "主語 我们（私たち）＋ 是 ＋ 中国人（1・2番）。",
+   "zh": "我们是中国人。",
+   "py": "Wǒmen shì Zhōngguórén.",
+   "ja": "私たちは中国人です。"
+  },
+  {
+   "id": "Q02-01",
+   "grammarId": "G02",
+   "lesson": 1,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "他（　）是老师。",
+   "promptJa": "彼は先生ではありません。",
+   "choices": [
+    "很",
+    "没",
+    "也",
+    "不"
+   ],
+   "answer": 3,
+   "explanation": "是 の否定は 不是（2番）。没是 とは言わない。不 は第4声の前で bú。",
+   "zh": "他不是老师。",
+   "py": "Tā bú shì lǎoshī.",
+   "ja": "彼は先生ではありません。"
+  },
+  {
+   "id": "Q02-02",
+   "grammarId": "G02",
+   "lesson": 1,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "否定文にしなさい。",
+   "prompt": "我是大学生。",
+   "choices": [
+    "我是不大学生。",
+    "我没是大学生。",
+    "我不大学生。",
+    "我不是大学生。"
+   ],
+   "answer": 3,
+   "explanation": "否定は 是 の前に 不（2番）。",
+   "zh": "我不是大学生。",
+   "py": "Wǒ bú shì dàxuéshēng.",
+   "ja": "私は大学生ではありません。"
+  },
+  {
+   "id": "Q02-03",
+   "grammarId": "G02",
+   "lesson": 1,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "他们没是中国人。",
+   "answer": false,
+   "explanation": "是 の否定は 不是。没是 とは言わない（2番）。正しくは 他们不是中国人。",
+   "zh": "他们不是中国人。",
+   "py": "Tāmen bú shì Zhōngguórén.",
+   "ja": "彼らは中国人ではありません。"
+  },
+  {
+   "id": "Q02-04",
+   "grammarId": "G02",
+   "lesson": 1,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "張さんは日本人ではありません。",
+   "tokens": [
+    "小张",
+    "不",
+    "是",
+    "日本人"
+   ],
+   "answers": [
+    [
+     "小张",
+     "不",
+     "是",
+     "日本人"
+    ]
+   ],
+   "explanation": "A ＋ 不是 ＋ B（2番）。",
+   "zh": "小张不是日本人。",
+   "py": "Xiǎo Zhāng bú shì Rìběnrén.",
+   "ja": "張さんは日本人ではありません。"
+  },
+  {
+   "id": "Q03-01",
+   "grammarId": "G03",
+   "lesson": 1,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "你是留学生（　）？",
+   "promptJa": "あなたは留学生ですか。",
+   "choices": [
+    "吗",
+    "的",
+    "吧",
+    "呢"
+   ],
+   "answer": 0,
+   "explanation": "「～か？」は文末に 吗（3番）。吧 は「～でしょう？」。",
+   "zh": "你是留学生吗？",
+   "py": "Nǐ shì liúxuéshēng ma?",
+   "ja": "あなたは留学生ですか。"
+  },
+  {
+   "id": "Q03-02",
+   "grammarId": "G03",
+   "lesson": 1,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "「吗」の疑問文にしなさい。",
+   "prompt": "他是老师。",
+   "choices": [
+    "他是老师吗？",
+    "吗他是老师？",
+    "他是吗老师？",
+    "他吗是老师？"
+   ],
+   "answer": 0,
+   "explanation": "文末に 吗 をつけるだけで疑問文になる（3番）。",
+   "zh": "他是老师吗？",
+   "py": "Tā shì lǎoshī ma?",
+   "ja": "彼は先生ですか。"
+  },
+  {
+   "id": "Q03-03",
+   "grammarId": "G03",
+   "lesson": 1,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "彼女は大学生ですか。",
+   "tokens": [
+    "她",
+    "是",
+    "大学生",
+    "吗"
+   ],
+   "answers": [
+    [
+     "她",
+     "是",
+     "大学生",
+     "吗"
+    ]
+   ],
+   "explanation": "文 ＋ 吗？（3番）。",
+   "zh": "她是大学生吗？",
+   "py": "Tā shì dàxuéshēng ma?",
+   "ja": "彼女は大学生ですか。"
+  },
+  {
+   "id": "Q03-04",
+   "grammarId": "G03",
+   "lesson": 1,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "你们是日本人吗？",
+   "answer": true,
+   "explanation": "文末に 吗 をつけた疑問文（3番）。正しい文。",
+   "zh": "你们是日本人吗？",
+   "py": "Nǐmen shì Rìběnrén ma?",
+   "ja": "あなたたちは日本人ですか。"
+  },
+  {
+   "id": "Q04-01",
+   "grammarId": "G04",
+   "lesson": 1,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "我（　）王。",
+   "promptJa": "私は王と申します（名字だけ）。",
+   "choices": [
+    "姓",
+    "贵姓",
+    "您",
+    "叫"
+   ],
+   "answer": 0,
+   "explanation": "名字だけを言うときは 姓、フルネームは 叫（4番）。",
+   "zh": "我姓王。",
+   "py": "Wǒ xìng Wáng.",
+   "ja": "私は王と申します（名字だけ）。"
+  },
+  {
+   "id": "Q04-02",
+   "grammarId": "G04",
+   "lesson": 1,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "我（　）伊藤明。",
+   "promptJa": "私は伊藤明と申します（フルネーム）。",
+   "choices": [
+    "您",
+    "姓",
+    "叫",
+    "贵姓"
+   ],
+   "answer": 2,
+   "explanation": "フルネームを言うときは 叫（4番）。姓 の後ろは名字だけ。",
+   "zh": "我叫伊藤明。",
+   "py": "Wǒ jiào Yīténg Míng.",
+   "ja": "私は伊藤明と申します（フルネーム）。"
+  },
+  {
+   "id": "Q04-03",
+   "grammarId": "G04",
+   "lesson": 1,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "我姓张文。",
+   "answer": false,
+   "explanation": "姓 の後ろは名字だけ。フルネームなら 叫（4番）。正しくは 我叫张文。",
+   "zh": "我叫张文。",
+   "py": "Wǒ jiào Zhāng Wén.",
+   "ja": "私は張文と申します。"
+  },
+  {
+   "id": "Q04-04",
+   "grammarId": "G04",
+   "lesson": 1,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "您（　）？",
+   "promptJa": "お名前（名字）は何とおっしゃいますか。",
+   "choices": [
+    "是",
+    "叫",
+    "贵姓",
+    "姓"
+   ],
+   "answer": 2,
+   "explanation": "丁寧に名字を尋ねるときは 您贵姓？（4番）。",
+   "zh": "您贵姓？",
+   "py": "Nín guìxìng?",
+   "ja": "お名前（名字）は何とおっしゃいますか。"
+  },
+  {
+   "id": "Q05-01",
+   "grammarId": "G05",
+   "lesson": 2,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "他（　）咖啡。",
+   "promptJa": "彼はコーヒーを飲みません。",
+   "choices": [
+    "不喝",
+    "没喝",
+    "喝不",
+    "不吃"
+   ],
+   "answer": 0,
+   "explanation": "習慣・意志の否定は 不＋動詞（5番）。没喝 は「飲まなかった」。",
+   "zh": "他不喝咖啡。",
+   "py": "Tā bù hē kāfēi.",
+   "ja": "彼はコーヒーを飲みません。"
+  },
+  {
+   "id": "Q05-02",
+   "grammarId": "G05",
+   "lesson": 2,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "私は中国の音楽を聞きます。",
+   "tokens": [
+    "我",
+    "听",
+    "中国",
+    "音乐"
+   ],
+   "answers": [
+    [
+     "我",
+     "听",
+     "中国",
+     "音乐"
+    ]
+   ],
+   "explanation": "主語 ＋ 動詞 ＋ 目的語（5番）。",
+   "zh": "我听中国音乐。",
+   "py": "Wǒ tīng Zhōngguó yīnyuè.",
+   "ja": "私は中国の音楽を聞きます。"
+  },
+  {
+   "id": "Q05-03",
+   "grammarId": "G05",
+   "lesson": 2,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "否定文にしなさい。",
+   "prompt": "我吃饺子。",
+   "choices": [
+    "我吃饺子不。",
+    "我不是吃饺子。",
+    "我不吃饺子。",
+    "我吃不饺子。"
+   ],
+   "answer": 2,
+   "explanation": "動詞の否定は 不 を動詞の前に置く（5番）。是 は入れない。",
+   "zh": "我不吃饺子。",
+   "py": "Wǒ bù chī jiǎozi.",
+   "ja": "私はギョーザを食べません。"
+  },
+  {
+   "id": "Q05-04",
+   "grammarId": "G05",
+   "lesson": 2,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "她看漫画不。",
+   "answer": false,
+   "explanation": "否定の 不 は動詞の前（5番）。正しくは 她不看漫画。",
+   "zh": "她不看漫画。",
+   "py": "Tā bú kàn mànhuà.",
+   "ja": "彼女は漫画を読みません。"
+  },
+  {
+   "id": "Q06-01",
+   "grammarId": "G06",
+   "lesson": 2,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "我吃（　）。",
+   "promptJa": "私はこれを食べます。",
+   "choices": [
+    "那",
+    "这个",
+    "这",
+    "哪个"
+   ],
+   "answer": 1,
+   "explanation": "「これ」が目的語のときは 这个（6番）。",
+   "zh": "我吃这个。",
+   "py": "Wǒ chī zhège.",
+   "ja": "私はこれを食べます。"
+  },
+  {
+   "id": "Q06-02",
+   "grammarId": "G06",
+   "lesson": 2,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "（　）是词典。",
+   "promptJa": "これは辞書です。",
+   "choices": [
+    "哪",
+    "这",
+    "谁",
+    "什么"
+   ],
+   "answer": 1,
+   "explanation": "主語の「これ」は 这（6番）。",
+   "zh": "这是词典。",
+   "py": "Zhè shì cídiǎn.",
+   "ja": "これは辞書です。"
+  },
+  {
+   "id": "Q06-03",
+   "grammarId": "G06",
+   "lesson": 2,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "我喜欢那。",
+   "answer": false,
+   "explanation": "「あれ」が目的語のときは 那个（6番）。正しくは 我喜欢那个。",
+   "zh": "我喜欢那个。",
+   "py": "Wǒ xǐhuan nàge.",
+   "ja": "私はあれが好きです。"
+  },
+  {
+   "id": "Q06-04",
+   "grammarId": "G06",
+   "lesson": 2,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "あれはホテルではありません。",
+   "tokens": [
+    "那",
+    "不",
+    "是",
+    "饭店"
+   ],
+   "answers": [
+    [
+     "那",
+     "不",
+     "是",
+     "饭店"
+    ]
+   ],
+   "explanation": "那（あれ）＋ 不是 ＋ 名詞（2・6番）。",
+   "zh": "那不是饭店。",
+   "py": "Nà bú shì fàndiàn.",
+   "ja": "あれはホテルではありません。"
+  },
+  {
+   "id": "Q07-01",
+   "grammarId": "G07",
+   "lesson": 2,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "你喝（　）？",
+   "promptJa": "あなたは何を飲みますか。",
+   "choices": [
+    "哪",
+    "吗",
+    "谁",
+    "什么"
+   ],
+   "answer": 3,
+   "explanation": "「何」は 什么。疑問詞は答えの位置に置く（7番）。",
+   "zh": "你喝什么？",
+   "py": "Nǐ hē shénme?",
+   "ja": "あなたは何を飲みますか。"
+  },
+  {
+   "id": "Q07-02",
+   "grammarId": "G07",
+   "lesson": 2,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "你吃什么吗？",
+   "answer": false,
+   "explanation": "疑問詞を使う疑問文には 吗 をつけない（7番）。正しくは 你吃什么？",
+   "zh": "你吃什么？",
+   "py": "Nǐ chī shénme?",
+   "ja": "あなたは何を食べますか。"
+  },
+  {
+   "id": "Q07-03",
+   "grammarId": "G07",
+   "lesson": 2,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "「啤酒」の部分をたずねる疑問文にしなさい。",
+   "prompt": "他喝啤酒。",
+   "choices": [
+    "他什么喝？",
+    "他喝什么吗？",
+    "他喝什么？",
+    "什么他喝？"
+   ],
+   "answer": 2,
+   "explanation": "答えの位置（啤酒）に 什么 を置く。吗 はつけない（7番）。",
+   "zh": "他喝什么？",
+   "py": "Tā hē shénme?",
+   "ja": "彼は何を飲みますか。"
+  },
+  {
+   "id": "Q07-04",
+   "grammarId": "G07",
+   "lesson": 2,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "彼は誰ですか。",
+   "tokens": [
+    "他",
+    "是",
+    "谁"
+   ],
+   "answers": [
+    [
+     "他",
+     "是",
+     "谁"
+    ]
+   ],
+   "explanation": "「誰」は 谁。語順は普通の文と同じ（7番）。",
+   "zh": "他是谁？",
+   "py": "Tā shì shéi?",
+   "ja": "彼は誰ですか。"
+  },
+  {
+   "id": "Q07-05",
+   "grammarId": "G07",
+   "lesson": 2,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "这是（　）词典？",
+   "promptJa": "これは何の辞書ですか。",
+   "choices": [
+    "什么",
+    "谁",
+    "吗",
+    "哪"
+   ],
+   "answer": 0,
+   "explanation": "什么 ＋ 名詞 で「何の～」（7番）。",
+   "zh": "这是什么词典？",
+   "py": "Zhè shì shénme cídiǎn?",
+   "ja": "これは何の辞書ですか。"
+  },
+  {
+   "id": "Q08-01",
+   "grammarId": "G08",
+   "lesson": 2,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "这是爸爸（　）眼镜。",
+   "promptJa": "これはお父さんのメガネです。",
+   "choices": [
+    "的",
+    "呢",
+    "吗",
+    "是"
+   ],
+   "answer": 0,
+   "explanation": "名詞 ＋ 的 ＋ 名詞 で「…の～」（8番）。",
+   "zh": "这是爸爸的眼镜。",
+   "py": "Zhè shì bàba de yǎnjìng.",
+   "ja": "これはお父さんのメガネです。"
+  },
+  {
+   "id": "Q08-02",
+   "grammarId": "G08",
+   "lesson": 2,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "那是小张手机。",
+   "answer": false,
+   "explanation": "「張さんの携帯電話」は 小张的手机。人称代名詞＋親族・所属機関 以外は 的 を省かない（8番）。",
+   "zh": "那是小张的手机。",
+   "py": "Nà shì Xiǎo Zhāng de shǒujī.",
+   "ja": "それは張さんの携帯電話です。"
+  },
+  {
+   "id": "Q08-03",
+   "grammarId": "G08",
+   "lesson": 2,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "これは誰の本ですか。",
+   "tokens": [
+    "这",
+    "是",
+    "谁",
+    "的",
+    "书"
+   ],
+   "answers": [
+    [
+     "这",
+     "是",
+     "谁",
+     "的",
+     "书"
+    ]
+   ],
+   "explanation": "谁的 ＋ 名詞 で「誰の～」（7・8番）。",
+   "zh": "这是谁的书？",
+   "py": "Zhè shì shéi de shū?",
+   "ja": "これは誰の本ですか。"
+  },
+  {
+   "id": "Q08-04",
+   "grammarId": "G08",
+   "lesson": 2,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "这是（　）。",
+   "promptJa": "これは私の母の携帯電話です。",
+   "choices": [
+    "我妈妈手机的",
+    "我妈妈的手机",
+    "手机我妈妈的",
+    "我的妈妈手机"
+   ],
+   "answer": 1,
+   "explanation": "我妈妈（親族）は 的 を省けるが、妈妈 と 手机 の間の 的 は必要（8番）。",
+   "zh": "这是我妈妈的手机。",
+   "py": "Zhè shì wǒ māma de shǒujī.",
+   "ja": "これは私の母の携帯電話です。"
+  },
+  {
+   "id": "Q09-01",
+   "grammarId": "G09",
+   "lesson": 3,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "他（　）忙。",
+   "promptJa": "彼は忙しくありません。",
+   "choices": [
+    "没",
+    "不是",
+    "没有",
+    "不"
+   ],
+   "answer": 3,
+   "explanation": "形容詞の否定は 不。很 はつけない（9番）。",
+   "zh": "他不忙。",
+   "py": "Tā bù máng.",
+   "ja": "彼は忙しくありません。"
+  },
+  {
+   "id": "Q09-02",
+   "grammarId": "G09",
+   "lesson": 3,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "他是忙。",
+   "answer": false,
+   "explanation": "形容詞述語文に 是 は使わない。肯定文はふつう 很 をつける（9番）。正しくは 他很忙。",
+   "zh": "他很忙。",
+   "py": "Tā hěn máng.",
+   "ja": "彼は忙しい。"
+  },
+  {
+   "id": "Q09-03",
+   "grammarId": "G09",
+   "lesson": 3,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "否定文にしなさい。",
+   "prompt": "我很累。",
+   "choices": [
+    "我不累。",
+    "我累不。",
+    "我没累。",
+    "我不是累。"
+   ],
+   "answer": 0,
+   "explanation": "形容詞の否定は 不＋形容詞。很 は取る（9番）。",
+   "zh": "我不累。",
+   "py": "Wǒ bú lèi.",
+   "ja": "私は疲れていません。"
+  },
+  {
+   "id": "Q09-04",
+   "grammarId": "G09",
+   "lesson": 3,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "今日は寒い。",
+   "tokens": [
+    "今天",
+    "很",
+    "冷"
+   ],
+   "answers": [
+    [
+     "今天",
+     "很",
+     "冷"
+    ]
+   ],
+   "explanation": "主語 ＋ 很 ＋ 形容詞（9番）。",
+   "zh": "今天很冷。",
+   "py": "Jīntiān hěn lěng.",
+   "ja": "今日は寒い。"
+  },
+  {
+   "id": "Q09-05",
+   "grammarId": "G09",
+   "lesson": 3,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "你忙（　）？",
+   "promptJa": "あなたは忙しいですか。",
+   "choices": [
+    "也",
+    "都",
+    "吗",
+    "很"
+   ],
+   "answer": 2,
+   "explanation": "形容詞 ＋ 吗？（9番）。疑問文では 很 をつけない。",
+   "zh": "你忙吗？",
+   "py": "Nǐ máng ma?",
+   "ja": "あなたは忙しいですか。"
+  },
+  {
+   "id": "Q10-01",
+   "grammarId": "G10",
+   "lesson": 3,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "我（　）时间。",
+   "promptJa": "私は時間がありません。",
+   "choices": [
+    "没是",
+    "没有",
+    "不是",
+    "不有"
+   ],
+   "answer": 1,
+   "explanation": "有 の否定は 没(有)。不有 とは言わない（10番）。",
+   "zh": "我没有时间。",
+   "py": "Wǒ méiyǒu shíjiān.",
+   "ja": "私は時間がありません。"
+  },
+  {
+   "id": "Q10-02",
+   "grammarId": "G10",
+   "lesson": 3,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "他不有汽车。",
+   "answer": false,
+   "explanation": "有 の否定は 没(有)（10番）。正しくは 他没有汽车。",
+   "zh": "他没有汽车。",
+   "py": "Tā méiyǒu qìchē.",
+   "ja": "彼は車を持っていません。"
+  },
+  {
+   "id": "Q10-03",
+   "grammarId": "G10",
+   "lesson": 3,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "否定文にしなさい。",
+   "prompt": "弟弟有钱。",
+   "choices": [
+    "弟弟不有钱。",
+    "弟弟不是钱。",
+    "弟弟有没钱。",
+    "弟弟没有钱。"
+   ],
+   "answer": 3,
+   "explanation": "有 の否定は 没有（10番）。",
+   "zh": "弟弟没有钱。",
+   "py": "Dìdi méiyǒu qián.",
+   "ja": "弟はお金を持っていません。"
+  },
+  {
+   "id": "Q10-04",
+   "grammarId": "G10",
+   "lesson": 3,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "夜、私は時間があります。",
+   "tokens": [
+    "晚上",
+    "我",
+    "有",
+    "时间"
+   ],
+   "answers": [
+    [
+     "晚上",
+     "我",
+     "有",
+     "时间"
+    ],
+    [
+     "我",
+     "晚上",
+     "有",
+     "时间"
+    ]
+   ],
+   "explanation": "時間を表す語（晚上）は主語の前でも後ろでもよい（10番）。",
+   "zh": "晚上我有时间。",
+   "py": "Wǎnshang wǒ yǒu shíjiān.",
+   "ja": "夜、私は時間があります。"
+  },
+  {
+   "id": "Q11-01",
+   "grammarId": "G11",
+   "lesson": 3,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "反復疑問文にしなさい。",
+   "prompt": "他是中国人吗？",
+   "choices": [
+    "他是中国人不是吗？",
+    "他是不是中国人吗？",
+    "他是不是中国人？",
+    "他不是是中国人？"
+   ],
+   "answer": 2,
+   "explanation": "肯定形＋否定形（是不是）。文末に 吗 をつけない（11番）。",
+   "zh": "他是不是中国人？",
+   "py": "Tā shì bu shì Zhōngguórén?",
+   "ja": "彼は中国人ですか。"
+  },
+  {
+   "id": "Q11-02",
+   "grammarId": "G11",
+   "lesson": 3,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "你忙不忙吗？",
+   "answer": false,
+   "explanation": "反復疑問文には 吗 をつけない（11番）。正しくは 你忙不忙？",
+   "zh": "你忙不忙？",
+   "py": "Nǐ máng bu máng?",
+   "ja": "あなたは忙しいですか。"
+  },
+  {
+   "id": "Q11-03",
+   "grammarId": "G11",
+   "lesson": 3,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "你喝（　）咖啡？",
+   "promptJa": "あなたはコーヒーを飲みますか。",
+   "choices": [
+    "不喝",
+    "也喝",
+    "吗喝",
+    "很喝"
+   ],
+   "answer": 0,
+   "explanation": "反復疑問文：喝不喝（11番）。不 は軽声で読む。",
+   "zh": "你喝不喝咖啡？",
+   "py": "Nǐ hē bu hē kāfēi?",
+   "ja": "あなたはコーヒーを飲みますか。"
+  },
+  {
+   "id": "Q11-04",
+   "grammarId": "G11",
+   "lesson": 3,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "あなたは知っていますか。",
+   "tokens": [
+    "你",
+    "知道",
+    "不",
+    "知道"
+   ],
+   "answers": [
+    [
+     "你",
+     "知道",
+     "不",
+     "知道"
+    ]
+   ],
+   "explanation": "肯定形＋否定形：知道不知道（11番）。",
+   "zh": "你知道不知道？",
+   "py": "Nǐ zhīdao bu zhīdao?",
+   "ja": "あなたは知っていますか。"
+  },
+  {
+   "id": "Q11-05",
+   "grammarId": "G11",
+   "lesson": 3,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "他有（　）汽车？",
+   "promptJa": "彼は車を持っていますか。",
+   "choices": [
+    "不",
+    "不有",
+    "没有",
+    "吗"
+   ],
+   "answer": 2,
+   "explanation": "有 の反復疑問は 有没有（10・11番）。",
+   "zh": "他有没有汽车？",
+   "py": "Tā yǒu méiyǒu qìchē?",
+   "ja": "彼は車を持っていますか。"
+  },
+  {
+   "id": "Q12-01",
+   "grammarId": "G12",
+   "lesson": 3,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "他们（　）去。",
+   "promptJa": "彼らもみな行きます。",
+   "choices": [
+    "也很",
+    "都也",
+    "也都",
+    "很都"
+   ],
+   "answer": 2,
+   "explanation": "也 と 都 を一緒に使うときは 也都 の順（12番）。",
+   "zh": "他们也都去。",
+   "py": "Tāmen yě dōu qù.",
+   "ja": "彼らもみな行きます。"
+  },
+  {
+   "id": "Q12-02",
+   "grammarId": "G12",
+   "lesson": 3,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "我们去都。",
+   "answer": false,
+   "explanation": "副詞は動詞の前に置く（12番）。正しくは 我们都去。",
+   "zh": "我们都去。",
+   "py": "Wǒmen dōu qù.",
+   "ja": "私たちはみな行きます。"
+  },
+  {
+   "id": "Q12-03",
+   "grammarId": "G12",
+   "lesson": 3,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "私も知っています。",
+   "tokens": [
+    "我",
+    "也",
+    "知道"
+   ],
+   "answers": [
+    [
+     "我",
+     "也",
+     "知道"
+    ]
+   ],
+   "explanation": "副詞 也 は動詞の前（12番）。",
+   "zh": "我也知道。",
+   "py": "Wǒ yě zhīdao.",
+   "ja": "私も知っています。"
+  },
+  {
+   "id": "Q12-04",
+   "grammarId": "G12",
+   "lesson": 3,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "「也」を入れて「彼も忙しい」という文にしなさい。",
+   "prompt": "他很忙。",
+   "choices": [
+    "他很忙也。",
+    "他很也忙。",
+    "他也很忙。",
+    "也他很忙。"
+   ],
+   "answer": 2,
+   "explanation": "副詞 也 は主語の後ろ、很＋形容詞 の前（12番）。",
+   "zh": "他也很忙。",
+   "py": "Tā yě hěn máng.",
+   "ja": "彼も忙しい。"
+  },
+  {
+   "id": "Q13-01",
+   "grammarId": "G13",
+   "lesson": 4,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "你去（　）？",
+   "promptJa": "あなたはどこへ行くのですか。",
+   "choices": [
+    "那儿",
+    "这儿",
+    "哪儿",
+    "什么"
+   ],
+   "answer": 2,
+   "explanation": "「どこ」は 哪儿／哪里（13番）。",
+   "zh": "你去哪儿？",
+   "py": "Nǐ qù nǎr?",
+   "ja": "あなたはどこへ行くのですか。"
+  },
+  {
+   "id": "Q13-02",
+   "grammarId": "G13",
+   "lesson": 4,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "公园在哪儿吗？",
+   "answer": false,
+   "explanation": "疑問詞 哪儿 を使う疑問文に 吗 はつけない（7・13番）。正しくは 公园在哪儿？",
+   "zh": "公园在哪儿？",
+   "py": "Gōngyuán zài nǎr?",
+   "ja": "公園はどこにありますか。"
+  },
+  {
+   "id": "Q13-03",
+   "grammarId": "G13",
+   "lesson": 4,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "ここは公園です。",
+   "tokens": [
+    "这儿",
+    "是",
+    "公园"
+   ],
+   "answers": [
+    [
+     "这儿",
+     "是",
+     "公园"
+    ]
+   ],
+   "explanation": "「ここ」は 这儿／这里（13番）。",
+   "zh": "这儿是公园。",
+   "py": "Zhèr shì gōngyuán.",
+   "ja": "ここは公園です。"
+  },
+  {
+   "id": "Q13-04",
+   "grammarId": "G13",
+   "lesson": 4,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "厕所在（　）。",
+   "promptJa": "トイレはあそこにあります。",
+   "choices": [
+    "那个",
+    "这个",
+    "哪儿",
+    "那儿"
+   ],
+   "answer": 3,
+   "explanation": "場所の「あそこ」は 那儿／那里。那个 は「あれ（もの）」（13番）。",
+   "zh": "厕所在那儿。",
+   "py": "Cèsuǒ zài nàr.",
+   "ja": "トイレはあそこにあります。"
+  },
+  {
+   "id": "Q14-01",
+   "grammarId": "G14",
+   "lesson": 4,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "他（　）公司。",
+   "promptJa": "彼は会社にいます。",
+   "choices": [
+    "去",
+    "在",
+    "有",
+    "是"
+   ],
+   "answer": 1,
+   "explanation": "もの・人 ＋ 在 ＋ 場所「～にいる・ある」（14番）。",
+   "zh": "他在公司。",
+   "py": "Tā zài gōngsī.",
+   "ja": "彼は会社にいます。"
+  },
+  {
+   "id": "Q14-02",
+   "grammarId": "G14",
+   "lesson": 4,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "否定文にしなさい。",
+   "prompt": "她家在上海。",
+   "choices": [
+    "她家在不上海。",
+    "她家没在上海。",
+    "她家不是在上海。",
+    "她家不在上海。"
+   ],
+   "answer": 3,
+   "explanation": "在 の否定は 不在（14番）。",
+   "zh": "她家不在上海。",
+   "py": "Tā jiā bú zài Shànghǎi.",
+   "ja": "彼女の家は上海にありません。"
+  },
+  {
+   "id": "Q14-03",
+   "grammarId": "G14",
+   "lesson": 4,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "我的钱包在哪儿？",
+   "answer": true,
+   "explanation": "もの ＋ 在 ＋ 場所。場所を尋ねるので 哪儿 を使う（14番）。正しい文。",
+   "zh": "我的钱包在哪儿？",
+   "py": "Wǒ de qiánbāo zài nǎr?",
+   "ja": "私の財布はどこにありますか。"
+  },
+  {
+   "id": "Q14-04",
+   "grammarId": "G14",
+   "lesson": 4,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "彼の自転車はここにありません。",
+   "tokens": [
+    "他",
+    "的",
+    "自行车",
+    "不",
+    "在",
+    "这儿"
+   ],
+   "answers": [
+    [
+     "他",
+     "的",
+     "自行车",
+     "不",
+     "在",
+     "这儿"
+    ]
+   ],
+   "explanation": "否定は 不在 ＋ 場所（14番）。",
+   "zh": "他的自行车不在这儿。",
+   "py": "Tā de zìxíngchē bú zài zhèr.",
+   "ja": "彼の自転車はここにありません。"
+  },
+  {
+   "id": "Q15-01",
+   "grammarId": "G15",
+   "lesson": 4,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "我们（　）吧。",
+   "promptJa": "ちょっと休みましょう。",
+   "choices": [
+    "休一休息",
+    "休息一休息",
+    "休息休息",
+    "休休息息"
+   ],
+   "answer": 2,
+   "explanation": "2音節動詞の重ね型は ABAB（休息休息）。一 は入れない（15番）。",
+   "zh": "我们休息休息吧。",
+   "py": "Wǒmen xiūxixiuxi ba.",
+   "ja": "ちょっと休みましょう。"
+  },
+  {
+   "id": "Q15-02",
+   "grammarId": "G15",
+   "lesson": 4,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "你看一看。",
+   "answer": true,
+   "explanation": "1音節動詞は 看(一)看 と 一 を入れてもよい（15番）。正しい文。",
+   "zh": "你看一看。",
+   "py": "Nǐ kàn yi kan.",
+   "ja": "ちょっと見てください。"
+  },
+  {
+   "id": "Q15-03",
+   "grammarId": "G15",
+   "lesson": 4,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "我们商量一商量。",
+   "answer": false,
+   "explanation": "2音節動詞の重ね型には 一 を入れない（15番）。正しくは 我们商量商量。",
+   "zh": "我们商量商量。",
+   "py": "Wǒmen shāngliangshangliang.",
+   "ja": "ちょっと相談しましょう。"
+  },
+  {
+   "id": "Q15-04",
+   "grammarId": "G15",
+   "lesson": 4,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "ちょっと待ってください。",
+   "tokens": [
+    "你",
+    "等",
+    "一下"
+   ],
+   "answers": [
+    [
+     "你",
+     "等",
+     "一下"
+    ]
+   ],
+   "explanation": "動詞 ＋ 一下 も「ちょっと～する」（15番）。",
+   "zh": "你等一下。",
+   "py": "Nǐ děng yíxià.",
+   "ja": "ちょっと待ってください。"
+  },
+  {
+   "id": "Q15-05",
+   "grammarId": "G15",
+   "lesson": 4,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "我（　）。",
+   "promptJa": "ちょっと紹介します。",
+   "choices": [
+    "一下介绍",
+    "介一介绍",
+    "介绍一下",
+    "介绍一介绍"
+   ],
+   "answer": 2,
+   "explanation": "動詞 ＋ 一下 で「ちょっと～する」（15番）。2音節動詞に 一 を挟まない。",
+   "zh": "我介绍一下。",
+   "py": "Wǒ jièshào yíxià.",
+   "ja": "ちょっと紹介します。"
+  },
+  {
+   "id": "Q16-01",
+   "grammarId": "G16",
+   "lesson": 4,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "我去，你（　）？",
+   "promptJa": "私は行くけれど、あなたは？",
+   "choices": [
+    "吗",
+    "吧",
+    "呢",
+    "的"
+   ],
+   "answer": 2,
+   "explanation": "「～は？」と省略して尋ねるときは 呢（16番）。",
+   "zh": "我去，你呢？",
+   "py": "Wǒ qù, nǐ ne?",
+   "ja": "私は行くけれど、あなたは？"
+  },
+  {
+   "id": "Q16-02",
+   "grammarId": "G16",
+   "lesson": 4,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "我的自行车（　）？",
+   "promptJa": "私の自転車は（どこ）？",
+   "choices": [
+    "呢",
+    "吧",
+    "在",
+    "吗"
+   ],
+   "answer": 0,
+   "explanation": "名詞 ＋ 呢？で「～は（どこ）？」（16番）。",
+   "zh": "我的自行车呢？",
+   "py": "Wǒ de zìxíngchē ne?",
+   "ja": "私の自転車は（どこ）？"
+  },
+  {
+   "id": "Q16-03",
+   "grammarId": "G16",
+   "lesson": 4,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "我喝咖啡，你吗？",
+   "answer": false,
+   "explanation": "省略疑問文は 呢（16番）。正しくは 我喝咖啡，你呢？",
+   "zh": "我喝咖啡，你呢？",
+   "py": "Wǒ hē kāfēi, nǐ ne?",
+   "ja": "私はコーヒーを飲みますが、あなたは？"
+  },
+  {
+   "id": "Q16-04",
+   "grammarId": "G16",
+   "lesson": 4,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "私は日本人ですが、あなたは？",
+   "tokens": [
+    "我",
+    "是",
+    "日本人",
+    "你",
+    "呢"
+   ],
+   "answers": [
+    [
+     "我",
+     "是",
+     "日本人",
+     "你",
+     "呢"
+    ]
+   ],
+   "explanation": "～，你呢？（16番）。",
+   "zh": "我是日本人，你呢？",
+   "py": "Wǒ shì Rìběnrén, nǐ ne?",
+   "ja": "私は日本人ですが、あなたは？"
+  },
+  {
+   "id": "Q17-01",
+   "grammarId": "G17",
+   "lesson": 5,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "我们学校有（　）个学生。",
+   "promptJa": "私たちの学校には学生が100人います。",
+   "choices": [
+    "一百",
+    "十百",
+    "百",
+    "一千"
+   ],
+   "answer": 0,
+   "explanation": "100 は 一百。百 だけでは言わない（17番）。",
+   "zh": "我们学校有一百个学生。",
+   "py": "Wǒmen xuéxiào yǒu yìbǎi ge xuésheng.",
+   "ja": "私たちの学校には学生が100人います。"
+  },
+  {
+   "id": "Q17-02",
+   "grammarId": "G17",
+   "lesson": 5,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "这本书（　）块钱。",
+   "promptJa": "この本は25元です。",
+   "choices": [
+    "二五",
+    "二十五",
+    "五十二",
+    "两十五"
+   ],
+   "answer": 1,
+   "explanation": "25 は 二十五。十の位の2は 两 にしない（17・18番）。",
+   "zh": "这本书二十五块钱。",
+   "py": "Zhè běn shū èrshiwǔ kuài qián.",
+   "ja": "この本は25元です。"
+  },
+  {
+   "id": "Q17-03",
+   "grammarId": "G17",
+   "lesson": 5,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "我有两十本书。",
+   "answer": false,
+   "explanation": "20 は 二十。两 は「2つ」の数量（两本）のとき（17・18番）。正しくは 我有二十本书。",
+   "zh": "我有二十本书。",
+   "py": "Wǒ yǒu èrshí běn shū.",
+   "ja": "私は本を20冊持っています。"
+  },
+  {
+   "id": "Q17-04",
+   "grammarId": "G17",
+   "lesson": 5,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "私は本を12冊持っています。",
+   "tokens": [
+    "我",
+    "有",
+    "十二",
+    "本",
+    "书"
+   ],
+   "answers": [
+    [
+     "我",
+     "有",
+     "十二",
+     "本",
+     "书"
+    ]
+   ],
+   "explanation": "12 は 十二（两 は使わない）。数詞 ＋ 量詞 ＋ 名詞（17・18番）。",
+   "zh": "我有十二本书。",
+   "py": "Wǒ yǒu shí'èr běn shū.",
+   "ja": "私は本を12冊持っています。"
+  },
+  {
+   "id": "Q18-01",
+   "grammarId": "G18",
+   "lesson": 5,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "我买（　）书。",
+   "promptJa": "私は本を2冊買います。",
+   "choices": [
+    "两本",
+    "两个",
+    "二本",
+    "二个"
+   ],
+   "answer": 0,
+   "explanation": "数量の2は 两、本の量詞は 本（18番）。",
+   "zh": "我买两本书。",
+   "py": "Wǒ mǎi liǎng běn shū.",
+   "ja": "私は本を2冊買います。"
+  },
+  {
+   "id": "Q18-02",
+   "grammarId": "G18",
+   "lesson": 5,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "三（　）领带",
+   "promptJa": "3本のネクタイ",
+   "choices": [
+    "本",
+    "双",
+    "条",
+    "杯"
+   ],
+   "answer": 2,
+   "explanation": "細長いもの（ネクタイ・ズボン・スカート）は 条（18番）。",
+   "zh": "三条领带",
+   "py": "sān tiáo lǐngdài",
+   "ja": "3本のネクタイ"
+  },
+  {
+   "id": "Q18-03",
+   "grammarId": "G18",
+   "lesson": 5,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "一（　）鞋",
+   "promptJa": "1足の靴",
+   "choices": [
+    "双",
+    "条",
+    "杯",
+    "本"
+   ],
+   "answer": 0,
+   "explanation": "ペアのもの（靴・靴下・箸）は 双（18番）。",
+   "zh": "一双鞋",
+   "py": "yì shuāng xié",
+   "ja": "1足の靴"
+  },
+  {
+   "id": "Q18-04",
+   "grammarId": "G18",
+   "lesson": 5,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "这本书很好。",
+   "answer": true,
+   "explanation": "指示代名詞 ＋ (一) ＋ 量詞 ＋ 名詞（18番）。正しい文。",
+   "zh": "这本书很好。",
+   "py": "Zhè běn shū hěn hǎo.",
+   "ja": "この本はよい。"
+  },
+  {
+   "id": "Q18-05",
+   "grammarId": "G18",
+   "lesson": 5,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "私はコーヒーを2杯飲みます。",
+   "tokens": [
+    "我",
+    "喝",
+    "两",
+    "杯",
+    "咖啡"
+   ],
+   "answers": [
+    [
+     "我",
+     "喝",
+     "两",
+     "杯",
+     "咖啡"
+    ]
+   ],
+   "explanation": "两 ＋ 量詞（杯）＋ 名詞（18番）。",
+   "zh": "我喝两杯咖啡。",
+   "py": "Wǒ hē liǎng bēi kāfēi.",
+   "ja": "私はコーヒーを2杯飲みます。"
+  },
+  {
+   "id": "Q19-01",
+   "grammarId": "G19",
+   "lesson": 5,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "（　）钱？",
+   "promptJa": "いくらですか。",
+   "choices": [
+    "什么",
+    "哪",
+    "几",
+    "多少"
+   ],
+   "answer": 3,
+   "explanation": "値段は 多少钱。几 は量詞なしで名詞に続けられない（19番）。",
+   "zh": "多少钱？",
+   "py": "Duōshao qián?",
+   "ja": "いくらですか。"
+  },
+  {
+   "id": "Q19-02",
+   "grammarId": "G19",
+   "lesson": 5,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "这双鞋（　）钱？",
+   "promptJa": "この靴はいくらですか。",
+   "choices": [
+    "多少",
+    "几",
+    "什么",
+    "几个"
+   ],
+   "answer": 0,
+   "explanation": "数の制限がない・量詞を省けるのは 多少（19番）。",
+   "zh": "这双鞋多少钱？",
+   "py": "Zhè shuāng xié duōshao qián?",
+   "ja": "この靴はいくらですか。"
+  },
+  {
+   "id": "Q19-03",
+   "grammarId": "G19",
+   "lesson": 5,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "你有几书？",
+   "answer": false,
+   "explanation": "几 と名詞の間には量詞が必要（19番）。正しくは 你有几本书？",
+   "zh": "你有几本书？",
+   "py": "Nǐ yǒu jǐ běn shū?",
+   "ja": "あなたは本を何冊持っていますか。"
+  },
+  {
+   "id": "Q19-04",
+   "grammarId": "G19",
+   "lesson": 5,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "あなたの家は何人家族ですか。",
+   "tokens": [
+    "你",
+    "家",
+    "有",
+    "几",
+    "口",
+    "人"
+   ],
+   "answers": [
+    [
+     "你",
+     "家",
+     "有",
+     "几",
+     "口",
+     "人"
+    ]
+   ],
+   "explanation": "家族の人数は 几口人（19番）。",
+   "zh": "你家有几口人？",
+   "py": "Nǐ jiā yǒu jǐ kǒu rén?",
+   "ja": "あなたの家は何人家族ですか。"
+  },
+  {
+   "id": "Q19-05",
+   "grammarId": "G19",
+   "lesson": 5,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "「五个人」の部分をたずねる疑問文にしなさい（10以下を予想）。",
+   "prompt": "那儿有五个人。",
+   "choices": [
+    "那儿有几人？",
+    "那儿有几个人吗？",
+    "那儿有几个人？",
+    "那儿有多少个人吗？"
+   ],
+   "answer": 2,
+   "explanation": "10以下を予想するときは 几 ＋ 量詞。吗 はつけない（19番）。",
+   "zh": "那儿有几个人？",
+   "py": "Nàr yǒu jǐ ge rén?",
+   "ja": "あそこには何人いますか。"
+  },
+  {
+   "id": "Q20-01",
+   "grammarId": "G20",
+   "lesson": 5,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "你是留学生（　）？",
+   "promptJa": "あなたは留学生でしょう？",
+   "choices": [
+    "呢",
+    "吧",
+    "吗",
+    "的"
+   ],
+   "answer": 1,
+   "explanation": "推量「～でしょう？」は 吧（20番）。吗 はふつうの疑問。",
+   "zh": "你是留学生吧？",
+   "py": "Nǐ shì liúxuéshēng ba?",
+   "ja": "あなたは留学生でしょう？"
+  },
+  {
+   "id": "Q20-02",
+   "grammarId": "G20",
+   "lesson": 5,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "我们快走（　）！",
+   "promptJa": "私たち、早く行きましょう。",
+   "choices": [
+    "吧",
+    "呢",
+    "吗",
+    "的"
+   ],
+   "answer": 0,
+   "explanation": "勧誘「～しよう」は 吧（20番）。",
+   "zh": "我们快走吧！",
+   "py": "Wǒmen kuài zǒu ba!",
+   "ja": "私たち、早く行きましょう。"
+  },
+  {
+   "id": "Q20-03",
+   "grammarId": "G20",
+   "lesson": 5,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "我们一起去吧。",
+   "answer": true,
+   "explanation": "勧誘の 吧（20番）。正しい文。",
+   "zh": "我们一起去吧。",
+   "py": "Wǒmen yìqǐ qù ba.",
+   "ja": "一緒に行きましょう。"
+  },
+  {
+   "id": "Q20-04",
+   "grammarId": "G20",
+   "lesson": 5,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "あなたは中国人でしょう？",
+   "tokens": [
+    "你",
+    "是",
+    "中国人",
+    "吧"
+   ],
+   "answers": [
+    [
+     "你",
+     "是",
+     "中国人",
+     "吧"
+    ]
+   ],
+   "explanation": "推量の 吧 は文末（20番）。",
+   "zh": "你是中国人吧？",
+   "py": "Nǐ shì Zhōngguórén ba?",
+   "ja": "あなたは中国人でしょう？"
+  },
+  {
+   "id": "Q21-01",
+   "grammarId": "G21",
+   "lesson": 6,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "那儿（　）百货商店。",
+   "promptJa": "あそこにデパートがあります。",
+   "choices": [
+    "在",
+    "来",
+    "去",
+    "有"
+   ],
+   "answer": 3,
+   "explanation": "「場所 ＋ 有 ＋ もの」で「～に…がある」（21番）。在 は「もの ＋ 在 ＋ 場所」。",
+   "zh": "那儿有百货商店。",
+   "py": "Nàr yǒu bǎihuò shāngdiàn.",
+   "ja": "あそこにデパートがあります。"
+  },
+  {
+   "id": "Q21-02",
+   "grammarId": "G21",
+   "lesson": 6,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "那家百货商店（　）那儿。",
+   "promptJa": "そのデパートはあそこにあります。",
+   "choices": [
+    "在",
+    "去",
+    "是",
+    "有"
+   ],
+   "answer": 0,
+   "explanation": "特定のもの（そのデパート）が主語なら 在（14・21番）。",
+   "zh": "那家百货商店在那儿。",
+   "py": "Nà jiā bǎihuò shāngdiàn zài nàr.",
+   "ja": "そのデパートはあそこにあります。"
+  },
+  {
+   "id": "Q21-03",
+   "grammarId": "G21",
+   "lesson": 6,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "否定文にしなさい。",
+   "prompt": "这附近有停车场。",
+   "choices": [
+    "这附近有不停车场。",
+    "这附近没有停车场。",
+    "这附近不有停车场。",
+    "这附近不在停车场。"
+   ],
+   "answer": 1,
+   "explanation": "存在の 有 の否定は 没(有)（21番）。",
+   "zh": "这附近没有停车场。",
+   "py": "Zhè fùjìn méiyǒu tíngchēchǎng.",
+   "ja": "この付近には駐車場がありません。"
+  },
+  {
+   "id": "Q21-04",
+   "grammarId": "G21",
+   "lesson": 6,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "这附近在停车场吗？",
+   "answer": false,
+   "explanation": "「場所」が主語で「～がある」と言うときは 有 を使う（21番）。在 は特定のもの・人が主語のとき。正しくは 这附近有停车场吗？",
+   "zh": "这附近有停车场吗？",
+   "py": "Zhè fùjìn yǒu tíngchēchǎng ma?",
+   "ja": "この付近に駐車場はありますか。"
+  },
+  {
+   "id": "Q21-05",
+   "grammarId": "G21",
+   "lesson": 6,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "この付近に駐車場はありますか。",
+   "tokens": [
+    "这",
+    "附近",
+    "有",
+    "停车场",
+    "吗"
+   ],
+   "answers": [
+    [
+     "这",
+     "附近",
+     "有",
+     "停车场",
+     "吗"
+    ]
+   ],
+   "explanation": "場所 ＋ 有 ＋ もの ＋ 吗？（21番）。",
+   "zh": "这附近有停车场吗？",
+   "py": "Zhè fùjìn yǒu tíngchēchǎng ma?",
+   "ja": "この付近に駐車場はありますか。"
+  },
+  {
+   "id": "Q22-01",
+   "grammarId": "G22",
+   "lesson": 6,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "她（　）超市买东西。",
+   "promptJa": "彼女はスーパーへ買い物に行きます。",
+   "choices": [
+    "离",
+    "是",
+    "去",
+    "有"
+   ],
+   "answer": 2,
+   "explanation": "去 ＋ 場所 ＋ 動詞「～へ…しに行く」（22番）。",
+   "zh": "她去超市买东西。",
+   "py": "Tā qù chāoshì mǎi dōngxi.",
+   "ja": "彼女はスーパーへ買い物に行きます。"
+  },
+  {
+   "id": "Q22-02",
+   "grammarId": "G22",
+   "lesson": 6,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "午後、李さんがあなたに会いに来ます。",
+   "tokens": [
+    "下午",
+    "小李",
+    "来",
+    "看",
+    "你"
+   ],
+   "answers": [
+    [
+     "下午",
+     "小李",
+     "来",
+     "看",
+     "你"
+    ],
+    [
+     "小李",
+     "下午",
+     "来",
+     "看",
+     "你"
+    ]
+   ],
+   "explanation": "来 ＋ 動詞「～しに来る」。動作の順に並べる（22番）。",
+   "zh": "下午小李来看你。",
+   "py": "Xiàwǔ Xiǎo Lǐ lái kàn nǐ.",
+   "ja": "午後、李さんがあなたに会いに来ます。"
+  },
+  {
+   "id": "Q22-03",
+   "grammarId": "G22",
+   "lesson": 6,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "我们吃饭去饭馆吧。",
+   "answer": false,
+   "explanation": "連動文は動作の順：去 ＋ 場所 ＋ 動詞（22番）。正しくは 我们去饭馆吃饭吧。",
+   "zh": "我们去饭馆吃饭吧。",
+   "py": "Wǒmen qù fànguǎn chī fàn ba.",
+   "ja": "レストランへご飯を食べに行きましょう。"
+  },
+  {
+   "id": "Q22-04",
+   "grammarId": "G22",
+   "lesson": 6,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "「去」を使って「北京へ北京ダックを食べに行く」という文にしなさい。",
+   "prompt": "我吃北京烤鸭。",
+   "choices": [
+    "我去吃北京北京烤鸭。",
+    "我去北京吃北京烤鸭。",
+    "我吃北京烤鸭去北京。",
+    "我北京去吃北京烤鸭。"
+   ],
+   "answer": 1,
+   "explanation": "去 ＋ 場所 ＋ 動詞 ＋ 目的語（22番）。",
+   "zh": "我去北京吃北京烤鸭。",
+   "py": "Wǒ qù Běijīng chī Běijīng kǎoyā.",
+   "ja": "私は北京へ北京ダックを食べに行きます。"
+  },
+  {
+   "id": "Q23-01",
+   "grammarId": "G23",
+   "lesson": 6,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "下星期一（　）八号。",
+   "promptJa": "来週の月曜日は8日ではありません。",
+   "choices": [
+    "没是",
+    "不是",
+    "不",
+    "没"
+   ],
+   "answer": 1,
+   "explanation": "日付の文は肯定では 是 を省略できるが、否定では省略できない（不是）（23番）。",
+   "zh": "下星期一不是八号。",
+   "py": "Xiàxīngqīyī bú shì bā hào.",
+   "ja": "来週の月曜日は8日ではありません。"
+  },
+  {
+   "id": "Q23-02",
+   "grammarId": "G23",
+   "lesson": 6,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "你的生日是几月几（　）？",
+   "promptJa": "あなたの誕生日は何月何日ですか。",
+   "choices": [
+    "点",
+    "天",
+    "年",
+    "号"
+   ],
+   "answer": 3,
+   "explanation": "「～日」は 号（23番）。",
+   "zh": "你的生日是几月几号？",
+   "py": "Nǐ de shēngri shì jǐ yuè jǐ hào?",
+   "ja": "あなたの誕生日は何月何日ですか。"
+  },
+  {
+   "id": "Q23-03",
+   "grammarId": "G23",
+   "lesson": 6,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "今天不星期五。",
+   "answer": false,
+   "explanation": "否定のときは 是 を省略できない（23番）。正しくは 今天不是星期五。",
+   "zh": "今天不是星期五。",
+   "py": "Jīntiān bú shì xīngqīwǔ.",
+   "ja": "今日は金曜日ではありません。"
+  },
+  {
+   "id": "Q23-04",
+   "grammarId": "G23",
+   "lesson": 6,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "明天星期六。",
+   "answer": true,
+   "explanation": "曜日・日付の肯定文では 是 を省略してよい（23番）。正しい文。",
+   "zh": "明天星期六。",
+   "py": "Míngtiān xīngqīliù.",
+   "ja": "明日は土曜日です。"
+  },
+  {
+   "id": "Q23-05",
+   "grammarId": "G23",
+   "lesson": 6,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "私の誕生日は9月28日です。",
+   "tokens": [
+    "我",
+    "的",
+    "生日",
+    "是",
+    "九月",
+    "二十八",
+    "号"
+   ],
+   "answers": [
+    [
+     "我",
+     "的",
+     "生日",
+     "是",
+     "九月",
+     "二十八",
+     "号"
+    ]
+   ],
+   "explanation": "～月～号（23番）。",
+   "zh": "我的生日是九月二十八号。",
+   "py": "Wǒ de shēngri shì jiǔyuè èrshibā hào.",
+   "ja": "私の誕生日は9月28日です。"
+  },
+  {
+   "id": "Q24-01",
+   "grammarId": "G24",
+   "lesson": 6,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "现在（　）点？",
+   "promptJa": "今何時ですか。",
+   "choices": [
+    "哪",
+    "什么",
+    "多少",
+    "几"
+   ],
+   "answer": 3,
+   "explanation": "時刻は 几点（24番）。",
+   "zh": "现在几点？",
+   "py": "Xiànzài jǐ diǎn?",
+   "ja": "今何時ですか。"
+  },
+  {
+   "id": "Q24-02",
+   "grammarId": "G24",
+   "lesson": 6,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "现在（　）。",
+   "promptJa": "今2時です。",
+   "choices": [
+    "二个点",
+    "两个点",
+    "二点",
+    "两点"
+   ],
+   "answer": 3,
+   "explanation": "2時は 两点（24番）。",
+   "zh": "现在两点。",
+   "py": "Xiànzài liǎng diǎn.",
+   "ja": "今2時です。"
+  },
+  {
+   "id": "Q24-03",
+   "grammarId": "G24",
+   "lesson": 6,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "一点（　）",
+   "promptJa": "1時15分",
+   "choices": [
+    "差",
+    "十五点",
+    "一刻",
+    "半"
+   ],
+   "answer": 2,
+   "explanation": "刻＝15分（24番）。",
+   "zh": "一点一刻",
+   "py": "yì diǎn yí kè",
+   "ja": "1時15分"
+  },
+  {
+   "id": "Q24-04",
+   "grammarId": "G24",
+   "lesson": 6,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "现在差十分三点。",
+   "answer": true,
+   "explanation": "差＝～前。差十分三点＝3時10分前（2時50分）（24番）。正しい文。",
+   "zh": "现在差十分三点。",
+   "py": "Xiànzài chà shí fēn sān diǎn.",
+   "ja": "今3時10分前（2時50分）です。"
+  },
+  {
+   "id": "Q24-05",
+   "grammarId": "G24",
+   "lesson": 6,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "今7時20分です。",
+   "tokens": [
+    "现在",
+    "七",
+    "点",
+    "二十",
+    "分"
+   ],
+   "answers": [
+    [
+     "现在",
+     "七",
+     "点",
+     "二十",
+     "分"
+    ]
+   ],
+   "explanation": "～点～分（24番）。",
+   "zh": "现在七点二十分。",
+   "py": "Xiànzài qī diǎn èrshí fēn.",
+   "ja": "今7時20分です。"
+  },
+  {
+   "id": "Q25-01",
+   "grammarId": "G25",
+   "lesson": 7,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "我（　）吃北京烤鸭。",
+   "promptJa": "私は北京ダックを食べたくありません。",
+   "choices": [
+    "不想",
+    "没要",
+    "不要",
+    "没想"
+   ],
+   "answer": 0,
+   "explanation": "「～したくない」は 不想。不要 は「～するな」の禁止になる（25番）。",
+   "zh": "我不想吃北京烤鸭。",
+   "py": "Wǒ bù xiǎng chī Běijīng kǎoyā.",
+   "ja": "私は北京ダックを食べたくありません。"
+  },
+  {
+   "id": "Q25-02",
+   "grammarId": "G25",
+   "lesson": 7,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "我们（　）准备考试。",
+   "promptJa": "私たちは試験の準備をしなければなりません。",
+   "choices": [
+    "要",
+    "想",
+    "在",
+    "会"
+   ],
+   "answer": 0,
+   "explanation": "要 には「～しなければならない」の意味もある（25番）。",
+   "zh": "我们要准备考试。",
+   "py": "Wǒmen yào zhǔnbèi kǎoshì.",
+   "ja": "私たちは試験の準備をしなければなりません。"
+  },
+  {
+   "id": "Q25-03",
+   "grammarId": "G25",
+   "lesson": 7,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "否定文にしなさい。",
+   "prompt": "我想看中国电影。",
+   "choices": [
+    "我想不看中国电影。",
+    "我没想看中国电影。",
+    "我不想看中国电影。",
+    "我不要看中国电影。"
+   ],
+   "answer": 2,
+   "explanation": "願望の否定は 不想（25番）。",
+   "zh": "我不想看中国电影。",
+   "py": "Wǒ bù xiǎng kàn Zhōngguó diànyǐng.",
+   "ja": "私は中国映画を見たくありません。"
+  },
+  {
+   "id": "Q25-04",
+   "grammarId": "G25",
+   "lesson": 7,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "我想吃不饺子。",
+   "answer": false,
+   "explanation": "否定の 不 は助動詞 想 の前（25番）。正しくは 我不想吃饺子。",
+   "zh": "我不想吃饺子。",
+   "py": "Wǒ bù xiǎng chī jiǎozi.",
+   "ja": "私はギョーザを食べたくありません。"
+  },
+  {
+   "id": "Q25-05",
+   "grammarId": "G25",
+   "lesson": 7,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "私は手紙を書きたい。",
+   "tokens": [
+    "我",
+    "想",
+    "写",
+    "信"
+   ],
+   "answers": [
+    [
+     "我",
+     "想",
+     "写",
+     "信"
+    ]
+   ],
+   "explanation": "想 ＋ 動詞「～したい」（25番）。",
+   "zh": "我想写信。",
+   "py": "Wǒ xiǎng xiě xìn.",
+   "ja": "私は手紙を書きたい。"
+  },
+  {
+   "id": "Q26-01",
+   "grammarId": "G26",
+   "lesson": 7,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "我们（　）门口见面吧！",
+   "promptJa": "入口で会いましょう。",
+   "choices": [
+    "从",
+    "在",
+    "有",
+    "离"
+   ],
+   "answer": 1,
+   "explanation": "「～で（場所）」は介詞 在（26番）。",
+   "zh": "我们在门口见面吧！",
+   "py": "Wǒmen zài ménkǒu jiànmiàn ba!",
+   "ja": "入口で会いましょう。"
+  },
+  {
+   "id": "Q26-02",
+   "grammarId": "G26",
+   "lesson": 7,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "京剧（　）六点开始。",
+   "promptJa": "京劇は6時から始まります。",
+   "choices": [
+    "对",
+    "从",
+    "向",
+    "离"
+   ],
+   "answer": 1,
+   "explanation": "起点「～から」は 从（26番）。",
+   "zh": "京剧从六点开始。",
+   "py": "Jīngjù cóng liù diǎn kāishǐ.",
+   "ja": "京劇は6時から始まります。"
+  },
+  {
+   "id": "Q26-03",
+   "grammarId": "G26",
+   "lesson": 7,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "车站（　）这儿很远。",
+   "promptJa": "駅はここから遠い。",
+   "choices": [
+    "从",
+    "向",
+    "在",
+    "离"
+   ],
+   "answer": 3,
+   "explanation": "距離を言う「～から」は 离（26番）。",
+   "zh": "车站离这儿很远。",
+   "py": "Chēzhàn lí zhèr hěn yuǎn.",
+   "ja": "駅はここから遠い。"
+  },
+  {
+   "id": "Q26-04",
+   "grammarId": "G26",
+   "lesson": 7,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "我家从学校很近。",
+   "answer": false,
+   "explanation": "距離（遠い・近い）を言うときは 离（26番）。正しくは 我家离学校很近。",
+   "zh": "我家离学校很近。",
+   "py": "Wǒ jiā lí xuéxiào hěn jìn.",
+   "ja": "私の家は学校から近い。"
+  },
+  {
+   "id": "Q26-05",
+   "grammarId": "G26",
+   "lesson": 7,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "ここからまっすぐ行きます。",
+   "tokens": [
+    "从",
+    "这儿",
+    "一直",
+    "走"
+   ],
+   "answers": [
+    [
+     "从",
+     "这儿",
+     "一直",
+     "走"
+    ]
+   ],
+   "explanation": "介詞 从 ＋ 名詞 ＋ 動詞（26番）。",
+   "zh": "从这儿一直走。",
+   "py": "Cóng zhèr yìzhí zǒu.",
+   "ja": "ここからまっすぐ行きます。"
+  },
+  {
+   "id": "Q27-01",
+   "grammarId": "G27",
+   "lesson": 7,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "他（　）买书。",
+   "promptJa": "彼は本を買いませんでした。",
+   "choices": [
+    "不了",
+    "不",
+    "没有了",
+    "没"
+   ],
+   "answer": 3,
+   "explanation": "完了の否定は 没(有)＋動詞。了 はつけない（27番）。",
+   "zh": "他没买书。",
+   "py": "Tā méi mǎi shū.",
+   "ja": "彼は本を買いませんでした。"
+  },
+  {
+   "id": "Q27-02",
+   "grammarId": "G27",
+   "lesson": 7,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "否定文にしなさい。",
+   "prompt": "小李来了。",
+   "choices": [
+    "小李没来。",
+    "小李不来了。",
+    "小李不来。",
+    "小李没来了。"
+   ],
+   "answer": 0,
+   "explanation": "完了の否定は 没(有)＋動詞で、了 は取る（27番）。",
+   "zh": "小李没来。",
+   "py": "Xiǎo Lǐ méi lái.",
+   "ja": "李さんは来ませんでした。"
+  },
+  {
+   "id": "Q27-03",
+   "grammarId": "G27",
+   "lesson": 7,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "昨天我没去了学校。",
+   "answer": false,
+   "explanation": "没 の文に 了 はつけない（27番）。正しくは 昨天我没去学校。",
+   "zh": "昨天我没去学校。",
+   "py": "Zuótiān wǒ méi qù xuéxiào.",
+   "ja": "昨日私は学校に行きませんでした。"
+  },
+  {
+   "id": "Q27-04",
+   "grammarId": "G27",
+   "lesson": 7,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "反復疑問文にしなさい。",
+   "prompt": "他买书了吗？",
+   "choices": [
+    "他买不买书了？",
+    "他买书了没有？",
+    "他买书了不了？",
+    "他没买书了吗？"
+   ],
+   "answer": 1,
+   "explanation": "完了の反復疑問は文末に 没有（27番）。",
+   "zh": "他买书了没有？",
+   "py": "Tā mǎi shū le méiyou?",
+   "ja": "彼は本を買いましたか。"
+  },
+  {
+   "id": "Q27-05",
+   "grammarId": "G27",
+   "lesson": 7,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "他买（　）两本书。",
+   "promptJa": "彼は本を2冊買いました。",
+   "choices": [
+    "着",
+    "的",
+    "了",
+    "在"
+   ],
+   "answer": 2,
+   "explanation": "動詞 ＋ 了（完了）。目的語に「两本」などの修飾語があれば文末の 了 はなくてよい（27番）。",
+   "zh": "他买了两本书。",
+   "py": "Tā mǎile liǎng běn shū.",
+   "ja": "彼は本を2冊買いました。"
+  },
+  {
+   "id": "Q27-06",
+   "grammarId": "G27",
+   "lesson": 7,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "彼の病気はよくなりました。",
+   "tokens": [
+    "他",
+    "的",
+    "病",
+    "好",
+    "了"
+   ],
+   "answers": [
+    [
+     "他",
+     "的",
+     "病",
+     "好",
+     "了"
+    ]
+   ],
+   "explanation": "文末の 了 は変化「～になった」も表す（27番）。",
+   "zh": "他的病好了。",
+   "py": "Tā de bìng hǎo le.",
+   "ja": "彼の病気はよくなりました。"
+  },
+  {
+   "id": "Q28-01",
+   "grammarId": "G28",
+   "lesson": 8,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "她（　）开汽车。",
+   "promptJa": "彼女は車を運転することができます（習って身につけた）。",
+   "choices": [
+    "可以",
+    "能",
+    "要",
+    "会"
+   ],
+   "answer": 3,
+   "explanation": "習得してできることは 会（28番）。能 は能力・条件、可以 は許可。",
+   "zh": "她会开汽车。",
+   "py": "Tā huì kāi qìchē.",
+   "ja": "彼女は車を運転することができます（習って身につけた）。"
+  },
+  {
+   "id": "Q28-02",
+   "grammarId": "G28",
+   "lesson": 8,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "他（　）游一千米。",
+   "promptJa": "彼は1000メートル泳げます。",
+   "choices": [
+    "能",
+    "可以",
+    "要",
+    "会"
+   ],
+   "answer": 0,
+   "explanation": "どのレベルに達しているか（何メートル泳げるか）は 能（28番・先生の強調点）。",
+   "zh": "他能游一千米。",
+   "py": "Tā néng yóu yìqiān mǐ.",
+   "ja": "彼は1000メートル泳げます。"
+  },
+  {
+   "id": "Q28-03",
+   "grammarId": "G28",
+   "lesson": 8,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "这儿（　）抽烟。",
+   "promptJa": "ここでタバコを吸ってもかまいません。",
+   "choices": [
+    "要",
+    "会",
+    "可以",
+    "想"
+   ],
+   "answer": 2,
+   "explanation": "許可「～してよい」は 可以（28番）。",
+   "zh": "这儿可以抽烟。",
+   "py": "Zhèr kěyǐ chōu yān.",
+   "ja": "ここでタバコを吸ってもかまいません。"
+  },
+  {
+   "id": "Q28-04",
+   "grammarId": "G28",
+   "lesson": 8,
+   "type": "transform",
+   "teacherPoint": true,
+   "instruction": "否定文にしなさい（ここでタバコを吸ってはいけない）。",
+   "prompt": "这儿可以抽烟。",
+   "choices": [
+    "这儿不会抽烟。",
+    "这儿没可以抽烟。",
+    "这儿可以不抽烟。",
+    "这儿不能抽烟。"
+   ],
+   "answer": 3,
+   "explanation": "可以 の否定はふつう 不能（28番）。先生：テストでは 不能 を選ぶ。",
+   "zh": "这儿不能抽烟。",
+   "py": "Zhèr bù néng chōu yān.",
+   "ja": "ここではタバコを吸ってはいけません。"
+  },
+  {
+   "id": "Q28-05",
+   "grammarId": "G28",
+   "lesson": 8,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "你会说英语吗？",
+   "answer": true,
+   "explanation": "言語ができる（習得）は 会（28番）。正しい文。",
+   "zh": "你会说英语吗？",
+   "py": "Nǐ huì shuō Yīngyǔ ma?",
+   "ja": "あなたは英語が話せますか。"
+  },
+  {
+   "id": "Q28-06",
+   "grammarId": "G28",
+   "lesson": 8,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "ここでは携帯電話をかけてはいけません。",
+   "tokens": [
+    "这儿",
+    "不",
+    "能",
+    "打",
+    "手机"
+   ],
+   "answers": [
+    [
+     "这儿",
+     "不",
+     "能",
+     "打",
+     "手机"
+    ]
+   ],
+   "explanation": "禁止の意味の「～してはいけない」は 不能（28番）。",
+   "zh": "这儿不能打手机。",
+   "py": "Zhèr bù néng dǎ shǒujī.",
+   "ja": "ここでは携帯電話をかけてはいけません。"
+  },
+  {
+   "id": "Q29-01",
+   "grammarId": "G29",
+   "lesson": 8,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "我（　）西安。",
+   "promptJa": "私は西安に行ったことがあります。",
+   "choices": [
+    "去过",
+    "去着",
+    "过去",
+    "去了"
+   ],
+   "answer": 0,
+   "explanation": "「～したことがある」は 動詞 ＋ 过（了 ではない）（29番・先生の強調点）。",
+   "zh": "我去过西安。",
+   "py": "Wǒ qùguo Xī'ān.",
+   "ja": "私は西安に行ったことがあります。"
+  },
+  {
+   "id": "Q29-02",
+   "grammarId": "G29",
+   "lesson": 8,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "否定文にしなさい。",
+   "prompt": "我吃过烤鸭。",
+   "choices": [
+    "我没吃了烤鸭。",
+    "我不吃过烤鸭。",
+    "我没吃过烤鸭。",
+    "我没吃烤鸭过。"
+   ],
+   "answer": 2,
+   "explanation": "経験の否定は 没(有) ＋ 動詞 ＋ 过。过 は残す（29番）。",
+   "zh": "我没吃过烤鸭。",
+   "py": "Wǒ méi chīguo kǎoyā.",
+   "ja": "私は北京ダックを食べたことがありません。"
+  },
+  {
+   "id": "Q29-03",
+   "grammarId": "G29",
+   "lesson": 8,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "反復疑問文にしなさい。",
+   "prompt": "你去过北京吗？",
+   "choices": [
+    "你去过没去北京？",
+    "你去不去过北京？",
+    "你去过北京没有？",
+    "你去过北京不？"
+   ],
+   "answer": 2,
+   "explanation": "経験の反復疑問文は文末に 没有（29番）。",
+   "zh": "你去过北京没有？",
+   "py": "Nǐ qùguo Běijīng méiyǒu?",
+   "ja": "あなたは北京に行ったことがありますか。"
+  },
+  {
+   "id": "Q29-04",
+   "grammarId": "G29",
+   "lesson": 8,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "他没去过桂林。",
+   "answer": true,
+   "explanation": "没(有) ＋ 動詞 ＋ 过（29番）。正しい文。",
+   "zh": "他没去过桂林。",
+   "py": "Tā méi qùguo Guìlín.",
+   "ja": "彼は桂林へ行ったことがありません。"
+  },
+  {
+   "id": "Q29-05",
+   "grammarId": "G29",
+   "lesson": 8,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "あなたは中国の音楽を聞いたことがありますか。",
+   "tokens": [
+    "你",
+    "听过",
+    "中国",
+    "音乐",
+    "吗"
+   ],
+   "answers": [
+    [
+     "你",
+     "听过",
+     "中国",
+     "音乐",
+     "吗"
+    ]
+   ],
+   "explanation": "動詞 ＋ 过 ＋ 目的語 ＋ 吗？（29番）。",
+   "zh": "你听过中国音乐吗？",
+   "py": "Nǐ tīngguo Zhōngguó yīnyuè ma?",
+   "ja": "あなたは中国の音楽を聞いたことがありますか。"
+  },
+  {
+   "id": "Q30-01",
+   "grammarId": "G30",
+   "lesson": 8,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "私は2時間テレビを見ました。",
+   "tokens": [
+    "我",
+    "看了",
+    "两",
+    "个",
+    "小时",
+    "电视"
+   ],
+   "answers": [
+    [
+     "我",
+     "看了",
+     "两",
+     "个",
+     "小时",
+     "电视"
+    ]
+   ],
+   "explanation": "動詞 ＋ 時間量 ＋ 目的語（30番）。",
+   "zh": "我看了两个小时电视。",
+   "py": "Wǒ kànle liǎng ge xiǎoshí diànshì.",
+   "ja": "私は2時間テレビを見ました。"
+  },
+  {
+   "id": "Q30-02",
+   "grammarId": "G30",
+   "lesson": 8,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "我等了（　）。",
+   "promptJa": "私は30分間待ちました。",
+   "choices": [
+    "三十分钟",
+    "三十点",
+    "三十刻",
+    "三十个分钟"
+   ],
+   "answer": 0,
+   "explanation": "時間の長さ「30分間」は 三十分钟（30番）。",
+   "zh": "我等了三十分钟。",
+   "py": "Wǒ děngle sānshí fēnzhōng.",
+   "ja": "私は30分間待ちました。"
+  },
+  {
+   "id": "Q30-03",
+   "grammarId": "G30",
+   "lesson": 8,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "我们学习了（　）中文。",
+   "promptJa": "私たちは2年間中国語を勉強しました。",
+   "choices": [
+    "二个年",
+    "二年",
+    "两个年",
+    "两年"
+   ],
+   "answer": 3,
+   "explanation": "「2年間」は 两年（年 には 个 をつけない）（30番）。",
+   "zh": "我们学习了两年中文。",
+   "py": "Wǒmen xuéxíle liǎng nián Zhōngwén.",
+   "ja": "私たちは2年間中国語を勉強しました。"
+  },
+  {
+   "id": "Q30-04",
+   "grammarId": "G30",
+   "lesson": 8,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "他来过日本两次。",
+   "answer": true,
+   "explanation": "目的語が場所のときは 動詞 ＋ 过 ＋ 場所 ＋ 回数 の語順も使う（30番）。正しい文。",
+   "zh": "他来过日本两次。",
+   "py": "Tā láiguo Rìběn liǎng cì.",
+   "ja": "彼は日本に2回来たことがあります。"
+  },
+  {
+   "id": "Q30-05",
+   "grammarId": "G30",
+   "lesson": 8,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "「2時間」を入れて「彼女は2時間寝ました」という文にしなさい。",
+   "prompt": "她睡了。",
+   "choices": [
+    "她两个小时睡了。",
+    "她睡了二个小时。",
+    "她睡了两个小时。",
+    "她睡两个小时了了。"
+   ],
+   "answer": 2,
+   "explanation": "動詞 ＋ 了 ＋ 時間量（30番）。",
+   "zh": "她睡了两个小时。",
+   "py": "Tā shuìle liǎng ge xiǎoshí.",
+   "ja": "彼女は2時間寝ました。"
+  },
+  {
+   "id": "Q08s-01",
+   "grammarId": "G08s",
+   "lesson": 8,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "这儿的菜（　）好吃（　）便宜。",
+   "promptJa": "ここの料理はおいしくて安い。",
+   "choices": [
+    "还・再",
+    "也・也",
+    "又・又",
+    "很・很"
+   ],
+   "answer": 2,
+   "explanation": "「～でもあり～でもある」は 又 ＋ 形容詞 ＋ 又 ＋ 形容詞（スキット8）。",
+   "zh": "这儿的菜又好吃又便宜。",
+   "py": "Zhèr de cài yòu hǎochī yòu piányi.",
+   "ja": "ここの料理はおいしくて安い。"
+  },
+  {
+   "id": "Q08s-02",
+   "grammarId": "G08s",
+   "lesson": 8,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "我（　）不能用中文点菜。",
+   "promptJa": "私はまだ中国語で料理を注文できません。",
+   "choices": [
+    "都",
+    "还",
+    "又",
+    "再"
+   ],
+   "answer": 1,
+   "explanation": "「まだ」は 还（スキット8）。",
+   "zh": "我还不能用中文点菜。",
+   "py": "Wǒ hái bù néng yòng Zhōngwén diǎn cài.",
+   "ja": "私はまだ中国語で料理を注文できません。"
+  },
+  {
+   "id": "Q08s-03",
+   "grammarId": "G08s",
+   "lesson": 8,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "这个菜又好吃很便宜。",
+   "answer": false,
+   "explanation": "又～又～ は2つとも 又（スキット8）。正しくは 这个菜又好吃又便宜。",
+   "zh": "这个菜又好吃又便宜。",
+   "py": "Zhège cài yòu hǎochī yòu piányi.",
+   "ja": "この料理はおいしくて安い。"
+  },
+  {
+   "id": "Q31-01",
+   "grammarId": "G31",
+   "lesson": 9,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "我（　）你打电话。",
+   "promptJa": "私はあなたに電話をかけます。",
+   "choices": [
+    "对",
+    "从",
+    "给",
+    "在"
+   ],
+   "answer": 2,
+   "explanation": "電話をかける＝给～打电话（31番・先生の強調点）。",
+   "zh": "我给你打电话。",
+   "py": "Wǒ gěi nǐ dǎ diànhuà.",
+   "ja": "私はあなたに電話をかけます。"
+  },
+  {
+   "id": "Q31-02",
+   "grammarId": "G31",
+   "lesson": 9,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "他（　）中国历史感兴趣。",
+   "promptJa": "彼は中国の歴史に興味があります。",
+   "choices": [
+    "对",
+    "给",
+    "在",
+    "从"
+   ],
+   "answer": 0,
+   "explanation": "興味がある＝对～感兴趣（31番・先生の強調点）。",
+   "zh": "他对中国历史感兴趣。",
+   "py": "Tā duì Zhōngguó lìshǐ gǎn xìngqù.",
+   "ja": "彼は中国の歴史に興味があります。"
+  },
+  {
+   "id": "Q31-03",
+   "grammarId": "G31",
+   "lesson": 9,
+   "type": "judge",
+   "teacherPoint": true,
+   "prompt": "他感兴趣对中国武术。",
+   "answer": false,
+   "explanation": "介詞句（对～）は動詞の前に置く（31番・先生の強調点）。正しくは 他对中国武术感兴趣。",
+   "zh": "他对中国武术感兴趣。",
+   "py": "Tā duì Zhōngguó wǔshù gǎn xìngqù.",
+   "ja": "彼は中国武術に興味をもっています。"
+  },
+  {
+   "id": "Q31-04",
+   "grammarId": "G31",
+   "lesson": 9,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "私は友達に手紙を書きました。",
+   "tokens": [
+    "我",
+    "给",
+    "朋友",
+    "写了",
+    "信"
+   ],
+   "answers": [
+    [
+     "我",
+     "给",
+     "朋友",
+     "写了",
+     "信"
+    ]
+   ],
+   "explanation": "给 ＋ 人 ＋ 動詞「～に…する」（31番）。",
+   "zh": "我给朋友写了信。",
+   "py": "Wǒ gěi péngyou xiěle xìn.",
+   "ja": "私は友達に手紙を書きました。"
+  },
+  {
+   "id": "Q31-05",
+   "grammarId": "G31",
+   "lesson": 9,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "朋友（　）我很好。",
+   "promptJa": "友達は私にとてもよくしてくれる。",
+   "choices": [
+    "对",
+    "在",
+    "给",
+    "从"
+   ],
+   "answer": 0,
+   "explanation": "「～に対して」は 对（31番）。",
+   "zh": "朋友对我很好。",
+   "py": "Péngyou duì wǒ hěn hǎo.",
+   "ja": "友達は私にとてもよくしてくれる。"
+  },
+  {
+   "id": "Q31-06",
+   "grammarId": "G31",
+   "lesson": 9,
+   "type": "transform",
+   "teacherPoint": true,
+   "instruction": "「给」を使って「母は私にギョーザを作ってくれます」という文にしなさい。",
+   "prompt": "妈妈做饺子。",
+   "choices": [
+    "妈妈做给我饺子。",
+    "妈妈给我做饺子。",
+    "妈妈做我给饺子。",
+    "妈妈我给做饺子。"
+   ],
+   "answer": 1,
+   "explanation": "してくれる・してあげる は 给 ＋ 人 ＋ 動詞（31番・先生の強調点）。",
+   "zh": "妈妈给我做饺子。",
+   "py": "Māma gěi wǒ zuò jiǎozi.",
+   "ja": "母は私にギョーザを作ってくれます。"
+  },
+  {
+   "id": "Q32-01",
+   "grammarId": "G32",
+   "lesson": 9,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "他（　）看电视。",
+   "promptJa": "彼はテレビを見ているところです。",
+   "choices": [
+    "了",
+    "着",
+    "在",
+    "过"
+   ],
+   "answer": 2,
+   "explanation": "動作の進行「今～している」は 在 ＋ 動詞（32番・先生の強調点）。",
+   "zh": "他在看电视。",
+   "py": "Tā zài kàn diànshì.",
+   "ja": "彼はテレビを見ているところです。"
+  },
+  {
+   "id": "Q32-02",
+   "grammarId": "G32",
+   "lesson": 9,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "否定文にしなさい。",
+   "prompt": "她正在学习。",
+   "choices": [
+    "她正在不学习。",
+    "她不正在学习。",
+    "她没正在学习。",
+    "她没(有)学习。"
+   ],
+   "answer": 3,
+   "explanation": "進行の否定は 没(有) ＋ 動詞。正・在・正在 は取る（32番）。",
+   "zh": "她没(有)学习。",
+   "py": "Tā méi(yǒu) xuéxí.",
+   "ja": "彼女は勉強していません。"
+  },
+  {
+   "id": "Q32-03",
+   "grammarId": "G32",
+   "lesson": 9,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "他们聊天儿呢。",
+   "answer": true,
+   "explanation": "文末に 呢 だけをつけても進行を表せる（32番）。正しい文。",
+   "zh": "他们聊天儿呢。",
+   "py": "Tāmen liáotiānr ne.",
+   "ja": "彼らはおしゃべりしています。"
+  },
+  {
+   "id": "Q32-04",
+   "grammarId": "G32",
+   "lesson": 9,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "彼らはちょうど授業中です。",
+   "tokens": [
+    "他们",
+    "正在",
+    "上课",
+    "呢"
+   ],
+   "answers": [
+    [
+     "他们",
+     "正在",
+     "上课",
+     "呢"
+    ]
+   ],
+   "explanation": "正在 ＋ 動詞 ＋ 呢（32番）。",
+   "zh": "他们正在上课呢。",
+   "py": "Tāmen zhèngzài shàng kè ne.",
+   "ja": "彼らはちょうど授業中です。"
+  },
+  {
+   "id": "Q32-05",
+   "grammarId": "G32",
+   "lesson": 9,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "弟弟在看电视（　）。",
+   "promptJa": "弟はテレビを見ています。",
+   "choices": [
+    "着",
+    "呢",
+    "过",
+    "吗"
+   ],
+   "answer": 1,
+   "explanation": "進行の文末には語気助詞 呢 をつけられる（32番）。",
+   "zh": "弟弟在看电视呢。",
+   "py": "Dìdi zài kàn diànshì ne.",
+   "ja": "弟はテレビを見ています。"
+  },
+  {
+   "id": "Q33-01",
+   "grammarId": "G33",
+   "lesson": 9,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "她穿（　）红毛衣。",
+   "promptJa": "彼女は赤いセーターを着ています（着た状態）。",
+   "choices": [
+    "在",
+    "得",
+    "着",
+    "过"
+   ],
+   "answer": 2,
+   "explanation": "動作・状態の持続は 動詞 ＋ 着（33番）。",
+   "zh": "她穿着红毛衣。",
+   "py": "Tā chuānzhe hóng máoyī.",
+   "ja": "彼女は赤いセーターを着ています（着た状態）。"
+  },
+  {
+   "id": "Q33-02",
+   "grammarId": "G33",
+   "lesson": 9,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "他们（　）吃饭。",
+   "promptJa": "彼らは立って食事をしています。",
+   "choices": [
+    "在站",
+    "站着",
+    "站了",
+    "站过"
+   ],
+   "answer": 1,
+   "explanation": "動詞① ＋ 着 ＋ 動詞②「～した状態で…する」。站着吃饭＝立った状態で食べる（33番・先生の強調点）。",
+   "zh": "他们站着吃饭。",
+   "py": "Tāmen zhànzhe chī fàn.",
+   "ja": "彼らは立って食事をしています。"
+  },
+  {
+   "id": "Q33-03",
+   "grammarId": "G33",
+   "lesson": 9,
+   "type": "transform",
+   "teacherPoint": true,
+   "instruction": "否定文にしなさい（これからのこと）。",
+   "prompt": "我走着去。",
+   "choices": [
+    "我走着不去。",
+    "我没走着去。",
+    "我不走着去。",
+    "我走不着去。"
+   ],
+   "answer": 2,
+   "explanation": "これからのことの否定なので 不（没ではない）（33番・先生の強調点）。",
+   "zh": "我不走着去。",
+   "py": "Wǒ bù zǒuzhe qù.",
+   "ja": "私は歩いて行きません。"
+  },
+  {
+   "id": "Q33-04",
+   "grammarId": "G33",
+   "lesson": 9,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "他没拿着书包。",
+   "answer": true,
+   "explanation": "持続の否定は 没(有) ＋ 動詞 ＋ 着（33番）。正しい文。",
+   "zh": "他没拿着书包。",
+   "py": "Tā méi názhe shūbāo.",
+   "ja": "彼はカバンを持っていません。"
+  },
+  {
+   "id": "Q33-05",
+   "grammarId": "G33",
+   "lesson": 9,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "彼女は白い靴を履いています。",
+   "tokens": [
+    "她",
+    "穿着",
+    "白",
+    "鞋"
+   ],
+   "answers": [
+    [
+     "她",
+     "穿着",
+     "白",
+     "鞋"
+    ]
+   ],
+   "explanation": "動詞 ＋ 着 ＋ 目的語（33番）。",
+   "zh": "她穿着白鞋。",
+   "py": "Tā chuānzhe bái xié.",
+   "ja": "彼女は白い靴を履いています。"
+  },
+  {
+   "id": "Q34-01",
+   "grammarId": "G34",
+   "lesson": 9,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "火车要开（　）。",
+   "promptJa": "列車はまもなく発車します。",
+   "choices": [
+    "着",
+    "呢",
+    "了",
+    "过"
+   ],
+   "answer": 2,
+   "explanation": "要～了 の文末の 了 は必ず必要。過去・完了の意味ではない（34番・先生の強調点）。",
+   "zh": "火车要开了。",
+   "py": "Huǒchē yào kāi le.",
+   "ja": "列車はまもなく発車します。"
+  },
+  {
+   "id": "Q34-02",
+   "grammarId": "G34",
+   "lesson": 9,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "春节（　）到了。",
+   "promptJa": "春節がまもなくやってきます。",
+   "choices": [
+    "着",
+    "在",
+    "正",
+    "快"
+   ],
+   "answer": 3,
+   "explanation": "快 ＋ 動詞 ＋ 了「まもなく～する」（34番）。",
+   "zh": "春节快到了。",
+   "py": "Chūnjié kuài dào le.",
+   "ja": "春節がまもなくやってきます。"
+  },
+  {
+   "id": "Q34-03",
+   "grammarId": "G34",
+   "lesson": 9,
+   "type": "judge",
+   "teacherPoint": true,
+   "prompt": "快放假。",
+   "answer": false,
+   "explanation": "快～了 の 了 は省けない（34番・先生の強調点）。正しくは 快放假了。",
+   "zh": "快放假了。",
+   "py": "Kuài fàng jià le.",
+   "ja": "もうすぐ休みになります。"
+  },
+  {
+   "id": "Q34-04",
+   "grammarId": "G34",
+   "lesson": 9,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "私の友達はもうすぐ中国に来ます。",
+   "tokens": [
+    "我",
+    "朋友",
+    "要",
+    "来",
+    "中国",
+    "了"
+   ],
+   "answers": [
+    [
+     "我",
+     "朋友",
+     "要",
+     "来",
+     "中国",
+     "了"
+    ]
+   ],
+   "explanation": "要 ＋ 動詞句 ＋ 了（34番）。",
+   "zh": "我朋友要来中国了。",
+   "py": "Wǒ péngyou yào lái Zhōngguó le.",
+   "ja": "私の友達はもうすぐ中国に来ます。"
+  },
+  {
+   "id": "Q34-05",
+   "grammarId": "G34",
+   "lesson": 9,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "「もうすぐ～する」という文にしなさい。",
+   "prompt": "下课。",
+   "choices": [
+    "快了下课。",
+    "快下课了。",
+    "下课快了。",
+    "下课了快。"
+   ],
+   "answer": 1,
+   "explanation": "快 ＋ 動詞 ＋ 了（34番）。",
+   "zh": "快下课了。",
+   "py": "Kuài xià kè le.",
+   "ja": "もうすぐ授業が終わります。"
+  },
+  {
+   "id": "Q09t-01",
+   "grammarId": "G09t",
+   "lesson": 9,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "她穿着（　）毛衣。",
+   "promptJa": "彼女はきれいなセーターを着ています。",
+   "choices": [
+    "的漂亮",
+    "漂亮",
+    "漂亮的",
+    "漂亮得"
+   ],
+   "answer": 2,
+   "explanation": "2音節以上の形容詞は基本 的 が必要（授業の補足・先生の強調点）。",
+   "zh": "她穿着漂亮的毛衣。",
+   "py": "Tā chuānzhe piàoliang de máoyī.",
+   "ja": "彼女はきれいなセーターを着ています。"
+  },
+  {
+   "id": "Q09t-02",
+   "grammarId": "G09t",
+   "lesson": 9,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "我喜欢（　）。",
+   "promptJa": "私は白い靴が好きです。",
+   "choices": [
+    "白的的鞋",
+    "鞋白",
+    "白得鞋",
+    "白鞋"
+   ],
+   "answer": 3,
+   "explanation": "1音節の形容詞（白）は 的 なしで名詞を修飾することが多い（授業の補足・先生の強調点）。",
+   "zh": "我喜欢白鞋。",
+   "py": "Wǒ xǐhuan bái xié.",
+   "ja": "私は白い靴が好きです。"
+  },
+  {
+   "id": "Q09t-03",
+   "grammarId": "G09t",
+   "lesson": 9,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "他有一本很好书。",
+   "answer": false,
+   "explanation": "「很 ＋ 形容詞」で名詞を修飾するときは 的 が必要（授業の補足）。正しくは 他有一本很好的书。",
+   "zh": "他有一本很好的书。",
+   "py": "Tā yǒu yì běn hěn hǎo de shū.",
+   "ja": "彼はとてもいい本を1冊持っています。"
+  },
+  {
+   "id": "Q35-01",
+   "grammarId": "G35",
+   "lesson": 10,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "老师的话我（　）。",
+   "promptJa": "先生の話は（そのとき）聞いて分からなかった。",
+   "choices": [
+    "不听懂",
+    "没听懂了",
+    "没听懂",
+    "听懂没"
+   ],
+   "answer": 2,
+   "explanation": "1回の出来事として「聞いて分からなかった」は 没听懂（35番・先生の強調点）。",
+   "zh": "老师的话我没听懂。",
+   "py": "Lǎoshī de huà wǒ méi tīngdǒng.",
+   "ja": "先生の話は（そのとき）聞いて分からなかった。"
+  },
+  {
+   "id": "Q35-02",
+   "grammarId": "G35",
+   "lesson": 10,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "我吃（　）午饭了。",
+   "promptJa": "私は昼食を食べ終わりました。",
+   "choices": [
+    "懂",
+    "见",
+    "累",
+    "完"
+   ],
+   "answer": 3,
+   "explanation": "「～し終わる」は 動詞 ＋ 完（35番）。",
+   "zh": "我吃完午饭了。",
+   "py": "Wǒ chīwán wǔfàn le.",
+   "ja": "私は昼食を食べ終わりました。"
+  },
+  {
+   "id": "Q35-03",
+   "grammarId": "G35",
+   "lesson": 10,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "彼は航空券を買えませんでした。",
+   "tokens": [
+    "他",
+    "没",
+    "买到",
+    "飞机票"
+   ],
+   "answers": [
+    [
+     "他",
+     "没",
+     "买到",
+     "飞机票"
+    ]
+   ],
+   "explanation": "結果補語の否定は 没(有) ＋ 動詞 ＋ 結果補語（35番）。",
+   "zh": "他没买到飞机票。",
+   "py": "Tā méi mǎidào fēijīpiào.",
+   "ja": "彼は航空券を買えませんでした。"
+  },
+  {
+   "id": "Q35-04",
+   "grammarId": "G35",
+   "lesson": 10,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "否定文にしなさい。",
+   "prompt": "我做完作业了。",
+   "choices": [
+    "我没做完作业。",
+    "我没做完作业了。",
+    "我不做完作业。",
+    "我做完没作业。"
+   ],
+   "answer": 0,
+   "explanation": "結果補語の否定は 没(有) ＋ 動詞 ＋ 結果補語。了 は取る（35番）。",
+   "zh": "我没做完作业。",
+   "py": "Wǒ méi zuòwán zuòyè.",
+   "ja": "私は宿題をやり終えていません。"
+  },
+  {
+   "id": "Q35-05",
+   "grammarId": "G35",
+   "lesson": 10,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "我吃午饭完了。",
+   "answer": false,
+   "explanation": "目的語は結果補語の後、文末の 了 の前（35番）。正しくは 我吃完午饭了。",
+   "zh": "我吃完午饭了。",
+   "py": "Wǒ chīwán wǔfàn le.",
+   "ja": "私は昼食を食べ終わりました。"
+  },
+  {
+   "id": "Q35-06",
+   "grammarId": "G35",
+   "lesson": 10,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "我走累了。",
+   "answer": true,
+   "explanation": "走累＝歩き疲れる（35番）。正しい文。",
+   "zh": "我走累了。",
+   "py": "Wǒ zǒulèi le.",
+   "ja": "私は歩き疲れました。"
+  },
+  {
+   "id": "Q36-01",
+   "grammarId": "G36",
+   "lesson": 10,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "他跑（　）很快。",
+   "promptJa": "彼は走るのが速い。",
+   "choices": [
+    "了",
+    "得",
+    "着",
+    "的"
+   ],
+   "answer": 1,
+   "explanation": "様態補語は 動詞 ＋ 得 ＋ 形容詞（36番）。",
+   "zh": "他跑得很快。",
+   "py": "Tā pǎo de hěn kuài.",
+   "ja": "彼は走るのが速い。"
+  },
+  {
+   "id": "Q36-02",
+   "grammarId": "G36",
+   "lesson": 10,
+   "type": "transform",
+   "teacherPoint": true,
+   "instruction": "否定文にしなさい。",
+   "prompt": "她唱得很好。",
+   "choices": [
+    "她不唱得好。",
+    "她没唱得好。",
+    "她唱不得好。",
+    "她唱得不好。"
+   ],
+   "answer": 3,
+   "explanation": "様態補語の否定は 得 ＋ 不 ＋ 形容詞（很はいらない）（36番・先生の強調点）。",
+   "zh": "她唱得不好。",
+   "py": "Tā chàng de bù hǎo.",
+   "ja": "彼女は歌うのが上手ではありません。"
+  },
+  {
+   "id": "Q36-03",
+   "grammarId": "G36",
+   "lesson": 10,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "彼は英語を話すのがうまくありません。",
+   "tokens": [
+    "他",
+    "说",
+    "英语",
+    "说得",
+    "不",
+    "好"
+   ],
+   "answers": [
+    [
+     "他",
+     "说",
+     "英语",
+     "说得",
+     "不",
+     "好"
+    ]
+   ],
+   "explanation": "目的語があるときは 動詞 ＋ 目的語 ＋ 同じ動詞 ＋ 得 ＋ 形容詞（36番）。",
+   "zh": "他说英语说得不好。",
+   "py": "Tā shuō Yīngyǔ shuō de bù hǎo.",
+   "ja": "彼は英語を話すのがうまくありません。"
+  },
+  {
+   "id": "Q36-04",
+   "grammarId": "G36",
+   "lesson": 10,
+   "type": "judge",
+   "teacherPoint": true,
+   "prompt": "他英语说得很好。",
+   "answer": true,
+   "explanation": "目的語があるときは動詞を繰り返すが、前の動詞は省略できる（36番・先生の強調点）。正しい文。",
+   "zh": "他英语说得很好。",
+   "py": "Tā Yīngyǔ shuō de hěn hǎo.",
+   "ja": "彼は英語を話すのが上手です。"
+  },
+  {
+   "id": "Q36-05",
+   "grammarId": "G36",
+   "lesson": 10,
+   "type": "judge",
+   "teacherPoint": true,
+   "prompt": "他说英语得很好。",
+   "answer": false,
+   "explanation": "目的語があるときは動詞を繰り返して 得 につなぐ。省略できるのは前の動詞だけ（36番・先生の強調点）。正しくは 他(说)英语说得很好。",
+   "zh": "他(说)英语说得很好。",
+   "py": "Tā (shuō) Yīngyǔ shuō de hěn hǎo.",
+   "ja": "彼は英語を話すのが上手です。"
+  },
+  {
+   "id": "Q36-06",
+   "grammarId": "G36",
+   "lesson": 10,
+   "type": "transform",
+   "teacherPoint": true,
+   "instruction": "反復疑問文にしなさい。",
+   "prompt": "他跑得快。",
+   "choices": [
+    "他跑得快不快？",
+    "他跑得不快吗？",
+    "他跑不跑得快吗？",
+    "他跑得快吗不？"
+   ],
+   "answer": 0,
+   "explanation": "様態補語の反復疑問は形容詞の部分で作る（快不快）（36番・先生の強調点）。",
+   "zh": "他跑得快不快？",
+   "py": "Tā pǎo de kuài bu kuài?",
+   "ja": "彼は走るのが速いですか。"
+  },
+  {
+   "id": "Q36-07",
+   "grammarId": "G36",
+   "lesson": 10,
+   "type": "judge",
+   "teacherPoint": true,
+   "prompt": "他跑了得很快。",
+   "answer": false,
+   "explanation": "様態補語の文で動詞に 了 はつけない（36番・先生の強調点）。正しくは 他跑得很快。",
+   "zh": "他跑得很快。",
+   "py": "Tā pǎo de hěn kuài.",
+   "ja": "彼は走るのが速い。"
+  },
+  {
+   "id": "Q37-01",
+   "grammarId": "G37",
+   "lesson": 10,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "你喝咖啡（　）喝红茶？",
+   "promptJa": "コーヒーを飲みますか、それとも紅茶を飲みますか。",
+   "choices": [
+    "和",
+    "还是",
+    "或者",
+    "也"
+   ],
+   "answer": 1,
+   "explanation": "疑問文の「それとも」は 还是。或者 は平叙文の「または」（37番）。",
+   "zh": "你喝咖啡还是喝红茶？",
+   "py": "Nǐ hē kāfēi háishi hē hóngchá?",
+   "ja": "コーヒーを飲みますか、それとも紅茶を飲みますか。"
+  },
+  {
+   "id": "Q37-02",
+   "grammarId": "G37",
+   "lesson": 10,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "你要这个还是要那个吗？",
+   "answer": false,
+   "explanation": "还是 の選択疑問文には 吗 をつけない（37番）。正しくは 你要这个还是要那个？",
+   "zh": "你要这个还是要那个？",
+   "py": "Nǐ yào zhège háishi yào nàge?",
+   "ja": "これがほしいですか、それともあれがほしいですか。"
+  },
+  {
+   "id": "Q37-03",
+   "grammarId": "G37",
+   "lesson": 10,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "あなたは月曜日に行きますか、それとも火曜日に行きますか。",
+   "tokens": [
+    "你",
+    "星期一",
+    "去",
+    "还是",
+    "星期二",
+    "去"
+   ],
+   "answers": [
+    [
+     "你",
+     "星期一",
+     "去",
+     "还是",
+     "星期二",
+     "去"
+    ]
+   ],
+   "explanation": "A ＋ 还是 ＋ B？（37番）。",
+   "zh": "你星期一去还是星期二去？",
+   "py": "Nǐ xīngqīyī qù háishi xīngqī'èr qù?",
+   "ja": "あなたは月曜日に行きますか、それとも火曜日に行きますか。"
+  },
+  {
+   "id": "Q37-04",
+   "grammarId": "G37",
+   "lesson": 10,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "選択疑問文にしなさい（北京ダックか、ギョーザか）。",
+   "prompt": "你吃北京烤鸭吗？",
+   "choices": [
+    "你吃北京烤鸭还是吃饺子？",
+    "你吃北京烤鸭还是吃饺子吗？",
+    "你还是吃北京烤鸭吃饺子？",
+    "你吃北京烤鸭或者吃饺子？"
+   ],
+   "answer": 0,
+   "explanation": "A ＋ 还是 ＋ B。吗 はつけない（37番）。",
+   "zh": "你吃北京烤鸭还是吃饺子？",
+   "py": "Nǐ chī Běijīng kǎoyā háishi chī jiǎozi?",
+   "ja": "北京ダックを食べますか、それともギョーザを食べますか。"
+  },
+  {
+   "id": "Q37-05",
+   "grammarId": "G37",
+   "lesson": 10,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "你去（　）我去？",
+   "promptJa": "あなたが行きますか、それとも私が行きますか。",
+   "choices": [
+    "还是",
+    "和",
+    "也",
+    "或者"
+   ],
+   "answer": 0,
+   "explanation": "選択を尋ねる疑問文は 还是（37番）。",
+   "zh": "你去还是我去？",
+   "py": "Nǐ qù háishi wǒ qù?",
+   "ja": "あなたが行きますか、それとも私が行きますか。"
+  },
+  {
+   "id": "Q38-01",
+   "grammarId": "G38",
+   "lesson": 11,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "她回家（　）了。",
+   "promptJa": "彼女は家に帰って行きました。",
+   "choices": [
+    "起",
+    "去",
+    "上",
+    "来"
+   ],
+   "answer": 1,
+   "explanation": "場所目的語（家）は 動詞 と 来／去 の間（38番）。間に場所が挟まると 去 は本来の声調 qù で読む（先生の強調点）。",
+   "zh": "她回家去了。",
+   "py": "Tā huí jiā qù le.",
+   "ja": "彼女は家に帰って行きました。"
+  },
+  {
+   "id": "Q38-02",
+   "grammarId": "G38",
+   "lesson": 11,
+   "type": "judge",
+   "teacherPoint": true,
+   "prompt": "老师进来教室了。",
+   "answer": false,
+   "explanation": "場所目的語は 動詞（进）と 来 の間に置く（38番）。正しくは 老师进教室来了（来 は lái と本来の声調で読む）。",
+   "zh": "老师进教室来了。",
+   "py": "Lǎoshī jìn jiàoshì lái le.",
+   "ja": "先生が教室に入って来ました。"
+  },
+  {
+   "id": "Q38-03",
+   "grammarId": "G38",
+   "lesson": 11,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "彼女は駆けて家に帰って行きました。",
+   "tokens": [
+    "她",
+    "跑回",
+    "家",
+    "去",
+    "了"
+   ],
+   "answers": [
+    [
+     "她",
+     "跑回",
+     "家",
+     "去",
+     "了"
+    ]
+   ],
+   "explanation": "複合方向補語＋場所：跑回 ＋ 家 ＋ 去（38番）。",
+   "zh": "她跑回家去了。",
+   "py": "Tā pǎohuí jiā qù le.",
+   "ja": "彼女は駆けて家に帰って行きました。"
+  },
+  {
+   "id": "Q38-04",
+   "grammarId": "G38",
+   "lesson": 11,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "他跑（　）了。",
+   "promptJa": "彼は駆け下りて来ました。",
+   "choices": [
+    "起去",
+    "下来",
+    "上来",
+    "下去"
+   ],
+   "answer": 1,
+   "explanation": "下りて来る＝下来（話し手に近づく）（38番）。起去 という形はない。",
+   "zh": "他跑下来了。",
+   "py": "Tā pǎoxiàlai le.",
+   "ja": "彼は駆け下りて来ました。"
+  },
+  {
+   "id": "Q38-05",
+   "grammarId": "G38",
+   "lesson": 11,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "「北京」を入れて「彼は北京に帰って行きました」という文にしなさい。",
+   "prompt": "他回去了。",
+   "choices": [
+    "他回北京去了。",
+    "他回去了北京。",
+    "他回去北京了。",
+    "他北京回去了。"
+   ],
+   "answer": 0,
+   "explanation": "場所目的語は 回 と 去 の間（38番）。",
+   "zh": "他回北京去了。",
+   "py": "Tā huí Běijīng qù le.",
+   "ja": "彼は北京に帰って行きました。"
+  },
+  {
+   "id": "Q39-01",
+   "grammarId": "G39",
+   "lesson": 11,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "私は宿題をやり終えました。",
+   "tokens": [
+    "我",
+    "把",
+    "作业",
+    "做完",
+    "了"
+   ],
+   "answers": [
+    [
+     "我",
+     "把",
+     "作业",
+     "做完",
+     "了"
+    ]
+   ],
+   "explanation": "把構文：主語 ＋ 把 ＋ 目的語 ＋ 動詞 ＋ その他の成分（39番）。",
+   "zh": "我把作业做完了。",
+   "py": "Wǒ bǎ zuòyè zuòwán le.",
+   "ja": "私は宿題をやり終えました。"
+  },
+  {
+   "id": "Q39-02",
+   "grammarId": "G39",
+   "lesson": 11,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "她（　）啤酒放在冰箱里了。",
+   "promptJa": "彼女はビールを冷蔵庫に入れました。",
+   "choices": [
+    "被",
+    "比",
+    "向",
+    "把"
+   ],
+   "answer": 3,
+   "explanation": "目的語を動詞の前に出して処置を表す 把（39番）。",
+   "zh": "她把啤酒放在冰箱里了。",
+   "py": "Tā bǎ píjiǔ fàngzài bīngxiāng li le.",
+   "ja": "彼女はビールを冷蔵庫に入れました。"
+  },
+  {
+   "id": "Q39-03",
+   "grammarId": "G39",
+   "lesson": 11,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "否定文にしなさい。",
+   "prompt": "我把作业做完了。",
+   "choices": [
+    "我不把作业做完了。",
+    "我把作业没做完。",
+    "我没把作业做完。",
+    "我把作业不做完。"
+   ],
+   "answer": 2,
+   "explanation": "否定の 没(有) は 把 の前に置き、了 は取る（39番）。",
+   "zh": "我没把作业做完。",
+   "py": "Wǒ méi bǎ zuòyè zuòwán.",
+   "ja": "私は宿題をやり終えていません。"
+  },
+  {
+   "id": "Q39-04",
+   "grammarId": "G39",
+   "lesson": 11,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "我把钱包丢。",
+   "answer": false,
+   "explanation": "把構文は動詞だけで終われない（了・補語などが必要）（39番）。正しくは 我把钱包丢了。",
+   "zh": "我把钱包丢了。",
+   "py": "Wǒ bǎ qiánbāo diū le.",
+   "ja": "私は財布をなくしてしまいました。"
+  },
+  {
+   "id": "Q39-05",
+   "grammarId": "G39",
+   "lesson": 11,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "我把这本书（　）你。",
+   "promptJa": "私はこの本をあなたにあげます。",
+   "choices": [
+    "向",
+    "对",
+    "跟",
+    "给"
+   ],
+   "answer": 3,
+   "explanation": "把 ＋ 目的語 ＋ 给 ＋ 人「～を…にあげる」（39番）。",
+   "zh": "我把这本书给你。",
+   "py": "Wǒ bǎ zhè běn shū gěi nǐ.",
+   "ja": "私はこの本をあなたにあげます。"
+  },
+  {
+   "id": "Q40-01",
+   "grammarId": "G40",
+   "lesson": 11,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "她（　）我高。",
+   "promptJa": "彼女は私ほど背が高くない。",
+   "choices": [
+    "没比",
+    "不有",
+    "没有",
+    "不比"
+   ],
+   "answer": 2,
+   "explanation": "比較の否定は 没有：AはBほど～ない（40番・先生の強調点）。",
+   "zh": "她没有我高。",
+   "py": "Tā méiyǒu wǒ gāo.",
+   "ja": "彼女は私ほど背が高くない。"
+  },
+  {
+   "id": "Q40-02",
+   "grammarId": "G40",
+   "lesson": 11,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "她比我很高。",
+   "answer": false,
+   "explanation": "比の文では 很 を使わない（40番）。正しくは 她比我高。",
+   "zh": "她比我高。",
+   "py": "Tā bǐ wǒ gāo.",
+   "ja": "彼女は私より背が高い。"
+  },
+  {
+   "id": "Q40-03",
+   "grammarId": "G40",
+   "lesson": 11,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "她跟我一样（　）。",
+   "promptJa": "彼女は私と同い年です。",
+   "choices": [
+    "高",
+    "小",
+    "多",
+    "大"
+   ],
+   "answer": 3,
+   "explanation": "年齢が同じ＝一样大（高さなら 一样高）（40番・先生の強調点）。",
+   "zh": "她跟我一样大。",
+   "py": "Tā gēn wǒ yíyàng dà.",
+   "ja": "彼女は私と同い年です。"
+  },
+  {
+   "id": "Q40-04",
+   "grammarId": "G40",
+   "lesson": 11,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "姉は私より2歳年上です。",
+   "tokens": [
+    "姐姐",
+    "比",
+    "我",
+    "大",
+    "两",
+    "岁"
+   ],
+   "answers": [
+    [
+     "姐姐",
+     "比",
+     "我",
+     "大",
+     "两",
+     "岁"
+    ]
+   ],
+   "explanation": "A ＋ 比 ＋ B ＋ 形容詞 ＋ 差（40番）。差は形容詞の後ろ。",
+   "zh": "姐姐比我大两岁。",
+   "py": "Jiějie bǐ wǒ dà liǎng suì.",
+   "ja": "姉は私より2歳年上です。"
+  },
+  {
+   "id": "Q40-05",
+   "grammarId": "G40",
+   "lesson": 11,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "今天比昨天冷（　）。",
+   "promptJa": "今日は昨日より少し寒い。",
+   "choices": [
+    "太",
+    "有点儿",
+    "很",
+    "一点儿"
+   ],
+   "answer": 3,
+   "explanation": "比較の「ちょっと」は形容詞の後ろに 一点儿（40・49番・先生の強調点）。",
+   "zh": "今天比昨天冷一点儿。",
+   "py": "Jīntiān bǐ zuótiān lěng yìdiǎnr.",
+   "ja": "今日は昨日より少し寒い。"
+  },
+  {
+   "id": "Q40-06",
+   "grammarId": "G40",
+   "lesson": 11,
+   "type": "transform",
+   "teacherPoint": true,
+   "instruction": "「AはBほど～ない」という否定文にしなさい。",
+   "prompt": "哥哥比我高。",
+   "choices": [
+    "哥哥没比我高很。",
+    "哥哥比我不高。",
+    "哥哥没有我高。",
+    "哥哥不有我高。"
+   ],
+   "answer": 2,
+   "explanation": "比較の否定は A ＋ 没有 ＋ B ＋ 形容詞（40番・先生の強調点）。",
+   "zh": "哥哥没有我高。",
+   "py": "Gēge méiyǒu wǒ gāo.",
+   "ja": "兄は私ほど背が高くない。"
+  },
+  {
+   "id": "Q41-01",
+   "grammarId": "G41",
+   "lesson": 12,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "他（　）中文广播。",
+   "promptJa": "彼は中国語の放送を聞いて分かります（聞き取る力がある）。",
+   "choices": [
+    "没听懂",
+    "听懂了",
+    "听不懂",
+    "听得懂"
+   ],
+   "answer": 3,
+   "explanation": "「聞いて分かる能力がある」は可能補語 听得懂（41番・先生の強調点）。",
+   "zh": "他听得懂中文广播。",
+   "py": "Tā tīngdedǒng Zhōngwén guǎngbō.",
+   "ja": "彼は中国語の放送を聞いて分かります（聞き取る力がある）。"
+  },
+  {
+   "id": "Q41-02",
+   "grammarId": "G41",
+   "lesson": 12,
+   "type": "transform",
+   "teacherPoint": true,
+   "instruction": "否定文にしなさい。",
+   "prompt": "我九点以前回得来。",
+   "choices": [
+    "我九点以前回得不来。",
+    "我九点以前不回得来。",
+    "我九点以前回不来。",
+    "我九点以前没回得来。"
+   ],
+   "answer": 2,
+   "explanation": "可能補語の否定は 動詞 ＋ 不 ＋ 補語（41番・先生の強調点）。",
+   "zh": "我九点以前回不来。",
+   "py": "Wǒ jiǔ diǎn yǐqián huíbulái.",
+   "ja": "私は9時前に帰って来られません。"
+  },
+  {
+   "id": "Q41-03",
+   "grammarId": "G41",
+   "lesson": 12,
+   "type": "judge",
+   "teacherPoint": true,
+   "prompt": "我没看得懂中文小说。",
+   "answer": false,
+   "explanation": "可能補語の否定は V不C。没 は結果補語の否定（41番・先生の強調点）。正しくは 我看不懂中文小说。",
+   "zh": "我看不懂中文小说。",
+   "py": "Wǒ kànbudǒng Zhōngwén xiǎoshuō.",
+   "ja": "私は中国語の小説を読んでも分かりません。"
+  },
+  {
+   "id": "Q41-04",
+   "grammarId": "G41",
+   "lesson": 12,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "电话一直打（　）。",
+   "promptJa": "電話がずっとつながらない。",
+   "choices": [
+    "得通了",
+    "没通",
+    "不通",
+    "通了"
+   ],
+   "answer": 2,
+   "explanation": "「つながらない」は可能補語の否定 打不通（41番）。可能補語に 了 は使わない。",
+   "zh": "电话一直打不通。",
+   "py": "Diànhuà yìzhí dǎbutōng.",
+   "ja": "電話がずっとつながらない。"
+  },
+  {
+   "id": "Q41-05",
+   "grammarId": "G41",
+   "lesson": 12,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "私は9時前に帰って来られます。",
+   "tokens": [
+    "我",
+    "九",
+    "点",
+    "以前",
+    "回得来"
+   ],
+   "answers": [
+    [
+     "我",
+     "九",
+     "点",
+     "以前",
+     "回得来"
+    ],
+    [
+     "九",
+     "点",
+     "以前",
+     "我",
+     "回得来"
+    ]
+   ],
+   "explanation": "可能補語：動詞 ＋ 得 ＋ 方向補語（41番）。",
+   "zh": "我九点以前回得来。",
+   "py": "Wǒ jiǔ diǎn yǐqián huídelái.",
+   "ja": "私は9時前に帰って来られます。"
+  },
+  {
+   "id": "Q41-06",
+   "grammarId": "G41",
+   "lesson": 12,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "这本书一个星期学（　）。",
+   "promptJa": "この本は1週間では学びきれない。",
+   "choices": [
+    "得完了",
+    "不完",
+    "完了",
+    "没完"
+   ],
+   "answer": 1,
+   "explanation": "「～しきれない」は可能補語の否定 学不完（41番）。",
+   "zh": "这本书一个星期学不完。",
+   "py": "Zhè běn shū yí ge xīngqī xuébuwán.",
+   "ja": "この本は1週間では学びきれない。"
+  },
+  {
+   "id": "Q42-01",
+   "grammarId": "G42",
+   "lesson": 12,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "学生（　）老师问题。",
+   "promptJa": "学生は先生に質問します。",
+   "choices": [
+    "问",
+    "告诉",
+    "教",
+    "送"
+   ],
+   "answer": 0,
+   "explanation": "「質問する・尋ねる」は 问（问问题）。告诉 は「知らせる」（42番・先生の強調点）。",
+   "zh": "学生问老师问题。",
+   "py": "Xuésheng wèn lǎoshī wèntí.",
+   "ja": "学生は先生に質問します。"
+  },
+  {
+   "id": "Q42-02",
+   "grammarId": "G42",
+   "lesson": 12,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "我（　）你她的新手机号。",
+   "promptJa": "あなたに彼女の新しい携帯番号を教えて（知らせて）あげます。",
+   "choices": [
+    "教",
+    "问",
+    "送",
+    "告诉"
+   ],
+   "answer": 3,
+   "explanation": "情報を「知らせる・教える」は 告诉。教 は勉強などを教える（42番・先生の強調点）。",
+   "zh": "我告诉你她的新手机号。",
+   "py": "Wǒ gàosu nǐ tā de xīn shǒujīhào.",
+   "ja": "あなたに彼女の新しい携帯番号を教えて（知らせて）あげます。"
+  },
+  {
+   "id": "Q42-03",
+   "grammarId": "G42",
+   "lesson": 12,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "劉先生が私たちに中国語を教えます。",
+   "tokens": [
+    "刘老师",
+    "教",
+    "我们",
+    "汉语"
+   ],
+   "answers": [
+    [
+     "刘老师",
+     "教",
+     "我们",
+     "汉语"
+    ]
+   ],
+   "explanation": "動詞 ＋ 間接目的語（人）＋ 直接目的語（もの）（42番）。",
+   "zh": "刘老师教我们汉语。",
+   "py": "Liú lǎoshī jiāo wǒmen Hànyǔ.",
+   "ja": "劉先生が私たちに中国語を教えます。"
+  },
+  {
+   "id": "Q42-04",
+   "grammarId": "G42",
+   "lesson": 12,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "他送了一个生日礼物我。",
+   "answer": false,
+   "explanation": "動詞 ＋ 人 ＋ もの の順（42番）。正しくは 他送了我一个生日礼物。",
+   "zh": "他送了我一个生日礼物。",
+   "py": "Tā sòngle wǒ yí ge shēngri lǐwù.",
+   "ja": "彼は私に誕生日プレゼントをくれました。"
+  },
+  {
+   "id": "Q42-05",
+   "grammarId": "G42",
+   "lesson": 12,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "（　）我一杯茶。",
+   "promptJa": "お茶を1杯ください。",
+   "choices": [
+    "给",
+    "向",
+    "跟",
+    "对"
+   ],
+   "answer": 0,
+   "explanation": "给 ＋ 人 ＋ もの「～に…をあげる」（42番）。",
+   "zh": "给我一杯茶。",
+   "py": "Gěi wǒ yì bēi chá.",
+   "ja": "お茶を1杯ください。"
+  },
+  {
+   "id": "Q43-01",
+   "grammarId": "G43",
+   "lesson": 12,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "他是坐地铁来（　）。",
+   "promptJa": "彼は地下鉄で来たのです。",
+   "choices": [
+    "过",
+    "的",
+    "着",
+    "了"
+   ],
+   "answer": 1,
+   "explanation": "実現した動作の方法を説明する 是～的（43番）。",
+   "zh": "他是坐地铁来的。",
+   "py": "Tā shì zuò dìtiě lái de.",
+   "ja": "彼は地下鉄で来たのです。"
+  },
+  {
+   "id": "Q43-02",
+   "grammarId": "G43",
+   "lesson": 12,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "否定文にしなさい。",
+   "prompt": "我们是昨天到的。",
+   "choices": [
+    "我们昨天不到的。",
+    "我们不是昨天到的。",
+    "我们是昨天没到的。",
+    "我们没是昨天到的。"
+   ],
+   "answer": 1,
+   "explanation": "是～的 の否定は 不是～的。否定では 是 を省略できない（43番）。",
+   "zh": "我们不是昨天到的。",
+   "py": "Wǒmen bú shì zuótiān dào de.",
+   "ja": "私たちは昨日着いたのではありません。"
+  },
+  {
+   "id": "Q43-03",
+   "grammarId": "G43",
+   "lesson": 12,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "我们昨天到的。",
+   "answer": true,
+   "explanation": "肯定文では 是 を省略できる（43番）。正しい文。",
+   "zh": "我们昨天到的。",
+   "py": "Wǒmen zuótiān dào de.",
+   "ja": "私たちは昨日着いたのです。"
+  },
+  {
+   "id": "Q43-04",
+   "grammarId": "G43",
+   "lesson": 12,
+   "type": "judge",
+   "teacherPoint": true,
+   "prompt": "我明天是坐飞机去的。",
+   "answer": false,
+   "explanation": "是～的 はすでに実現した動作に使う。まだ起きていないことには使えない（43番・先生の強調点）。正しくは 我明天坐飞机去。",
+   "zh": "我明天坐飞机去。",
+   "py": "Wǒ míngtiān zuò fēijī qù.",
+   "ja": "私は明日飛行機で行きます。"
+  },
+  {
+   "id": "Q43-05",
+   "grammarId": "G43",
+   "lesson": 12,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "あなたたちはいつ着いたのですか。",
+   "tokens": [
+    "你们",
+    "是",
+    "什么时候",
+    "到",
+    "的"
+   ],
+   "answers": [
+    [
+     "你们",
+     "是",
+     "什么时候",
+     "到",
+     "的"
+    ]
+   ],
+   "explanation": "是 ＋ 時間 ＋ 動詞 ＋ 的（43番）。",
+   "zh": "你们是什么时候到的？",
+   "py": "Nǐmen shì shénme shíhou dào de?",
+   "ja": "あなたたちはいつ着いたのですか。"
+  },
+  {
+   "id": "Q43-06",
+   "grammarId": "G43",
+   "lesson": 12,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "（　）他告诉我的。",
+   "promptJa": "（他の人ではなく）彼が教えてくれたのです。",
+   "choices": [
+    "在",
+    "不",
+    "有",
+    "是"
+   ],
+   "answer": 3,
+   "explanation": "ある要素（彼）を取り立てる 是～的（43番・先生の強調点）。",
+   "zh": "是他告诉我的。",
+   "py": "Shì tā gàosu wǒ de.",
+   "ja": "（他の人ではなく）彼が教えてくれたのです。"
+  },
+  {
+   "id": "Q44-01",
+   "grammarId": "G44",
+   "lesson": 13,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "他工作（　）。",
+   "promptJa": "彼は仕事が忙しい。",
+   "choices": [
+    "很忙",
+    "忙的",
+    "是忙",
+    "有忙"
+   ],
+   "answer": 0,
+   "explanation": "主述述語文：主語 ＋（主語 ＋ 述語）。「彼は＋仕事が忙しい」（44番・教科書で確認）。",
+   "zh": "他工作很忙。",
+   "py": "Tā gōngzuò hěn máng.",
+   "ja": "彼は仕事が忙しい。"
+  },
+  {
+   "id": "Q44-02",
+   "grammarId": "G44",
+   "lesson": 13,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "她身体不结实。",
+   "answer": true,
+   "explanation": "主述述語文の否定は形容詞の前に 不（44番）。正しい文。",
+   "zh": "她身体不结实。",
+   "py": "Tā shēntǐ bù jiēshi.",
+   "ja": "彼女は体が丈夫ではない。"
+  },
+  {
+   "id": "Q44-03",
+   "grammarId": "G44",
+   "lesson": 13,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "香港は夜景がきれいだ。",
+   "tokens": [
+    "香港",
+    "夜景",
+    "很",
+    "漂亮"
+   ],
+   "answers": [
+    [
+     "香港",
+     "夜景",
+     "很",
+     "漂亮"
+    ]
+   ],
+   "explanation": "主語（香港）＋ 主語（夜景）＋ 述語（很漂亮）（44番）。",
+   "zh": "香港夜景很漂亮。",
+   "py": "Xiānggǎng yèjǐng hěn piàoliang.",
+   "ja": "香港は夜景がきれいだ。"
+  },
+  {
+   "id": "Q44-04",
+   "grammarId": "G44",
+   "lesson": 13,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "否定文にしなさい。",
+   "prompt": "今天天气很好。",
+   "choices": [
+    "今天天气好不。",
+    "今天天气不好。",
+    "今天天气没好。",
+    "今天不天气好。"
+   ],
+   "answer": 1,
+   "explanation": "形容詞の前に 不。很 は取る（9・44番）。",
+   "zh": "今天天气不好。",
+   "py": "Jīntiān tiānqì bù hǎo.",
+   "ja": "今日は天気がよくない。"
+  },
+  {
+   "id": "Q45-01",
+   "grammarId": "G45",
+   "lesson": 13,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "你应该带伞（　）。",
+   "promptJa": "あなたは傘を持って行くべきです。",
+   "choices": [
+    "去",
+    "到",
+    "来",
+    "走"
+   ],
+   "answer": 0,
+   "explanation": "「傘を持って行くべきだ」＝应该带伞去（45番・先生の強調点）。",
+   "zh": "你应该带伞去。",
+   "py": "Nǐ yīnggāi dài sǎn qù.",
+   "ja": "あなたは傘を持って行くべきです。"
+  },
+  {
+   "id": "Q45-02",
+   "grammarId": "G45",
+   "lesson": 13,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "我（　）回国。",
+   "promptJa": "私は帰国しなければなりません。",
+   "choices": [
+    "会",
+    "得",
+    "可以",
+    "不用"
+   ],
+   "answer": 1,
+   "explanation": "「～しなければならない」は 得 děi（45番）。",
+   "zh": "我得回国。",
+   "py": "Wǒ děi huíguó.",
+   "ja": "私は帰国しなければなりません。"
+  },
+  {
+   "id": "Q45-03",
+   "grammarId": "G45",
+   "lesson": 13,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "「～する必要はない」という否定文にしなさい。",
+   "prompt": "我得回国。",
+   "choices": [
+    "我不得回国。",
+    "我得不回国。",
+    "我没得回国。",
+    "我不用回国。"
+   ],
+   "answer": 3,
+   "explanation": "得 děi の否定は 不用（45番）。",
+   "zh": "我不用回国。",
+   "py": "Wǒ búyòng huíguó.",
+   "ja": "私は帰国する必要はありません。"
+  },
+  {
+   "id": "Q45-04",
+   "grammarId": "G45",
+   "lesson": 13,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "你不得去。",
+   "answer": false,
+   "explanation": "得 děi の否定は 不用（45番）。正しくは 你不用去。",
+   "zh": "你不用去。",
+   "py": "Nǐ búyòng qù.",
+   "ja": "あなたは行く必要はありません。"
+  },
+  {
+   "id": "Q45-05",
+   "grammarId": "G45",
+   "lesson": 13,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "あなたは中国語を学ぶべきです。",
+   "tokens": [
+    "你",
+    "应该",
+    "学习",
+    "中文"
+   ],
+   "answers": [
+    [
+     "你",
+     "应该",
+     "学习",
+     "中文"
+    ]
+   ],
+   "explanation": "应该 ＋ 動詞「～すべきだ」（45番）。",
+   "zh": "你应该学习中文。",
+   "py": "Nǐ yīnggāi xuéxí Zhōngwén.",
+   "ja": "あなたは中国語を学ぶべきです。"
+  },
+  {
+   "id": "Q46-01",
+   "grammarId": "G46",
+   "lesson": 13,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "钱包（　）偷了。",
+   "promptJa": "財布が盗まれました。",
+   "choices": [
+    "叫",
+    "把",
+    "被",
+    "让"
+   ],
+   "answer": 2,
+   "explanation": "行為者を言わないときに使えるのは 被 だけ（46番・先生の強調点）。",
+   "zh": "钱包被偷了。",
+   "py": "Qiánbāo bèi tōu le.",
+   "ja": "財布が盗まれました。"
+  },
+  {
+   "id": "Q46-02",
+   "grammarId": "G46",
+   "lesson": 13,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "他（　）老师批评了。",
+   "promptJa": "彼は先生に叱られました。",
+   "choices": [
+    "把",
+    "比",
+    "被",
+    "对"
+   ],
+   "answer": 2,
+   "explanation": "受身「～に…される」は 被（行為者があれば 让・叫 も可）（46番）。",
+   "zh": "他被老师批评了。",
+   "py": "Tā bèi lǎoshī pīpíng le.",
+   "ja": "彼は先生に叱られました。"
+  },
+  {
+   "id": "Q46-03",
+   "grammarId": "G46",
+   "lesson": 13,
+   "type": "judge",
+   "teacherPoint": true,
+   "prompt": "我的自行车叫骑走了。",
+   "answer": false,
+   "explanation": "让・叫 は行為者を省略できない（46番・先生の強調点）。正しくは 我的自行车叫朋友骑走了。",
+   "zh": "我的自行车叫朋友骑走了。",
+   "py": "Wǒ de zìxíngchē jiào péngyou qízǒu le.",
+   "ja": "私の自転車は友達に乗って行かれてしまいました。"
+  },
+  {
+   "id": "Q46-04",
+   "grammarId": "G46",
+   "lesson": 13,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "否定文にしなさい。",
+   "prompt": "弟弟被爸爸批评了。",
+   "choices": [
+    "弟弟没被爸爸批评。",
+    "弟弟被爸爸没批评。",
+    "弟弟不被爸爸批评了。",
+    "弟弟被爸爸不批评了。"
+   ],
+   "answer": 0,
+   "explanation": "否定の 没(有) は 被 の前に置き、了 は取る（46番）。",
+   "zh": "弟弟没被爸爸批评。",
+   "py": "Dìdi méi bèi bàba pīpíng.",
+   "ja": "弟は父に叱られませんでした。"
+  },
+  {
+   "id": "Q46-05",
+   "grammarId": "G46",
+   "lesson": 13,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "私のパソコンは弟に壊されてしまいました。",
+   "tokens": [
+    "我",
+    "的",
+    "电脑",
+    "让",
+    "弟弟",
+    "弄坏",
+    "了"
+   ],
+   "answers": [
+    [
+     "我",
+     "的",
+     "电脑",
+     "让",
+     "弟弟",
+     "弄坏",
+     "了"
+    ]
+   ],
+   "explanation": "主語 ＋ 让 ＋ 行為者 ＋ 動詞 ＋ その他の成分（46番）。",
+   "zh": "我的电脑让弟弟弄坏了。",
+   "py": "Wǒ de diànnǎo ràng dìdi nònghuài le.",
+   "ja": "私のパソコンは弟に壊されてしまいました。"
+  },
+  {
+   "id": "Q46-06",
+   "grammarId": "G46",
+   "lesson": 13,
+   "type": "judge",
+   "teacherPoint": true,
+   "prompt": "他的秘密让大家知道了。",
+   "answer": true,
+   "explanation": "行為者（大家）があれば 让 も使える（46番・先生の強調点）。正しい文。",
+   "zh": "他的秘密让大家知道了。",
+   "py": "Tā de mìmì ràng dàjiā zhīdao le.",
+   "ja": "彼の秘密は皆に知られてしまいました。"
+  },
+  {
+   "id": "Q47-01",
+   "grammarId": "G47",
+   "lesson": 14,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "我（　）你吃饭。",
+   "promptJa": "私はあなたに食事をごちそうします。",
+   "choices": [
+    "给",
+    "请",
+    "叫",
+    "让"
+   ],
+   "answer": 1,
+   "explanation": "自分がお金を出す（ごちそうする）ときは 请（47番・先生の強調点）。",
+   "zh": "我请你吃饭。",
+   "py": "Wǒ qǐng nǐ chī fàn.",
+   "ja": "私はあなたに食事をごちそうします。"
+  },
+  {
+   "id": "Q47-02",
+   "grammarId": "G47",
+   "lesson": 14,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "老师（　）学生写报告。",
+   "promptJa": "先生は学生にレポートを書かせます。",
+   "choices": [
+    "叫",
+    "请",
+    "给",
+    "被"
+   ],
+   "answer": 0,
+   "explanation": "使役「～させる」は 让・叫（47番・先生の強調点）。",
+   "zh": "老师叫学生写报告。",
+   "py": "Lǎoshī jiào xuésheng xiě bàogào.",
+   "ja": "先生は学生にレポートを書かせます。"
+  },
+  {
+   "id": "Q47-03",
+   "grammarId": "G47",
+   "lesson": 14,
+   "type": "transform",
+   "teacherPoint": true,
+   "instruction": "否定文にしなさい。",
+   "prompt": "医生让他喝酒。",
+   "choices": [
+    "医生让不他喝酒。",
+    "医生让他喝不酒。",
+    "医生没让他喝酒了。",
+    "医生不让他喝酒。"
+   ],
+   "answer": 3,
+   "explanation": "兼語文の否定は 不・没 を動詞①（让）の前に置く（47番・先生の強調点）。",
+   "zh": "医生不让他喝酒。",
+   "py": "Yīshēng bú ràng tā hē jiǔ.",
+   "ja": "医者は彼にお酒を飲ませません。"
+  },
+  {
+   "id": "Q47-04",
+   "grammarId": "G47",
+   "lesson": 14,
+   "type": "judge",
+   "teacherPoint": true,
+   "prompt": "昨天妈妈没让他出去玩儿。",
+   "answer": true,
+   "explanation": "過去のことの否定は 没让（47番・先生の強調点）。正しい文。",
+   "zh": "昨天妈妈没让他出去玩儿。",
+   "py": "Zuótiān māma méi ràng tā chūqu wánr.",
+   "ja": "昨日母は彼を外に遊びに行かせなかった。"
+  },
+  {
+   "id": "Q47-05",
+   "grammarId": "G47",
+   "lesson": 14,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "先生は私に質問に答えさせます。",
+   "tokens": [
+    "老师",
+    "让",
+    "我",
+    "回答",
+    "问题"
+   ],
+   "answers": [
+    [
+     "老师",
+     "让",
+     "我",
+     "回答",
+     "问题"
+    ]
+   ],
+   "explanation": "主語 ＋ 让 ＋ 兼語（我）＋ 動詞句（47番）。",
+   "zh": "老师让我回答问题。",
+   "py": "Lǎoshī ràng wǒ huídá wèntí.",
+   "ja": "先生は私に質問に答えさせます。"
+  },
+  {
+   "id": "Q47-06",
+   "grammarId": "G47",
+   "lesson": 14,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "他请我没吃饭。",
+   "answer": false,
+   "explanation": "否定の 没 は動詞①（请）の前（47番）。正しくは 他没请我吃饭。",
+   "zh": "他没请我吃饭。",
+   "py": "Tā méi qǐng wǒ chī fàn.",
+   "ja": "彼は私に食事をおごってくれませんでした。"
+  },
+  {
+   "id": "Q48-01",
+   "grammarId": "G48",
+   "lesson": 14,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "（　）再说了。",
+   "promptJa": "（おしゃべりしている人に）これ以上話さないで。",
+   "choices": [
+    "没",
+    "没有",
+    "不是",
+    "别"
+   ],
+   "answer": 3,
+   "explanation": "今している動作をやめさせる「もう～しないで」＝别（再）～了（48番・先生の強調点）。",
+   "zh": "别再说了。",
+   "py": "Bié zài shuō le.",
+   "ja": "（おしゃべりしている人に）これ以上話さないで。"
+  },
+  {
+   "id": "Q48-02",
+   "grammarId": "G48",
+   "lesson": 14,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "（　）浪费时间。",
+   "promptJa": "時間を無駄にしてはいけません。",
+   "choices": [
+    "不用",
+    "不想",
+    "没有",
+    "不要"
+   ],
+   "answer": 3,
+   "explanation": "禁止「～してはいけない」は 不要／别（48番）。",
+   "zh": "不要浪费时间。",
+   "py": "Búyào làngfèi shíjiān.",
+   "ja": "時間を無駄にしてはいけません。"
+  },
+  {
+   "id": "Q48-03",
+   "grammarId": "G48",
+   "lesson": 14,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "别客气。",
+   "answer": true,
+   "explanation": "别 ＋ 動詞「～しないで」（48番）。正しい文。",
+   "zh": "别客气。",
+   "py": "Bié kèqi.",
+   "ja": "遠慮しないで。"
+  },
+  {
+   "id": "Q48-04",
+   "grammarId": "G48",
+   "lesson": 14,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "你没担心。",
+   "answer": false,
+   "explanation": "「～しないで」は 别／不要 ＋ 動詞。没 は過去の否定（48番）。正しくは 你别担心。",
+   "zh": "你别担心。",
+   "py": "Nǐ bié dānxīn.",
+   "ja": "心配しないで。"
+  },
+  {
+   "id": "Q48-05",
+   "grammarId": "G48",
+   "lesson": 14,
+   "type": "order",
+   "teacherPoint": true,
+   "promptJa": "教室でタバコを吸ってはいけません。",
+   "tokens": [
+    "不要",
+    "在",
+    "教室",
+    "抽",
+    "烟"
+   ],
+   "answers": [
+    [
+     "不要",
+     "在",
+     "教室",
+     "抽",
+     "烟"
+    ],
+    [
+     "在",
+     "教室",
+     "不要",
+     "抽",
+     "烟"
+    ]
+   ],
+   "explanation": "規則・ルールの説明に使う 不要（48番・先生の強調点）。",
+   "zh": "不要在教室抽烟。",
+   "py": "Búyào zài jiàoshì chōu yān.",
+   "ja": "教室でタバコを吸ってはいけません。"
+  },
+  {
+   "id": "Q49-01",
+   "grammarId": "G49",
+   "lesson": 14,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "我（　）冷。",
+   "promptJa": "私はちょっと寒い（いやだ）。",
+   "choices": [
+    "一下",
+    "一点儿也",
+    "一点儿",
+    "有点儿"
+   ],
+   "answer": 3,
+   "explanation": "形容詞の前で「少し（望ましくない）」は 有点儿（49番・先生の強調点）。",
+   "zh": "我有点儿冷。",
+   "py": "Wǒ yǒudiǎnr lěng.",
+   "ja": "私はちょっと寒い（いやだ）。"
+  },
+  {
+   "id": "Q49-02",
+   "grammarId": "G49",
+   "lesson": 14,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "她的感冒好（　）了。",
+   "promptJa": "彼女の風邪は少しよくなりました。",
+   "choices": [
+    "一下",
+    "有",
+    "一点儿",
+    "有点儿"
+   ],
+   "answer": 2,
+   "explanation": "形容詞の後ろで「少し」は 一点儿（49番）。",
+   "zh": "她的感冒好一点儿了。",
+   "py": "Tā de gǎnmào hǎo yìdiǎnr le.",
+   "ja": "彼女の風邪は少しよくなりました。"
+  },
+  {
+   "id": "Q49-03",
+   "grammarId": "G49",
+   "lesson": 14,
+   "type": "judge",
+   "teacherPoint": true,
+   "prompt": "这本书一点儿贵。",
+   "answer": false,
+   "explanation": "形容詞の前に置いて「少し（望ましくない）」は 有点儿（49番・先生の強調点）。正しくは 这本书有点儿贵。",
+   "zh": "这本书有点儿贵。",
+   "py": "Zhè běn shū yǒudiǎnr guì.",
+   "ja": "この本は少し高い。"
+  },
+  {
+   "id": "Q49-04",
+   "grammarId": "G49",
+   "lesson": 14,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "「少し安くしてください」という文にしなさい。",
+   "prompt": "便宜。",
+   "choices": [
+    "有点儿便宜吧。",
+    "一点儿便宜吧。",
+    "便宜有点儿吧。",
+    "便宜一点儿吧。"
+   ],
+   "answer": 3,
+   "explanation": "形容詞 ＋ 一点儿（49番）。",
+   "zh": "便宜一点儿吧。",
+   "py": "Piányi yìdiǎnr ba.",
+   "ja": "少し安くしてください。"
+  },
+  {
+   "id": "Q49-05",
+   "grammarId": "G49",
+   "lesson": 14,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "私は少し気分が悪い。",
+   "tokens": [
+    "我",
+    "有点儿",
+    "不",
+    "舒服"
+   ],
+   "answers": [
+    [
+     "我",
+     "有点儿",
+     "不",
+     "舒服"
+    ]
+   ],
+   "explanation": "有点儿 ＋ 望ましくない内容（49番）。",
+   "zh": "我有点儿不舒服。",
+   "py": "Wǒ yǒudiǎnr bù shūfu.",
+   "ja": "私は少し気分が悪い。"
+  },
+  {
+   "id": "Q50-01",
+   "grammarId": "G50",
+   "lesson": 15,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "墙上挂（　）一张画儿。",
+   "promptJa": "壁に1枚の絵が掛けてあります。",
+   "choices": [
+    "在",
+    "得",
+    "着",
+    "过"
+   ],
+   "answer": 2,
+   "explanation": "存在の存現文：場所 ＋ 動詞 ＋ 着 ＋ もの（50番）。",
+   "zh": "墙上挂着一张画儿。",
+   "py": "Qiáng shang guàzhe yì zhāng huàr.",
+   "ja": "壁に1枚の絵が掛けてあります。"
+  },
+  {
+   "id": "Q50-02",
+   "grammarId": "G50",
+   "lesson": 15,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "在桌子上放着很多书。",
+   "answer": false,
+   "explanation": "存現文では、文頭の場所の前に介詞（在）を付けない（50番）。正しくは 桌子上放着很多书。",
+   "zh": "桌子上放着很多书。",
+   "py": "Zhuōzi shang fàngzhe hěn duō shū.",
+   "ja": "机の上にたくさんの本が置いてあります。"
+  },
+  {
+   "id": "Q50-03",
+   "grammarId": "G50",
+   "lesson": 15,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "昨天（　）很多客人。",
+   "promptJa": "昨日たくさんのお客が来ました。",
+   "choices": [
+    "来着",
+    "来了",
+    "了来",
+    "在来"
+   ],
+   "answer": 1,
+   "explanation": "出現の存現文：時間 ＋ 来了 ＋ 人（50番・先生の強調点）。",
+   "zh": "昨天来了很多客人。",
+   "py": "Zuótiān láile hěn duō kèren.",
+   "ja": "昨日たくさんのお客が来ました。"
+  },
+  {
+   "id": "Q50-04",
+   "grammarId": "G50",
+   "lesson": 15,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "存現文にしなさい（午後、友達が何人か来ました）。",
+   "prompt": "几个朋友下午来了。",
+   "choices": [
+    "来了下午几个朋友。",
+    "在下午来了几个朋友。",
+    "下午几个朋友来了了。",
+    "下午来了几个朋友。"
+   ],
+   "answer": 3,
+   "explanation": "時間 ＋ 来了 ＋ 不特定の人（50番）。",
+   "zh": "下午来了几个朋友。",
+   "py": "Xiàwǔ láile jǐ ge péngyou.",
+   "ja": "午後に何人かの友達が来ました。"
+  },
+  {
+   "id": "Q50-05",
+   "grammarId": "G50",
+   "lesson": 15,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "机の上に1冊の本が置いてあります。",
+   "tokens": [
+    "桌子",
+    "上",
+    "放着",
+    "一",
+    "本",
+    "书"
+   ],
+   "answers": [
+    [
+     "桌子",
+     "上",
+     "放着",
+     "一",
+     "本",
+     "书"
+    ]
+   ],
+   "explanation": "場所 ＋ 動詞 ＋ 着 ＋ もの（50番）。",
+   "zh": "桌子上放着一本书。",
+   "py": "Zhuōzi shang fàngzhe yì běn shū.",
+   "ja": "机の上に1冊の本が置いてあります。"
+  },
+  {
+   "id": "Q51-01",
+   "grammarId": "G51",
+   "lesson": 15,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "我（　）不知道。",
+   "promptJa": "私は少しも知りません。",
+   "choices": [
+    "一点儿也",
+    "有点儿",
+    "一点儿",
+    "连也"
+   ],
+   "answer": 0,
+   "explanation": "「少しも～ない」は 一点儿也(都) ＋ 否定（51番）。",
+   "zh": "我一点儿也不知道。",
+   "py": "Wǒ yìdiǎnr yě bù zhīdao.",
+   "ja": "私は少しも知りません。"
+  },
+  {
+   "id": "Q51-02",
+   "grammarId": "G51",
+   "lesson": 15,
+   "type": "judge",
+   "teacherPoint": true,
+   "prompt": "今天一点儿也冷。",
+   "answer": false,
+   "explanation": "一点儿也(都) の後ろは否定だけ（肯定は×）（51番・先生の強調点）。正しくは 今天一点儿也不冷。",
+   "zh": "今天一点儿也不冷。",
+   "py": "Jīntiān yìdiǎnr yě bù lěng.",
+   "ja": "今日は少しも寒くない。"
+  },
+  {
+   "id": "Q51-03",
+   "grammarId": "G51",
+   "lesson": 15,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "他一点儿都不忙。",
+   "answer": true,
+   "explanation": "一点儿也 でも 一点儿都 でもよい（51番）。正しい文。",
+   "zh": "他一点儿都不忙。",
+   "py": "Tā yìdiǎnr dōu bù máng.",
+   "ja": "彼は少しも忙しくありません。"
+  },
+  {
+   "id": "Q51-04",
+   "grammarId": "G51",
+   "lesson": 15,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "「一点儿也」を使って強調の否定文にしなさい。",
+   "prompt": "汉语不难。",
+   "choices": [
+    "汉语不一点儿也难。",
+    "汉语一点儿也难。",
+    "汉语一点儿也不难。",
+    "一点儿汉语也不难。"
+   ],
+   "answer": 2,
+   "explanation": "一点儿也 ＋ 不 ＋ 形容詞（51番）。",
+   "zh": "汉语一点儿也不难。",
+   "py": "Hànyǔ yìdiǎnr yě bù nán.",
+   "ja": "中国語は少しも難しくない。"
+  },
+  {
+   "id": "Q51-05",
+   "grammarId": "G51",
+   "lesson": 15,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "彼女は私の気持ちが少しも分かっていません。",
+   "tokens": [
+    "她",
+    "一点儿",
+    "也",
+    "不",
+    "了解",
+    "我",
+    "的",
+    "心情"
+   ],
+   "answers": [
+    [
+     "她",
+     "一点儿",
+     "也",
+     "不",
+     "了解",
+     "我",
+     "的",
+     "心情"
+    ]
+   ],
+   "explanation": "一点儿也 ＋ 不 ＋ 動詞（51番）。",
+   "zh": "她一点儿也不了解我的心情。",
+   "py": "Tā yìdiǎnr yě bù liǎojiě wǒ de xīnqíng.",
+   "ja": "彼女は私の気持ちが少しも分かっていません。"
+  },
+  {
+   "id": "Q52-01",
+   "grammarId": "G52",
+   "lesson": 15,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "她们笑（　）了。",
+   "promptJa": "彼女たちは笑い出しました。",
+   "choices": [
+    "起来",
+    "出去",
+    "下去",
+    "上去"
+   ],
+   "answer": 0,
+   "explanation": "「～し始める」は 動詞 ＋ 起来（52番・先生の強調点）。",
+   "zh": "她们笑起来了。",
+   "py": "Tāmen xiàoqǐlai le.",
+   "ja": "彼女たちは笑い出しました。"
+  },
+  {
+   "id": "Q52-02",
+   "grammarId": "G52",
+   "lesson": 15,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "我要坚持（　）。",
+   "promptJa": "私は頑張り続けていかねばなりません。",
+   "choices": [
+    "起来",
+    "上去",
+    "下来",
+    "下去"
+   ],
+   "answer": 3,
+   "explanation": "「～し続ける」は 動詞 ＋ 下去（52番・先生の強調点）。",
+   "zh": "我要坚持下去。",
+   "py": "Wǒ yào jiānchíxiàqu.",
+   "ja": "私は頑張り続けていかねばなりません。"
+  },
+  {
+   "id": "Q52-03",
+   "grammarId": "G52",
+   "lesson": 15,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "这个菜吃（　）不太好吃。",
+   "promptJa": "この料理は食べてみるとあまりおいしくない。",
+   "choices": [
+    "下去",
+    "起来",
+    "过来",
+    "上来"
+   ],
+   "answer": 1,
+   "explanation": "吃起来＝実際に食べてみると（52番・先生の強調点）。",
+   "zh": "这个菜吃起来不太好吃。",
+   "py": "Zhège cài chīqǐlai bú tài hǎochī.",
+   "ja": "この料理は食べてみるとあまりおいしくない。"
+  },
+  {
+   "id": "Q52-04",
+   "grammarId": "G52",
+   "lesson": 15,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "请你看下去。",
+   "answer": true,
+   "explanation": "看下去＝読み続ける（52番）。正しい文。",
+   "zh": "请你看下去。",
+   "py": "Qǐng nǐ kànxiàqu.",
+   "ja": "どうぞ読み続けて下さい。"
+  },
+  {
+   "id": "Q52-05",
+   "grammarId": "G52",
+   "lesson": 15,
+   "type": "transform",
+   "teacherPoint": true,
+   "instruction": "可能補語の否定にしなさい（もう学び続けられない）。",
+   "prompt": "我学得下去。",
+   "choices": [
+    "我没学下去。",
+    "我学不下去。",
+    "我不学得下去。",
+    "我学下不去。"
+   ],
+   "answer": 1,
+   "explanation": "下去 も可能補語になる：学得下去／学不下去（52番・先生の強調点）。",
+   "zh": "我学不下去。",
+   "py": "Wǒ xuébuxiàqu.",
+   "ja": "私はもう学び続けられません。"
+  },
+  {
+   "id": "Q52-06",
+   "grammarId": "G52",
+   "lesson": 15,
+   "type": "order",
+   "teacherPoint": true,
+   "promptJa": "彼は見たところ忙しそうだ。",
+   "tokens": [
+    "他",
+    "看起来",
+    "很",
+    "忙"
+   ],
+   "answers": [
+    [
+     "他",
+     "看起来",
+     "很",
+     "忙"
+    ]
+   ],
+   "explanation": "看起来＝見た目で判断すると（52番・先生の強調点）。",
+   "zh": "他看起来很忙。",
+   "py": "Tā kànqǐlai hěn máng.",
+   "ja": "彼は見たところ忙しそうだ。"
+  },
+  {
+   "id": "Q15v-01",
+   "grammarId": "G15v",
+   "lesson": 15,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "他（　）听音乐（　）学习。",
+   "promptJa": "彼は音楽を聞きながら勉強します。",
+   "choices": [
+    "又・又",
+    "一边・一边",
+    "也・也",
+    "还・还"
+   ],
+   "answer": 1,
+   "explanation": "何かをしながらもう一つのことをする＝一边～一边～（単語表・先生の強調点）。",
+   "zh": "他一边听音乐一边学习。",
+   "py": "Tā yìbiān tīng yīnyuè yìbiān xuéxí.",
+   "ja": "彼は音楽を聞きながら勉強します。"
+  },
+  {
+   "id": "Q15v-02",
+   "grammarId": "G15v",
+   "lesson": 15,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "あなたはアルバイトしながら学校に通うことができます。",
+   "tokens": [
+    "你",
+    "可以",
+    "一边",
+    "打工",
+    "一边",
+    "上学"
+   ],
+   "answers": [
+    [
+     "你",
+     "可以",
+     "一边",
+     "打工",
+     "一边",
+     "上学"
+    ],
+    [
+     "你",
+     "可以",
+     "一边",
+     "上学",
+     "一边",
+     "打工"
+    ]
+   ],
+   "explanation": "一边 ＋ 動詞① ＋ 一边 ＋ 動詞②（単語表）。",
+   "zh": "你可以一边打工一边上学。",
+   "py": "Nǐ kěyǐ yìbiān dǎgōng yìbiān shàngxué.",
+   "ja": "あなたはアルバイトしながら学校に通うことができます。"
+  },
+  {
+   "id": "Q15v-03",
+   "grammarId": "G15v",
+   "lesson": 15,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "我想去日本留学，（　）生活费很贵。",
+   "promptJa": "日本に留学したいが、生活費が高い。",
+   "choices": [
+    "因为",
+    "所以",
+    "要是",
+    "但是"
+   ],
+   "answer": 3,
+   "explanation": "「しかし」は 但／但是（単語表）。",
+   "zh": "我想去日本留学，但是生活费很贵。",
+   "py": "Wǒ xiǎng qù Rìběn liúxué, dànshì shēnghuófèi hěn guì.",
+   "ja": "日本に留学したいが、生活費が高い。"
+  },
+  {
+   "id": "Q53-01",
+   "grammarId": "G53",
+   "lesson": 16,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "你想见谁，就去见（　）。",
+   "promptJa": "会いたい人に誰でも会いに行って。",
+   "choices": [
+    "怎么",
+    "哪儿",
+    "谁",
+    "什么"
+   ],
+   "answer": 2,
+   "explanation": "前の疑問詞（谁）を同じ疑問詞で受ける（53番・先生の強調点）。",
+   "zh": "你想见谁，就去见谁。",
+   "py": "Nǐ xiǎng jiàn shéi, jiù qù jiàn shéi.",
+   "ja": "会いたい人に誰でも会いに行って。"
+  },
+  {
+   "id": "Q53-02",
+   "grammarId": "G53",
+   "lesson": 16,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "能拿多少就拿（　）。",
+   "promptJa": "持っていけるだけ持っていく。",
+   "choices": [
+    "谁",
+    "什么",
+    "多少",
+    "几"
+   ],
+   "answer": 2,
+   "explanation": "能拿多少就拿多少（53番・先生の強調点）。",
+   "zh": "能拿多少就拿多少。",
+   "py": "Néng ná duōshao jiù ná duōshao.",
+   "ja": "持っていけるだけ持っていく。"
+  },
+  {
+   "id": "Q53-03",
+   "grammarId": "G53",
+   "lesson": 16,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "欲しいものを何でも取りなさい。",
+   "tokens": [
+    "你",
+    "要",
+    "什么",
+    "就",
+    "拿",
+    "什么"
+   ],
+   "answers": [
+    [
+     "你",
+     "要",
+     "什么",
+     "就",
+     "拿",
+     "什么"
+    ]
+   ],
+   "explanation": "疑問詞～ ＋ 就 ＋ 同じ疑問詞～（53番）。",
+   "zh": "你要什么就拿什么。",
+   "py": "Nǐ yào shénme jiù ná shénme.",
+   "ja": "欲しいものを何でも取りなさい。"
+  },
+  {
+   "id": "Q53-04",
+   "grammarId": "G53",
+   "lesson": 16,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "你想怎么办就什么办。",
+   "answer": false,
+   "explanation": "前後で同じ疑問詞を使う（53番）。正しくは 你想怎么办就怎么办。",
+   "zh": "你想怎么办就怎么办。",
+   "py": "Nǐ xiǎng zěnme bàn jiù zěnme bàn.",
+   "ja": "あなたがしたいようにしなさい。"
+  },
+  {
+   "id": "Q53-05",
+   "grammarId": "G53",
+   "lesson": 16,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "你想去哪儿，我们就去（　）。",
+   "promptJa": "あなたが行きたいところに私たちは行きます。",
+   "choices": [
+    "哪儿",
+    "谁",
+    "几",
+    "什么"
+   ],
+   "answer": 0,
+   "explanation": "哪儿～就…哪儿（53番）。",
+   "zh": "你想去哪儿，我们就去哪儿。",
+   "py": "Nǐ xiǎng qù nǎr, wǒmen jiù qù nǎr.",
+   "ja": "あなたが行きたいところに私たちは行きます。"
+  },
+  {
+   "id": "Q54-01",
+   "grammarId": "G54",
+   "lesson": 16,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "他（　）自行车也不会骑。",
+   "promptJa": "彼は自転車さえも乗れません。",
+   "choices": [
+    "一点儿",
+    "都",
+    "连",
+    "也"
+   ],
+   "answer": 2,
+   "explanation": "「～でさえ」は 连 ＋ 名詞 ＋ 也(都)（54番・先生の強調点）。",
+   "zh": "他连自行车也不会骑。",
+   "py": "Tā lián zìxíngchē yě bú huì qí.",
+   "ja": "彼は自転車さえも乗れません。"
+  },
+  {
+   "id": "Q54-02",
+   "grammarId": "G54",
+   "lesson": 16,
+   "type": "judge",
+   "teacherPoint": true,
+   "prompt": "那件事连我都知道。",
+   "answer": true,
+   "explanation": "连～也(都) の後ろは肯定でもよい（54番・先生の強調点）。51番の 一点儿也 は否定のみ。正しい文。",
+   "zh": "那件事连我都知道。",
+   "py": "Nà jiàn shì lián wǒ dōu zhīdao.",
+   "ja": "そのことは私でさえも知っています。"
+  },
+  {
+   "id": "Q54-03",
+   "grammarId": "G54",
+   "lesson": 16,
+   "type": "transform",
+   "teacherPoint": true,
+   "instruction": "「连」を使って「1元さえ持っていない」という文にしなさい。",
+   "prompt": "我没有钱。",
+   "choices": [
+    "我连一块钱也有没。",
+    "连我一块钱没有也。",
+    "我一块钱连也没有。",
+    "我连一块钱也没有。"
+   ],
+   "answer": 3,
+   "explanation": "连 ＋ 極端な例（一块钱）＋ 也(都) ＋ 動詞句（54番・先生の強調点）。",
+   "zh": "我连一块钱也没有。",
+   "py": "Wǒ lián yí kuài qián yě méiyǒu.",
+   "ja": "私は1元さえ持っていません。"
+  },
+  {
+   "id": "Q54-04",
+   "grammarId": "G54",
+   "lesson": 16,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "彼は中国語の小説でさえも読んで分かります。",
+   "tokens": [
+    "他",
+    "连",
+    "中文",
+    "小说",
+    "也",
+    "看得懂"
+   ],
+   "answers": [
+    [
+     "他",
+     "连",
+     "中文",
+     "小说",
+     "也",
+     "看得懂"
+    ]
+   ],
+   "explanation": "连 ＋ 名詞 ＋ 也 ＋ 肯定の動詞句（54番）。",
+   "zh": "他连中文小说也看得懂。",
+   "py": "Tā lián Zhōngwén xiǎoshuō yě kàndedǒng.",
+   "ja": "彼は中国語の小説でさえも読んで分かります。"
+  },
+  {
+   "id": "Q54-05",
+   "grammarId": "G54",
+   "lesson": 16,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "一年以前，我连拼音（　）不会。",
+   "promptJa": "1年前は私はピンインでさえもできませんでした。",
+   "choices": [
+    "都",
+    "就",
+    "还",
+    "才"
+   ],
+   "answer": 0,
+   "explanation": "连～都(也)（54番）。",
+   "zh": "一年以前，我连拼音都不会。",
+   "py": "Yì nián yǐqián, wǒ lián pīnyīn dōu bú huì.",
+   "ja": "1年前は私はピンインでさえもできませんでした。"
+  },
+  {
+   "id": "Q55-01",
+   "grammarId": "G55",
+   "lesson": 16,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "要是有时间，（　）来我家玩儿吧。",
+   "promptJa": "暇があるなら、私の家に遊びにいらっしゃい。",
+   "choices": [
+    "就",
+    "但是",
+    "才",
+    "所以"
+   ],
+   "answer": 0,
+   "explanation": "要是／如果 と 就 は決まった組み合わせ（55番・先生の強調点）。",
+   "zh": "要是有时间，就来我家玩儿吧。",
+   "py": "Yàoshi yǒu shíjiān, jiù lái wǒ jiā wánr ba.",
+   "ja": "暇があるなら、私の家に遊びにいらっしゃい。"
+  },
+  {
+   "id": "Q55-02",
+   "grammarId": "G55",
+   "lesson": 16,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "（　）太贵，所以我没买。",
+   "promptJa": "高すぎるので、私は買いませんでした。",
+   "choices": [
+    "因为",
+    "但是",
+    "要是",
+    "虽然"
+   ],
+   "answer": 0,
+   "explanation": "因为～，所以…「～なので…」（55番）。",
+   "zh": "因为太贵，所以我没买。",
+   "py": "Yīnwèi tài guì, suǒyǐ wǒ méi mǎi.",
+   "ja": "高すぎるので、私は買いませんでした。"
+  },
+  {
+   "id": "Q55-03",
+   "grammarId": "G55",
+   "lesson": 16,
+   "type": "choice",
+   "teacherPoint": false,
+   "prompt": "我虽然想买汽车，（　）没有钱。",
+   "promptJa": "私は車を買いたいけれども、お金がありません。",
+   "choices": [
+    "就",
+    "因为",
+    "但是",
+    "所以"
+   ],
+   "answer": 2,
+   "explanation": "虽然～，但是…「～だけれども、しかし…」（55番）。",
+   "zh": "我虽然想买汽车，但是没有钱。",
+   "py": "Wǒ suīrán xiǎng mǎi qìchē, dànshì méiyǒu qián.",
+   "ja": "私は車を買いたいけれども、お金がありません。"
+  },
+  {
+   "id": "Q55-04",
+   "grammarId": "G55",
+   "lesson": 16,
+   "type": "judge",
+   "teacherPoint": true,
+   "prompt": "如果下午有时间的话，就去看电影吧。",
+   "answer": true,
+   "explanation": "如果～的话，就… も仮定（55番・先生の強調点）。正しい文。",
+   "zh": "如果下午有时间的话，就去看电影吧。",
+   "py": "Rúguǒ xiàwǔ yǒu shíjiān de huà, jiù qù kàn diànyǐng ba.",
+   "ja": "もし午後時間があるなら、映画を見に行きましょう。"
+  },
+  {
+   "id": "Q55-05",
+   "grammarId": "G55",
+   "lesson": 16,
+   "type": "order",
+   "teacherPoint": false,
+   "promptJa": "もしあなたが行くのなら、私にメールを下さい。",
+   "tokens": [
+    "要是",
+    "你",
+    "去",
+    "就",
+    "给",
+    "我",
+    "发",
+    "伊妹儿"
+   ],
+   "answers": [
+    [
+     "要是",
+     "你",
+     "去",
+     "就",
+     "给",
+     "我",
+     "发",
+     "伊妹儿"
+    ]
+   ],
+   "explanation": "要是～，就…（55番）。",
+   "zh": "要是你去，就给我发伊妹儿。",
+   "py": "Yàoshi nǐ qù, jiù gěi wǒ fā yīmèir.",
+   "ja": "もしあなたが行くのなら、私にメールを下さい。"
+  },
+  {
+   "id": "Q55-06",
+   "grammarId": "G55",
+   "lesson": 16,
+   "type": "transform",
+   "teacherPoint": false,
+   "instruction": "「因为～，所以…」の文にしなさい。",
+   "prompt": "天气不好。我们不去。",
+   "choices": [
+    "因为天气不好，所以我们不去。",
+    "虽然天气不好，所以我们不去。",
+    "因为天气不好，但是我们不去。",
+    "所以天气不好，因为我们不去。"
+   ],
+   "answer": 0,
+   "explanation": "因为（理由），所以（結果）（55番）。",
+   "zh": "因为天气不好，所以我们不去。",
+   "py": "Yīnwèi tiānqì bù hǎo, suǒyǐ wǒmen bú qù.",
+   "ja": "天気が悪いので、私たちは行きません。"
+  },
+  {
+   "id": "Q16x-01",
+   "grammarId": "G16x",
+   "lesson": 16,
+   "type": "choice",
+   "teacherPoint": true,
+   "prompt": "我们（　）你开送别会。",
+   "promptJa": "私たちはあなたのために送別会を開きます。",
+   "choices": [
+    "为",
+    "离",
+    "对",
+    "从"
+   ],
+   "answer": 0,
+   "explanation": "目的「～のために」は介詞 为（授業の補足・先生の強調点）。",
+   "zh": "我们为你开送别会。",
+   "py": "Wǒmen wèi nǐ kāi sòngbiéhuì.",
+   "ja": "私たちはあなたのために送別会を開きます。"
+  },
+  {
+   "id": "Q16x-02",
+   "grammarId": "G16x",
+   "lesson": 16,
+   "type": "judge",
+   "teacherPoint": false,
+   "prompt": "我们开送别会为你。",
+   "answer": false,
+   "explanation": "介詞句（为～）は動詞の前に置く（授業の補足）。正しくは 我们为你开送别会。",
+   "zh": "我们为你开送别会。",
+   "py": "Wǒmen wèi nǐ kāi sòngbiéhuì.",
+   "ja": "私たちはあなたのために送別会を開きます。"
+  },
+  {
+   "id": "Q03-05",
+   "grammarId": "G03",
+   "lesson": 1,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "あなたは中国の留学生ですか。",
+   "choices": [
+    "你是留学生中国吗？",
+    "你中国留学生吗？",
+    "你是中国留学生吗？",
+    "你是不是中国留学生吗？"
+   ],
+   "answer": 2,
+   "explanation": "文末に 吗 をつけるだけ（3番）。反復疑問文（是不是）に 吗 はつけない。",
+   "zh": "你是中国留学生吗？",
+   "py": "Nǐ shì Zhōngguó liúxuéshēng ma?",
+   "ja": "あなたは中国の留学生ですか。",
+   "source": "challenge-1-1"
+  },
+  {
+   "id": "Q02-05",
+   "grammarId": "G02",
+   "lesson": 1,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "彼女は大学生ではありません。",
+   "choices": [
+    "她不是大学生。",
+    "他不是大学生。",
+    "她是不大学生。",
+    "她没是大学生。"
+   ],
+   "answer": 0,
+   "explanation": "「彼女」は 她。是 の否定は 不是（1・2番）。",
+   "zh": "她不是大学生。",
+   "py": "Tā bú shì dàxuéshēng.",
+   "ja": "彼女は大学生ではありません。",
+   "source": "challenge-1-2",
+   "note": "「彼女」なので 她"
+  },
+  {
+   "id": "Q04-05",
+   "grammarId": "G04",
+   "lesson": 1,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "彼は張文と言います。",
+   "choices": [
+    "他叫是张文。",
+    "他是叫张文。",
+    "他叫张文。",
+    "他姓张文。"
+   ],
+   "answer": 2,
+   "explanation": "フルネームは 叫、姓 は名字だけ（4番）。",
+   "zh": "他叫张文。",
+   "py": "Tā jiào Zhāng Wén.",
+   "ja": "彼は張文と言います。",
+   "source": "challenge-1-3",
+   "note": "フルネームなので 叫（姓 は名字だけ）"
+  },
+  {
+   "id": "Q21-06",
+   "grammarId": "G21",
+   "lesson": 6,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "私の家には本がたくさんあります。",
+   "choices": [
+    "我家有书很多。",
+    "我家有很多书。",
+    "我家在很多书。",
+    "很多书有我家。"
+   ],
+   "answer": 1,
+   "explanation": "「場所 ＋ 有 ＋ もの」（21番）。很多 は名詞の前。",
+   "zh": "我家有很多书。",
+   "py": "Wǒ jiā yǒu hěn duō shū.",
+   "ja": "私の家には本がたくさんあります。",
+   "source": "challenge-6-1"
+  },
+  {
+   "id": "Q23-06",
+   "grammarId": "G23",
+   "lesson": 6,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "あなたの誕生日は何月何日ですか。",
+   "choices": [
+    "你的生日是几月几号吗？",
+    "你的生日是几月几号？",
+    "你的生日是几号几月？",
+    "你的生日是几月几点？"
+   ],
+   "answer": 1,
+   "explanation": "～月～号。疑問詞 几 の文に 吗 はつけない（7・23番）。",
+   "zh": "你的生日是几月几号？",
+   "py": "Nǐ de shēngri shì jǐ yuè jǐ hào?",
+   "ja": "あなたの誕生日は何月何日ですか。",
+   "source": "challenge-6-2"
+  },
+  {
+   "id": "Q22-05",
+   "grammarId": "G22",
+   "lesson": 6,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "午後私はスーパーへ買い物に行く。",
+   "choices": [
+    "下午我买东西去超市。",
+    "下午我在超市去买东西。",
+    "下午我超市去买东西。",
+    "下午我去超市买东西。"
+   ],
+   "answer": 3,
+   "explanation": "連動文は動作の順：去 ＋ 場所 ＋ 動詞（22番）。",
+   "zh": "下午我去超市买东西。",
+   "py": "Xiàwǔ wǒ qù chāoshì mǎi dōngxi.",
+   "ja": "午後私はスーパーへ買い物に行く。",
+   "source": "challenge-6-3"
+  },
+  {
+   "id": "Q25-06",
+   "grammarId": "G25",
+   "lesson": 7,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "私は漫画を買いたい。",
+   "choices": [
+    "我想漫画买。",
+    "我想买漫画。",
+    "我买想漫画。",
+    "我想买了漫画。"
+   ],
+   "answer": 1,
+   "explanation": "想 ＋ 動詞 ＋ 目的語（25番）。",
+   "zh": "我想买漫画。",
+   "py": "Wǒ xiǎng mǎi mànhuà.",
+   "ja": "私は漫画を買いたい。",
+   "source": "challenge-7-1"
+  },
+  {
+   "id": "Q26-06",
+   "grammarId": "G26",
+   "lesson": 7,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "彼の家は学校から近い。",
+   "choices": [
+    "他家在学校很近。",
+    "他家离学校很近。",
+    "他家离学校近很。",
+    "他家从学校很近。"
+   ],
+   "answer": 1,
+   "explanation": "距離を言う「～から」は 离（26番）。很 は形容詞の前。",
+   "zh": "他家离学校很近。",
+   "py": "Tā jiā lí xuéxiào hěn jìn.",
+   "ja": "彼の家は学校から近い。",
+   "source": "challenge-7-2"
+  },
+  {
+   "id": "Q27-07",
+   "grammarId": "G27",
+   "lesson": 7,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "李さんは来ましたか。— 来ました。",
+   "choices": [
+    "小李来过吗？— 来过。",
+    "小李来吗？— 来了。",
+    "小李来了吗？— 没来。",
+    "小李来了吗？— 来了。"
+   ],
+   "answer": 3,
+   "explanation": "完了の疑問は ～了吗？、答えは 来了（27番）。",
+   "zh": "小李来了吗？— 来了。",
+   "py": "Xiǎo Lǐ lái le ma? — Lái le.",
+   "ja": "李さんは来ましたか。— 来ました。",
+   "source": "challenge-7-3"
+  },
+  {
+   "id": "Q27-08",
+   "grammarId": "G27",
+   "lesson": 7,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "彼らは北京ダックを食べませんでした。",
+   "choices": [
+    "他们不吃北京烤鸭。",
+    "他们没吃了北京烤鸭。",
+    "他们没(有)吃北京烤鸭。",
+    "他们没有吃过北京烤鸭。"
+   ],
+   "answer": 2,
+   "explanation": "完了の否定は 没(有) ＋ 動詞。了 はつけない（27番）。不吃 は「食べない（習慣・意志）」、没吃过 は「食べたことがない」。",
+   "zh": "他们没(有)吃北京烤鸭。",
+   "py": "Tāmen méi(yǒu) chī Běijīng kǎoyā.",
+   "ja": "彼らは北京ダックを食べませんでした。",
+   "source": "challenge-7-4"
+  },
+  {
+   "id": "Q28-07",
+   "grammarId": "G28",
+   "lesson": 8,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "彼女は中華料理を作ることができます。",
+   "choices": [
+    "她做会中国菜。",
+    "她会中国菜做。",
+    "她会做中国菜。",
+    "他会做中国菜。"
+   ],
+   "answer": 2,
+   "explanation": "「彼女」は 她。習得してできるのは 会 ＋ 動詞 ＋ 目的語（28番）。",
+   "zh": "她会做中国菜。",
+   "py": "Tā huì zuò Zhōngguócài.",
+   "ja": "彼女は中華料理を作ることができます。",
+   "source": "challenge-8-1"
+  },
+  {
+   "id": "Q29-06",
+   "grammarId": "G29",
+   "lesson": 8,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "彼は桂林へ行ったことがありません。",
+   "choices": [
+    "他没(有)去过桂林。",
+    "他不去过桂林。",
+    "他没去了桂林。",
+    "他没去桂林过。"
+   ],
+   "answer": 0,
+   "explanation": "経験の否定は 没(有) ＋ 動詞 ＋ 过（29番）。",
+   "zh": "他没(有)去过桂林。",
+   "py": "Tā méi(yǒu) qùguo Guìlín.",
+   "ja": "彼は桂林へ行ったことがありません。",
+   "source": "challenge-8-2"
+  },
+  {
+   "id": "Q30-06",
+   "grammarId": "G30",
+   "lesson": 8,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "私は30分泳ぎました。",
+   "choices": [
+    "我三十分钟游了。",
+    "我游了三十分钟。",
+    "我游了三十点。",
+    "我游了三十个分钟。"
+   ],
+   "answer": 1,
+   "explanation": "動詞 ＋ 了 ＋ 時間量。「30分間」は 三十分钟（30番）。",
+   "zh": "我游了三十分钟。",
+   "py": "Wǒ yóule sānshí fēnzhōng.",
+   "ja": "私は30分泳ぎました。",
+   "source": "challenge-8-3"
+  },
+  {
+   "id": "Q30-07",
+   "grammarId": "G30",
+   "lesson": 8,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "彼は日本に2回来たことがあります。",
+   "choices": [
+    "他来日本过两次。",
+    "他来过日本两次。",
+    "他来了日本两次。",
+    "他两次来过日本。"
+   ],
+   "answer": 1,
+   "explanation": "「～したことがある」は 过。回数は動詞（＋过）の後ろ（29・30番）。",
+   "zh": "他来过日本两次。",
+   "py": "Tā láiguo Rìběn liǎng cì.",
+   "ja": "彼は日本に2回来たことがあります。",
+   "source": "challenge-8-4"
+  },
+  {
+   "id": "Q31-07",
+   "grammarId": "G31",
+   "lesson": 9,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "昨日私は母に手紙を書きました。",
+   "choices": [
+    "昨天我给妈妈写信了。",
+    "昨天我给妈妈写信过。",
+    "昨天我对妈妈写信了。",
+    "昨天我妈妈给写信了。"
+   ],
+   "answer": 0,
+   "explanation": "给 ＋ 人 ＋ 動詞「～に…する」（31番）。",
+   "zh": "昨天我给妈妈写信了。",
+   "py": "Zuótiān wǒ gěi māma xiě xìn le.",
+   "ja": "昨日私は母に手紙を書きました。",
+   "source": "challenge-9-1"
+  },
+  {
+   "id": "Q31-08",
+   "grammarId": "G31",
+   "lesson": 9,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "彼は中国武術に興味をもっています。",
+   "choices": [
+    "他对中国武术感兴趣。",
+    "他感兴趣对中国武术。",
+    "他对中国武术有兴趣感。",
+    "他给中国武术感兴趣。"
+   ],
+   "answer": 0,
+   "explanation": "对～感兴趣 はフレーズで覚える。介詞句は動詞の前（31番）。",
+   "zh": "他对中国武术感兴趣。",
+   "py": "Tā duì Zhōngguó wǔshù gǎn xìngqù.",
+   "ja": "彼は中国武術に興味をもっています。",
+   "source": "challenge-9-2"
+  },
+  {
+   "id": "Q32-06",
+   "grammarId": "G32",
+   "lesson": 9,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "弟はテレビを見ています。",
+   "choices": [
+    "弟弟在看了电视。",
+    "弟弟在看电视(呢)。",
+    "弟弟没看电视。",
+    "弟弟看电视在呢。"
+   ],
+   "answer": 1,
+   "explanation": "進行は 在 ＋ 動詞（＋呢）（32番）。了 は使わない。",
+   "zh": "弟弟在看电视(呢)。",
+   "py": "Dìdi zài kàn diànshì (ne).",
+   "ja": "弟はテレビを見ています。",
+   "source": "challenge-9-3"
+  },
+  {
+   "id": "Q34-06",
+   "grammarId": "G34",
+   "lesson": 9,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "もうすぐ冬休みになります。",
+   "choices": [
+    "放寒假快了。",
+    "快放寒假了。",
+    "已经放寒假了。",
+    "快放寒假。"
+   ],
+   "answer": 1,
+   "explanation": "快 ＋ 動詞 ＋ 了。文末の 了 は必要（34番）。已经 は「もう～した」。",
+   "zh": "快放寒假了。",
+   "py": "Kuài fàng hánjià le.",
+   "ja": "もうすぐ冬休みになります。",
+   "source": "challenge-9-4"
+  },
+  {
+   "id": "Q35-07",
+   "grammarId": "G35",
+   "lesson": 10,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "私たちは第10課を学び終わりました。",
+   "choices": [
+    "我们学第十课完了。",
+    "我们学完第十课了。",
+    "我们学了第十课完。",
+    "我们没学完第十课。"
+   ],
+   "answer": 1,
+   "explanation": "動詞 ＋ 結果補語（学完）＋ 目的語 ＋ 了（35番）。",
+   "zh": "我们学完第十课了。",
+   "py": "Wǒmen xuéwán dì shí kè le.",
+   "ja": "私たちは第10課を学び終わりました。",
+   "source": "challenge-10-1"
+  },
+  {
+   "id": "Q36-08",
+   "grammarId": "G36",
+   "lesson": 10,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "私は中国語を話すのが上手ではありません。",
+   "choices": [
+    "我说中文得不好。",
+    "我中文说不得好。",
+    "我说中文不说得好。",
+    "我(说)中文说得不好。"
+   ],
+   "answer": 3,
+   "explanation": "目的語があるときは動詞を繰り返す。否定は 得 ＋ 不 ＋ 形容詞（36番）。",
+   "zh": "我(说)中文说得不好。",
+   "py": "Wǒ (shuō) Zhōngwén shuō de bù hǎo.",
+   "ja": "私は中国語を話すのが上手ではありません。",
+   "source": "challenge-10-2"
+  },
+  {
+   "id": "Q35-08",
+   "grammarId": "G35",
+   "lesson": 10,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "彼女の話をあなたは聞いて分かりましたか。",
+   "choices": [
+    "她的话你懂听了吗？",
+    "她的话你听得懂了吗？",
+    "她的话你听懂了吗？",
+    "她的话你听懂过吗？"
+   ],
+   "answer": 2,
+   "explanation": "1回の出来事「聞いて分かったか」は結果補語 听懂了（35番）。可能補語に 了 は使わない（41番）。",
+   "zh": "她的话你听懂了吗？",
+   "py": "Tā de huà nǐ tīngdǒng le ma?",
+   "ja": "彼女の話をあなたは聞いて分かりましたか。",
+   "source": "challenge-10-3"
+  },
+  {
+   "id": "Q37-06",
+   "grammarId": "G37",
+   "lesson": 10,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "あなたは北京へ行きたいですか、それとも上海へ行きたいですか。",
+   "choices": [
+    "你想去北京和想去上海？",
+    "你想去北京或者想去上海？",
+    "你想去北京还是想去上海吗？",
+    "你想去北京还是想去上海？"
+   ],
+   "answer": 3,
+   "explanation": "疑問文の「それとも」は 还是。吗 はつけない（37番）。",
+   "zh": "你想去北京还是想去上海？",
+   "py": "Nǐ xiǎng qù Běijīng háishi xiǎng qù Shànghǎi?",
+   "ja": "あなたは北京へ行きたいですか、それとも上海へ行きたいですか。",
+   "source": "challenge-10-4"
+  },
+  {
+   "id": "Q38-06",
+   "grammarId": "G38",
+   "lesson": 11,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "彼は駆け下りて来ました。",
+   "choices": [
+    "他跑来下了。",
+    "他下来跑了。",
+    "他跑下去了。",
+    "他跑下来了。"
+   ],
+   "answer": 3,
+   "explanation": "駆け下りて「来る」（話し手に近づく）は 跑下来（38番）。",
+   "zh": "他跑下来了。",
+   "py": "Tā pǎoxiàlai le.",
+   "ja": "彼は駆け下りて来ました。",
+   "source": "challenge-11-1"
+  },
+  {
+   "id": "Q39-06",
+   "grammarId": "G39",
+   "lesson": 11,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "私は自転車をここに置きました。",
+   "choices": [
+    "我把自行车放这儿在了。",
+    "我把自行车放在这儿了。",
+    "他把自行车放在这儿了。",
+    "我自行车把放在这儿了。"
+   ],
+   "answer": 1,
+   "explanation": "「私は」なので 我。主語 ＋ 把 ＋ 目的語 ＋ 放在 ＋ 場所（39番）。",
+   "zh": "我把自行车放在这儿了。",
+   "py": "Wǒ bǎ zìxíngchē fàngzài zhèr le.",
+   "ja": "私は自転車をここに置きました。",
+   "source": "challenge-11-2",
+   "note": "「私は」なので 我"
+  },
+  {
+   "id": "Q40-07",
+   "grammarId": "G40",
+   "lesson": 11,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "彼女の携帯電話はあなたのと同じです。",
+   "choices": [
+    "她的手机比你的一样。",
+    "她的手机跟你的一样。",
+    "她的手机一样跟你的。",
+    "她的手机跟你的不一样。"
+   ],
+   "answer": 1,
+   "explanation": "A ＋ 跟 ＋ B ＋ 一样「AはBと同じ」（40番）。",
+   "zh": "她的手机跟你的一样。",
+   "py": "Tā de shǒujī gēn nǐ de yíyàng.",
+   "ja": "彼女の携帯電話はあなたのと同じです。",
+   "source": "challenge-11-3"
+  },
+  {
+   "id": "Q40-08",
+   "grammarId": "G40",
+   "lesson": 11,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "このパソコンはあのパソコンほど高くありません。",
+   "choices": [
+    "这个电脑那个电脑没有贵。",
+    "这个电脑没有那个电脑贵。",
+    "这个电脑没有那个电脑高。",
+    "这个电脑比那个电脑不贵。"
+   ],
+   "answer": 1,
+   "explanation": "比較の否定は A ＋ 没有 ＋ B ＋ 形容詞。値段が高い は 贵（40番）。",
+   "zh": "这个电脑没有那个电脑贵。",
+   "py": "Zhège diànnǎo méiyǒu nàge diànnǎo guì.",
+   "ja": "このパソコンはあのパソコンほど高くありません。",
+   "source": "challenge-11-4",
+   "note": "値段が高い＝贵"
+  },
+  {
+   "id": "Q41-07",
+   "grammarId": "G41",
+   "lesson": 12,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "あなたは中国語の小説を読んで分かりますか。",
+   "choices": [
+    "你看得懂中文小说吗？",
+    "你看懂得中文小说吗？",
+    "你看不懂得中文小说吗？",
+    "你看得懂中文小说了吗？"
+   ],
+   "answer": 0,
+   "explanation": "可能補語 動詞 ＋ 得 ＋ 補語（看得懂）。了 は使わない（41番）。",
+   "zh": "你看得懂中文小说吗？",
+   "py": "Nǐ kàndedǒng Zhōngwén xiǎoshuō ma?",
+   "ja": "あなたは中国語の小説を読んで分かりますか。",
+   "source": "challenge-12-1"
+  },
+  {
+   "id": "Q42-06",
+   "grammarId": "G42",
+   "lesson": 12,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "私にコーヒーを1杯ください。",
+   "choices": [
+    "给我咖啡一杯。",
+    "我给一杯咖啡。",
+    "给一杯咖啡我。",
+    "给我一杯咖啡。"
+   ],
+   "answer": 3,
+   "explanation": "给 ＋ 人 ＋ もの（42番）。数量詞は名詞の前。",
+   "zh": "给我一杯咖啡。",
+   "py": "Gěi wǒ yì bēi kāfēi.",
+   "ja": "私にコーヒーを1杯ください。",
+   "source": "challenge-12-2"
+  },
+  {
+   "id": "Q43-07",
+   "grammarId": "G43",
+   "lesson": 12,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "彼はいつ行ったのですか。",
+   "choices": [
+    "他是什么时候去的吗？",
+    "他是什么时候去了？",
+    "他是什么时候去的？",
+    "他什么时候是去的？"
+   ],
+   "answer": 2,
+   "explanation": "是 ＋ 時間 ＋ 動詞 ＋ 的。疑問詞の文に 吗 はつけない（43番）。",
+   "zh": "他是什么时候去的？",
+   "py": "Tā shì shénme shíhou qù de?",
+   "ja": "彼はいつ行ったのですか。",
+   "source": "challenge-12-3"
+  },
+  {
+   "id": "Q43-08",
+   "grammarId": "G43",
+   "lesson": 12,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "私たちは飛行機で来たのではありません。",
+   "choices": [
+    "我们是不坐飞机来的。",
+    "我们不是坐飞机来的。",
+    "我们没是坐飞机来的。",
+    "我们不坐飞机来了。"
+   ],
+   "answer": 1,
+   "explanation": "是～的 の否定は 不是～的（43番）。",
+   "zh": "我们不是坐飞机来的。",
+   "py": "Wǒmen bú shì zuò fēijī lái de.",
+   "ja": "私たちは飛行機で来たのではありません。",
+   "source": "challenge-12-4"
+  },
+  {
+   "id": "Q44-05",
+   "grammarId": "G44",
+   "lesson": 13,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "彼は仕事が忙しくありません。",
+   "choices": [
+    "他不工作忙。",
+    "他工作不忙。",
+    "他工作忙不。",
+    "他工作没忙。"
+   ],
+   "answer": 1,
+   "explanation": "主述述語文：他 ＋ 工作 ＋ 不忙（44番）。形容詞の否定は 不。",
+   "zh": "他工作不忙。",
+   "py": "Tā gōngzuò bù máng.",
+   "ja": "彼は仕事が忙しくありません。",
+   "source": "challenge-13-1"
+  },
+  {
+   "id": "Q45-06",
+   "grammarId": "G45",
+   "lesson": 13,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "明日あなたは来る必要はありません。",
+   "choices": [
+    "明天你没用来。",
+    "明天你不要来。",
+    "明天你不得来。",
+    "明天你不用来。"
+   ],
+   "answer": 3,
+   "explanation": "「～する必要はない」は 不用（45番）。不要来 は「来るな」の禁止。",
+   "zh": "明天你不用来。",
+   "py": "Míngtiān nǐ búyòng lái.",
+   "ja": "明日あなたは来る必要はありません。",
+   "source": "challenge-13-2"
+  },
+  {
+   "id": "Q46-07",
+   "grammarId": "G46",
+   "lesson": 13,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "劉さんは皆に褒められました。",
+   "choices": [
+    "小刘把大家表扬了。",
+    "小刘被大家批评了。",
+    "小刘被大家表扬了。",
+    "大家被小刘表扬了。"
+   ],
+   "answer": 2,
+   "explanation": "受身：主語 ＋ 被 ＋ 行為者 ＋ 動詞 ＋ 了（46番）。褒める は 表扬。",
+   "zh": "小刘被大家表扬了。",
+   "py": "Xiǎo Liú bèi dàjiā biǎoyáng le.",
+   "ja": "劉さんは皆に褒められました。",
+   "source": "challenge-13-3"
+  },
+  {
+   "id": "Q46-08",
+   "grammarId": "G46",
+   "lesson": 13,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "私の財布は盗まれました。",
+   "choices": [
+    "我的钱包被偷了。",
+    "我的钱包叫偷了。",
+    "我的钱包让偷了。",
+    "我的钱包把偷了。"
+   ],
+   "answer": 0,
+   "explanation": "行為者を言わないときは 被 だけ（46番）。",
+   "zh": "我的钱包被偷了。",
+   "py": "Wǒ de qiánbāo bèi tōu le.",
+   "ja": "私の財布は盗まれました。",
+   "source": "challenge-13-4"
+  },
+  {
+   "id": "Q47-07",
+   "grammarId": "G47",
+   "lesson": 14,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "長らくお待たせしました。",
+   "choices": [
+    "你让久等了。",
+    "被你久等了。",
+    "让你久等了。",
+    "让久等你了。"
+   ],
+   "answer": 2,
+   "explanation": "使役 让 ＋ 兼語（你）＋ 動詞（47番）。",
+   "zh": "让你久等了。",
+   "py": "Ràng nǐ jiǔ děng le.",
+   "ja": "長らくお待たせしました。",
+   "source": "challenge-14-1"
+  },
+  {
+   "id": "Q48-06",
+   "grammarId": "G48",
+   "lesson": 14,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "明日あなたは遅刻してはいけません。",
+   "choices": [
+    "明天你不要迟到。",
+    "明天你没迟到。",
+    "明天你迟到不要。",
+    "明天你不用迟到。"
+   ],
+   "answer": 0,
+   "explanation": "禁止は 不要 ＋ 動詞（48番）。",
+   "zh": "明天你不要迟到。",
+   "py": "Míngtiān nǐ búyào chídào.",
+   "ja": "明日あなたは遅刻してはいけません。",
+   "source": "challenge-14-2"
+  },
+  {
+   "id": "Q49-06",
+   "grammarId": "G49",
+   "lesson": 14,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "これはあれより少しいい。",
+   "choices": [
+    "这个比那个有点儿好。",
+    "这个比那个一点儿好。",
+    "这个比那个很好。",
+    "这个比那个好一点儿。"
+   ],
+   "answer": 3,
+   "explanation": "比較の「少し」は形容詞の後ろに 一点儿（40・49番）。",
+   "zh": "这个比那个好一点儿。",
+   "py": "Zhège bǐ nàge hǎo yìdiǎnr.",
+   "ja": "これはあれより少しいい。",
+   "source": "challenge-14-3"
+  },
+  {
+   "id": "Q49-07",
+   "grammarId": "G49",
+   "lesson": 14,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "この辞書は少し高い。",
+   "choices": [
+    "这本词典有点儿高。",
+    "这本词典有点儿贵。",
+    "这本词典贵有点儿。",
+    "这本词典一点儿贵。"
+   ],
+   "answer": 1,
+   "explanation": "望ましくない「少し～」は 有点儿 ＋ 形容詞。値段が高い は 贵（49番）。",
+   "zh": "这本词典有点儿贵。",
+   "py": "Zhè běn cídiǎn yǒudiǎnr guì.",
+   "ja": "この辞書は少し高い。",
+   "source": "challenge-14-4"
+  },
+  {
+   "id": "Q50-06",
+   "grammarId": "G50",
+   "lesson": 15,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "黒板には何が書いてありますか。",
+   "choices": [
+    "黑板上写着什么？",
+    "在黑板上写着什么？",
+    "什么写着黑板上？",
+    "黑板上写了什么吗？"
+   ],
+   "answer": 0,
+   "explanation": "存現文：場所 ＋ 動詞 ＋ 着 ＋ もの。場所の前に 在 をつけない（50番）。",
+   "zh": "黑板上写着什么？",
+   "py": "Hēibǎn shang xiězhe shénme?",
+   "ja": "黒板には何が書いてありますか。",
+   "source": "challenge-15-1"
+  },
+  {
+   "id": "Q50-07",
+   "grammarId": "G50",
+   "lesson": 15,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "先週1人の留学生が来ました。",
+   "choices": [
+    "一个留学生上星期来。",
+    "上星期来了一个留学生。",
+    "上星期了来一个留学生。",
+    "在上星期来了一个留学生。"
+   ],
+   "answer": 1,
+   "explanation": "出現の存現文：時間 ＋ 来了 ＋ 人（50番）。",
+   "zh": "上星期来了一个留学生。",
+   "py": "Shàngxīngqī láile yí ge liúxuéshēng.",
+   "ja": "先週1人の留学生が来ました。",
+   "source": "challenge-15-2",
+   "note": "上星期（先週）は単語表にない語"
+  },
+  {
+   "id": "Q52-07",
+   "grammarId": "G52",
+   "lesson": 15,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "どうぞ話し続けて下さい。",
+   "choices": [
+    "请你说起来。",
+    "请你下去说。",
+    "请你说下来。",
+    "请你说下去。"
+   ],
+   "answer": 3,
+   "explanation": "「～し続ける」は 動詞 ＋ 下去（52番）。",
+   "zh": "请你说下去。",
+   "py": "Qǐng nǐ shuōxiàqu.",
+   "ja": "どうぞ話し続けて下さい。",
+   "source": "challenge-15-3"
+  },
+  {
+   "id": "Q51-06",
+   "grammarId": "G51",
+   "lesson": 15,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "フランス料理は私は少しも好きではありません。",
+   "choices": [
+    "法国菜我有点儿不喜欢。",
+    "法国菜我一点儿也不喜欢。",
+    "法国菜我不一点儿也喜欢。",
+    "法国菜我一点儿也喜欢。"
+   ],
+   "answer": 1,
+   "explanation": "一点儿也 ＋ 否定（51番）。有点儿不喜欢 は「少し好きではない」。",
+   "zh": "法国菜我一点儿也不喜欢。",
+   "py": "Fǎguócài wǒ yìdiǎnr yě bù xǐhuan.",
+   "ja": "フランス料理は私は少しも好きではありません。",
+   "source": "challenge-15-4"
+  },
+  {
+   "id": "Q53-06",
+   "grammarId": "G53",
+   "lesson": 16,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "あなたの書きたいように書きなさい。",
+   "choices": [
+    "你想怎么写就什么写。",
+    "你想怎么写才怎么写。",
+    "你想什么写就怎么写。",
+    "你想怎么写就怎么写。"
+   ],
+   "answer": 3,
+   "explanation": "疑問詞～ ＋ 就 ＋ 同じ疑問詞（53番）。",
+   "zh": "你想怎么写就怎么写。",
+   "py": "Nǐ xiǎng zěnme xiě jiù zěnme xiě.",
+   "ja": "あなたの書きたいように書きなさい。",
+   "source": "challenge-16-1"
+  },
+  {
+   "id": "Q54-06",
+   "grammarId": "G54",
+   "lesson": 16,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "私は彼女の誕生日でさえも忘れてしまいました。",
+   "choices": [
+    "我连她的生日都没忘。",
+    "我她的生日连都忘了。",
+    "我一点儿也忘了她的生日。",
+    "我连她的生日都忘了。"
+   ],
+   "answer": 3,
+   "explanation": "连 ＋ 名詞 ＋ 都(也) ＋ 動詞句（54番）。没忘 は「忘れていない」。",
+   "zh": "我连她的生日都忘了。",
+   "py": "Wǒ lián tā de shēngri dōu wàng le.",
+   "ja": "私は彼女の誕生日でさえも忘れてしまいました。",
+   "source": "challenge-16-2"
+  },
+  {
+   "id": "Q55-07",
+   "grammarId": "G55",
+   "lesson": 16,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "毎日体を鍛えているので、彼は体が丈夫です。",
+   "choices": [
+    "因为他每天锻炼身体，所以他身体很结实。",
+    "虽然他每天锻炼身体，所以他身体很结实。",
+    "因为他每天锻炼身体，但是他身体很结实。",
+    "所以他每天锻炼身体，因为他身体很结实。"
+   ],
+   "answer": 0,
+   "explanation": "因为（理由），所以（結果）（55番）。",
+   "zh": "因为他每天锻炼身体，所以他身体很结实。",
+   "py": "Yīnwèi tā měitiān duànliàn shēntǐ, suǒyǐ tā shēntǐ hěn jiēshi.",
+   "ja": "毎日体を鍛えているので、彼は体が丈夫です。",
+   "source": "challenge-16-3"
+  },
+  {
+   "id": "Q55-08",
+   "grammarId": "G55",
+   "lesson": 16,
+   "type": "translate",
+   "teacherPoint": false,
+   "prompt": "もしも午後に行くなら、私たち一緒に行きましょう。",
+   "choices": [
+    "因为下午去，所以我们一起去吧。",
+    "要是下午去，我们才一起去吧。",
+    "要是下午去，就我们一起去吧。",
+    "要是下午去，我们就一起去吧。"
+   ],
+   "answer": 3,
+   "explanation": "要是～，主語 ＋ 就…。就 は主語の後ろ（55番）。",
+   "zh": "要是下午去，我们就一起去吧。",
+   "py": "Yàoshi xiàwǔ qù, wǒmen jiù yìqǐ qù ba.",
+   "ja": "もしも午後に行くなら、私たち一緒に行きましょう。",
+   "source": "challenge-16-4"
+  }
+ ]
+}

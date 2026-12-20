@@ -1,0 +1,6286 @@
+{
+ "meta": {
+  "title": "中国語 第1〜16課 単語データ",
+  "source": "単語帳（単語の意味を書き入れましょう）第1〜16課の写真から書き起こし。意味は標準的な訳に統一（手書きの誤りは修正済み）。",
+  "fields": {
+   "id": "課-番号",
+   "lesson": "課",
+   "no": "単語帳の番号",
+   "hanzi": "簡体字",
+   "pinyin": "表示用ピンイン（声調符号つき）",
+   "seg": "音節の区切りを | で示したピンイン。表示では | を消す。声調ちがいのダミー選択肢作りに使う",
+   "ja": "日本語の意味",
+   "tts": "読み上げ用の文（～を含む語など、そのまま読むと不自然なものだけ）"
+  },
+  "countsByLesson": {
+   "1": 29,
+   "2": 46,
+   "3": 29,
+   "4": 33,
+   "5": 34,
+   "6": 45,
+   "7": 33,
+   "8": 38,
+   "9": 42,
+   "10": 37,
+   "11": 38,
+   "12": 35,
+   "13": 38,
+   "14": 31,
+   "15": 33,
+   "16": 30
+  },
+  "testListNote": "単語テスト一覧表（2026後期）は第8〜16課。リスニングはこの一覧の単語が中心（約6割）とのこと。一覧にあった「连死」は教科書の単語表に見当たらず入力ミスの可能性があるため除外。马上・迟到は一覧に2回出てくる（listedTwice）。暑假・照片・下星期・打伞などは単語帳にない形なので vocabIds が空のものがある。"
+ },
+ "words": [
+  {
+   "id": "L01-01",
+   "lesson": 1,
+   "no": 1,
+   "hanzi": "我",
+   "pinyin": "wǒ",
+   "seg": "wǒ",
+   "ja": "私"
+  },
+  {
+   "id": "L01-02",
+   "lesson": 1,
+   "no": 2,
+   "hanzi": "我们",
+   "pinyin": "wǒmen",
+   "seg": "wǒ|men",
+   "ja": "私たち"
+  },
+  {
+   "id": "L01-03",
+   "lesson": 1,
+   "no": 3,
+   "hanzi": "你",
+   "pinyin": "nǐ",
+   "seg": "nǐ",
+   "ja": "あなた"
+  },
+  {
+   "id": "L01-04",
+   "lesson": 1,
+   "no": 4,
+   "hanzi": "你们",
+   "pinyin": "nǐmen",
+   "seg": "nǐ|men",
+   "ja": "あなたたち"
+  },
+  {
+   "id": "L01-05",
+   "lesson": 1,
+   "no": 5,
+   "hanzi": "您",
+   "pinyin": "nín",
+   "seg": "nín",
+   "ja": "あなた（敬称）"
+  },
+  {
+   "id": "L01-06",
+   "lesson": 1,
+   "no": 6,
+   "hanzi": "他",
+   "pinyin": "tā",
+   "seg": "tā",
+   "ja": "彼"
+  },
+  {
+   "id": "L01-07",
+   "lesson": 1,
+   "no": 7,
+   "hanzi": "他们",
+   "pinyin": "tāmen",
+   "seg": "tā|men",
+   "ja": "彼ら"
+  },
+  {
+   "id": "L01-08",
+   "lesson": 1,
+   "no": 8,
+   "hanzi": "她",
+   "pinyin": "tā",
+   "seg": "tā",
+   "ja": "彼女"
+  },
+  {
+   "id": "L01-09",
+   "lesson": 1,
+   "no": 9,
+   "hanzi": "她们",
+   "pinyin": "tāmen",
+   "seg": "tā|men",
+   "ja": "彼女たち"
+  },
+  {
+   "id": "L01-10",
+   "lesson": 1,
+   "no": 10,
+   "hanzi": "它",
+   "pinyin": "tā",
+   "seg": "tā",
+   "ja": "それ（人以外）"
+  },
+  {
+   "id": "L01-11",
+   "lesson": 1,
+   "no": 11,
+   "hanzi": "它们",
+   "pinyin": "tāmen",
+   "seg": "tā|men",
+   "ja": "それら"
+  },
+  {
+   "id": "L01-12",
+   "lesson": 1,
+   "no": 12,
+   "hanzi": "第",
+   "pinyin": "dì",
+   "seg": "dì",
+   "ja": "第～（順序）"
+  },
+  {
+   "id": "L01-13",
+   "lesson": 1,
+   "no": 13,
+   "hanzi": "课",
+   "pinyin": "kè",
+   "seg": "kè",
+   "ja": "～課"
+  },
+  {
+   "id": "L01-14",
+   "lesson": 1,
+   "no": 14,
+   "hanzi": "学生",
+   "pinyin": "xuésheng",
+   "seg": "xué|sheng",
+   "ja": "学生"
+  },
+  {
+   "id": "L01-15",
+   "lesson": 1,
+   "no": 15,
+   "hanzi": "大学生",
+   "pinyin": "dàxuéshēng",
+   "seg": "dà|xué|shēng",
+   "ja": "大学生"
+  },
+  {
+   "id": "L01-16",
+   "lesson": 1,
+   "no": 16,
+   "hanzi": "留学生",
+   "pinyin": "liúxuéshēng",
+   "seg": "liú|xué|shēng",
+   "ja": "留学生"
+  },
+  {
+   "id": "L01-17",
+   "lesson": 1,
+   "no": 17,
+   "hanzi": "老师",
+   "pinyin": "lǎoshī",
+   "seg": "lǎo|shī",
+   "ja": "先生"
+  },
+  {
+   "id": "L01-18",
+   "lesson": 1,
+   "no": 18,
+   "hanzi": "中国",
+   "pinyin": "Zhōngguó",
+   "seg": "Zhōng|guó",
+   "ja": "中国"
+  },
+  {
+   "id": "L01-19",
+   "lesson": 1,
+   "no": 19,
+   "hanzi": "中国人",
+   "pinyin": "Zhōngguórén",
+   "seg": "Zhōng|guó|rén",
+   "ja": "中国人"
+  },
+  {
+   "id": "L01-20",
+   "lesson": 1,
+   "no": 20,
+   "hanzi": "日本",
+   "pinyin": "Rìběn",
+   "seg": "Rì|běn",
+   "ja": "日本"
+  },
+  {
+   "id": "L01-21",
+   "lesson": 1,
+   "no": 21,
+   "hanzi": "日本人",
+   "pinyin": "Rìběnrén",
+   "seg": "Rì|běn|rén",
+   "ja": "日本人"
+  },
+  {
+   "id": "L01-22",
+   "lesson": 1,
+   "no": 22,
+   "hanzi": "是",
+   "pinyin": "shì",
+   "seg": "shì",
+   "ja": "～である"
+  },
+  {
+   "id": "L01-23",
+   "lesson": 1,
+   "no": 23,
+   "hanzi": "姓",
+   "pinyin": "xìng",
+   "seg": "xìng",
+   "ja": "名字は～という"
+  },
+  {
+   "id": "L01-24",
+   "lesson": 1,
+   "no": 24,
+   "hanzi": "叫",
+   "pinyin": "jiào",
+   "seg": "jiào",
+   "ja": "（フルネームは）～という"
+  },
+  {
+   "id": "L01-25",
+   "lesson": 1,
+   "no": 25,
+   "hanzi": "不",
+   "pinyin": "bù",
+   "seg": "bù",
+   "ja": "～ない（否定）"
+  },
+  {
+   "id": "L01-26",
+   "lesson": 1,
+   "no": 26,
+   "hanzi": "吗",
+   "pinyin": "ma",
+   "seg": "ma",
+   "ja": "～か？（疑問）"
+  },
+  {
+   "id": "L01-27",
+   "lesson": 1,
+   "no": 27,
+   "hanzi": "贵姓",
+   "pinyin": "guìxìng",
+   "seg": "guì|xìng",
+   "ja": "お名前（名字）は"
+  },
+  {
+   "id": "L01-28",
+   "lesson": 1,
+   "no": 28,
+   "hanzi": "你好",
+   "pinyin": "nǐ hǎo",
+   "seg": "nǐ hǎo",
+   "ja": "こんにちは"
+  },
+  {
+   "id": "L01-29",
+   "lesson": 1,
+   "no": 29,
+   "hanzi": "请多关照",
+   "pinyin": "qǐng duō guānzhào",
+   "seg": "qǐng duō guān|zhào",
+   "ja": "どうぞよろしく"
+  },
+  {
+   "id": "L02-01",
+   "lesson": 2,
+   "no": 1,
+   "hanzi": "这",
+   "pinyin": "zhè",
+   "seg": "zhè",
+   "ja": "これ"
+  },
+  {
+   "id": "L02-02",
+   "lesson": 2,
+   "no": 2,
+   "hanzi": "这个",
+   "pinyin": "zhège",
+   "seg": "zhè|ge",
+   "ja": "これ（目的語）"
+  },
+  {
+   "id": "L02-03",
+   "lesson": 2,
+   "no": 3,
+   "hanzi": "那",
+   "pinyin": "nà",
+   "seg": "nà",
+   "ja": "あれ・それ"
+  },
+  {
+   "id": "L02-04",
+   "lesson": 2,
+   "no": 4,
+   "hanzi": "那个",
+   "pinyin": "nàge",
+   "seg": "nà|ge",
+   "ja": "あれ・それ（目的語）"
+  },
+  {
+   "id": "L02-05",
+   "lesson": 2,
+   "no": 5,
+   "hanzi": "哪",
+   "pinyin": "nǎ",
+   "seg": "nǎ",
+   "ja": "どれ"
+  },
+  {
+   "id": "L02-06",
+   "lesson": 2,
+   "no": 6,
+   "hanzi": "哪个",
+   "pinyin": "nǎge",
+   "seg": "nǎ|ge",
+   "ja": "どれ（目的語）"
+  },
+  {
+   "id": "L02-07",
+   "lesson": 2,
+   "no": 7,
+   "hanzi": "饭",
+   "pinyin": "fàn",
+   "seg": "fàn",
+   "ja": "ご飯"
+  },
+  {
+   "id": "L02-08",
+   "lesson": 2,
+   "no": 8,
+   "hanzi": "咖啡",
+   "pinyin": "kāfēi",
+   "seg": "kā|fēi",
+   "ja": "コーヒー"
+  },
+  {
+   "id": "L02-09",
+   "lesson": 2,
+   "no": 9,
+   "hanzi": "红茶",
+   "pinyin": "hóngchá",
+   "seg": "hóng|chá",
+   "ja": "紅茶"
+  },
+  {
+   "id": "L02-10",
+   "lesson": 2,
+   "no": 10,
+   "hanzi": "啤酒",
+   "pinyin": "píjiǔ",
+   "seg": "pí|jiǔ",
+   "ja": "ビール"
+  },
+  {
+   "id": "L02-11",
+   "lesson": 2,
+   "no": 11,
+   "hanzi": "饺子",
+   "pinyin": "jiǎozi",
+   "seg": "jiǎo|zi",
+   "ja": "ギョーザ"
+  },
+  {
+   "id": "L02-12",
+   "lesson": 2,
+   "no": 12,
+   "hanzi": "课本",
+   "pinyin": "kèběn",
+   "seg": "kè|běn",
+   "ja": "教科書"
+  },
+  {
+   "id": "L02-13",
+   "lesson": 2,
+   "no": 13,
+   "hanzi": "本子",
+   "pinyin": "běnzi",
+   "seg": "běn|zi",
+   "ja": "ノート"
+  },
+  {
+   "id": "L02-14",
+   "lesson": 2,
+   "no": 14,
+   "hanzi": "词典",
+   "pinyin": "cídiǎn",
+   "seg": "cí|diǎn",
+   "ja": "辞書"
+  },
+  {
+   "id": "L02-15",
+   "lesson": 2,
+   "no": 15,
+   "hanzi": "书",
+   "pinyin": "shū",
+   "seg": "shū",
+   "ja": "本"
+  },
+  {
+   "id": "L02-16",
+   "lesson": 2,
+   "no": 16,
+   "hanzi": "书包",
+   "pinyin": "shūbāo",
+   "seg": "shū|bāo",
+   "ja": "カバン"
+  },
+  {
+   "id": "L02-17",
+   "lesson": 2,
+   "no": 17,
+   "hanzi": "电视",
+   "pinyin": "diànshì",
+   "seg": "diàn|shì",
+   "ja": "テレビ"
+  },
+  {
+   "id": "L02-18",
+   "lesson": 2,
+   "no": 18,
+   "hanzi": "电脑",
+   "pinyin": "diànnǎo",
+   "seg": "diàn|nǎo",
+   "ja": "パソコン"
+  },
+  {
+   "id": "L02-19",
+   "lesson": 2,
+   "no": 19,
+   "hanzi": "手机",
+   "pinyin": "shǒujī",
+   "seg": "shǒu|jī",
+   "ja": "携帯電話"
+  },
+  {
+   "id": "L02-20",
+   "lesson": 2,
+   "no": 20,
+   "hanzi": "眼镜",
+   "pinyin": "yǎnjìng",
+   "seg": "yǎn|jìng",
+   "ja": "メガネ"
+  },
+  {
+   "id": "L02-21",
+   "lesson": 2,
+   "no": 21,
+   "hanzi": "学校",
+   "pinyin": "xuéxiào",
+   "seg": "xué|xiào",
+   "ja": "学校"
+  },
+  {
+   "id": "L02-22",
+   "lesson": 2,
+   "no": 22,
+   "hanzi": "公司",
+   "pinyin": "gōngsī",
+   "seg": "gōng|sī",
+   "ja": "会社"
+  },
+  {
+   "id": "L02-23",
+   "lesson": 2,
+   "no": 23,
+   "hanzi": "图书馆",
+   "pinyin": "túshūguǎn",
+   "seg": "tú|shū|guǎn",
+   "ja": "図書館"
+  },
+  {
+   "id": "L02-24",
+   "lesson": 2,
+   "no": 24,
+   "hanzi": "饭店",
+   "pinyin": "fàndiàn",
+   "seg": "fàn|diàn",
+   "ja": "ホテル"
+  },
+  {
+   "id": "L02-25",
+   "lesson": 2,
+   "no": 25,
+   "hanzi": "爸爸",
+   "pinyin": "bàba",
+   "seg": "bà|ba",
+   "ja": "お父さん"
+  },
+  {
+   "id": "L02-26",
+   "lesson": 2,
+   "no": 26,
+   "hanzi": "妈妈",
+   "pinyin": "māma",
+   "seg": "mā|ma",
+   "ja": "お母さん"
+  },
+  {
+   "id": "L02-27",
+   "lesson": 2,
+   "no": 27,
+   "hanzi": "姐姐",
+   "pinyin": "jiějie",
+   "seg": "jiě|jie",
+   "ja": "お姉さん"
+  },
+  {
+   "id": "L02-28",
+   "lesson": 2,
+   "no": 28,
+   "hanzi": "妹妹",
+   "pinyin": "mèimei",
+   "seg": "mèi|mei",
+   "ja": "妹"
+  },
+  {
+   "id": "L02-29",
+   "lesson": 2,
+   "no": 29,
+   "hanzi": "朋友",
+   "pinyin": "péngyou",
+   "seg": "péng|you",
+   "ja": "友達"
+  },
+  {
+   "id": "L02-30",
+   "lesson": 2,
+   "no": 30,
+   "hanzi": "医生",
+   "pinyin": "yīshēng",
+   "seg": "yī|shēng",
+   "ja": "医者"
+  },
+  {
+   "id": "L02-31",
+   "lesson": 2,
+   "no": 31,
+   "hanzi": "中文",
+   "pinyin": "Zhōngwén",
+   "seg": "Zhōng|wén",
+   "ja": "中国語"
+  },
+  {
+   "id": "L02-32",
+   "lesson": 2,
+   "no": 32,
+   "hanzi": "漫画",
+   "pinyin": "mànhuà",
+   "seg": "màn|huà",
+   "ja": "漫画"
+  },
+  {
+   "id": "L02-33",
+   "lesson": 2,
+   "no": 33,
+   "hanzi": "音乐",
+   "pinyin": "yīnyuè",
+   "seg": "yīn|yuè",
+   "ja": "音楽"
+  },
+  {
+   "id": "L02-34",
+   "lesson": 2,
+   "no": 34,
+   "hanzi": "小说",
+   "pinyin": "xiǎoshuō",
+   "seg": "xiǎo|shuō",
+   "ja": "小説"
+  },
+  {
+   "id": "L02-35",
+   "lesson": 2,
+   "no": 35,
+   "hanzi": "乒乓球",
+   "pinyin": "pīngpāngqiú",
+   "seg": "pīng|pāng|qiú",
+   "ja": "卓球"
+  },
+  {
+   "id": "L02-36",
+   "lesson": 2,
+   "no": 36,
+   "hanzi": "吃",
+   "pinyin": "chī",
+   "seg": "chī",
+   "ja": "食べる"
+  },
+  {
+   "id": "L02-37",
+   "lesson": 2,
+   "no": 37,
+   "hanzi": "喝",
+   "pinyin": "hē",
+   "seg": "hē",
+   "ja": "飲む"
+  },
+  {
+   "id": "L02-38",
+   "lesson": 2,
+   "no": 38,
+   "hanzi": "看",
+   "pinyin": "kàn",
+   "seg": "kàn",
+   "ja": "見る・読む"
+  },
+  {
+   "id": "L02-39",
+   "lesson": 2,
+   "no": 39,
+   "hanzi": "听",
+   "pinyin": "tīng",
+   "seg": "tīng",
+   "ja": "聞く"
+  },
+  {
+   "id": "L02-40",
+   "lesson": 2,
+   "no": 40,
+   "hanzi": "学习",
+   "pinyin": "xuéxí",
+   "seg": "xué|xí",
+   "ja": "勉強する・学ぶ"
+  },
+  {
+   "id": "L02-41",
+   "lesson": 2,
+   "no": 41,
+   "hanzi": "打",
+   "pinyin": "dǎ",
+   "seg": "dǎ",
+   "ja": "（球技を）する"
+  },
+  {
+   "id": "L02-42",
+   "lesson": 2,
+   "no": 42,
+   "hanzi": "喜欢",
+   "pinyin": "xǐhuan",
+   "seg": "xǐ|huan",
+   "ja": "～が好き"
+  },
+  {
+   "id": "L02-43",
+   "lesson": 2,
+   "no": 43,
+   "hanzi": "什么",
+   "pinyin": "shénme",
+   "seg": "shén|me",
+   "ja": "何"
+  },
+  {
+   "id": "L02-44",
+   "lesson": 2,
+   "no": 44,
+   "hanzi": "谁",
+   "pinyin": "shéi",
+   "seg": "shéi",
+   "ja": "誰"
+  },
+  {
+   "id": "L02-45",
+   "lesson": 2,
+   "no": 45,
+   "hanzi": "的",
+   "pinyin": "de",
+   "seg": "de",
+   "ja": "～の"
+  },
+  {
+   "id": "L02-46",
+   "lesson": 2,
+   "no": 46,
+   "hanzi": "谢谢",
+   "pinyin": "xièxie",
+   "seg": "xiè|xie",
+   "ja": "ありがとう"
+  },
+  {
+   "id": "L03-01",
+   "lesson": 3,
+   "no": 1,
+   "hanzi": "汽车",
+   "pinyin": "qìchē",
+   "seg": "qì|chē",
+   "ja": "自動車"
+  },
+  {
+   "id": "L03-02",
+   "lesson": 3,
+   "no": 2,
+   "hanzi": "钱",
+   "pinyin": "qián",
+   "seg": "qián",
+   "ja": "お金"
+  },
+  {
+   "id": "L03-03",
+   "lesson": 3,
+   "no": 3,
+   "hanzi": "弟弟",
+   "pinyin": "dìdi",
+   "seg": "dì|di",
+   "ja": "弟"
+  },
+  {
+   "id": "L03-04",
+   "lesson": 3,
+   "no": 4,
+   "hanzi": "中国菜",
+   "pinyin": "Zhōngguócài",
+   "seg": "Zhōng|guó|cài",
+   "ja": "中華料理"
+  },
+  {
+   "id": "L03-05",
+   "lesson": 3,
+   "no": 5,
+   "hanzi": "课",
+   "pinyin": "kè",
+   "seg": "kè",
+   "ja": "授業"
+  },
+  {
+   "id": "L03-06",
+   "lesson": 3,
+   "no": 6,
+   "hanzi": "考试",
+   "pinyin": "kǎoshì",
+   "seg": "kǎo|shì",
+   "ja": "試験"
+  },
+  {
+   "id": "L03-07",
+   "lesson": 3,
+   "no": 7,
+   "hanzi": "体育馆",
+   "pinyin": "tǐyùguǎn",
+   "seg": "tǐ|yù|guǎn",
+   "ja": "体育館"
+  },
+  {
+   "id": "L03-08",
+   "lesson": 3,
+   "no": 8,
+   "hanzi": "时间",
+   "pinyin": "shíjiān",
+   "seg": "shí|jiān",
+   "ja": "時間"
+  },
+  {
+   "id": "L03-09",
+   "lesson": 3,
+   "no": 9,
+   "hanzi": "事儿",
+   "pinyin": "shìr",
+   "seg": "shìr",
+   "ja": "用事"
+  },
+  {
+   "id": "L03-10",
+   "lesson": 3,
+   "no": 10,
+   "hanzi": "现在",
+   "pinyin": "xiànzài",
+   "seg": "xiàn|zài",
+   "ja": "今"
+  },
+  {
+   "id": "L03-11",
+   "lesson": 3,
+   "no": 11,
+   "hanzi": "今天",
+   "pinyin": "jīntiān",
+   "seg": "jīn|tiān",
+   "ja": "今日"
+  },
+  {
+   "id": "L03-12",
+   "lesson": 3,
+   "no": 12,
+   "hanzi": "晚上",
+   "pinyin": "wǎnshang",
+   "seg": "wǎn|shang",
+   "ja": "夜"
+  },
+  {
+   "id": "L03-13",
+   "lesson": 3,
+   "no": 13,
+   "hanzi": "上午",
+   "pinyin": "shàngwǔ",
+   "seg": "shàng|wǔ",
+   "ja": "午前"
+  },
+  {
+   "id": "L03-14",
+   "lesson": 3,
+   "no": 14,
+   "hanzi": "下午",
+   "pinyin": "xiàwǔ",
+   "seg": "xià|wǔ",
+   "ja": "午後"
+  },
+  {
+   "id": "L03-15",
+   "lesson": 3,
+   "no": 15,
+   "hanzi": "有",
+   "pinyin": "yǒu",
+   "seg": "yǒu",
+   "ja": "持っている・ある"
+  },
+  {
+   "id": "L03-16",
+   "lesson": 3,
+   "no": 16,
+   "hanzi": "没(有)",
+   "pinyin": "méi(yǒu)",
+   "seg": "méi(yǒu)",
+   "ja": "持っていない・ない",
+   "tts": "没有"
+  },
+  {
+   "id": "L03-17",
+   "lesson": 3,
+   "no": 17,
+   "hanzi": "知道",
+   "pinyin": "zhīdao",
+   "seg": "zhī|dao",
+   "ja": "知っている"
+  },
+  {
+   "id": "L03-18",
+   "lesson": 3,
+   "no": 18,
+   "hanzi": "去",
+   "pinyin": "qù",
+   "seg": "qù",
+   "ja": "行く"
+  },
+  {
+   "id": "L03-19",
+   "lesson": 3,
+   "no": 19,
+   "hanzi": "忙",
+   "pinyin": "máng",
+   "seg": "máng",
+   "ja": "忙しい"
+  },
+  {
+   "id": "L03-20",
+   "lesson": 3,
+   "no": 20,
+   "hanzi": "热",
+   "pinyin": "rè",
+   "seg": "rè",
+   "ja": "暑い・熱い"
+  },
+  {
+   "id": "L03-21",
+   "lesson": 3,
+   "no": 21,
+   "hanzi": "冷",
+   "pinyin": "lěng",
+   "seg": "lěng",
+   "ja": "寒い"
+  },
+  {
+   "id": "L03-22",
+   "lesson": 3,
+   "no": 22,
+   "hanzi": "累",
+   "pinyin": "lèi",
+   "seg": "lèi",
+   "ja": "疲れている"
+  },
+  {
+   "id": "L03-23",
+   "lesson": 3,
+   "no": 23,
+   "hanzi": "好",
+   "pinyin": "hǎo",
+   "seg": "hǎo",
+   "ja": "よい"
+  },
+  {
+   "id": "L03-24",
+   "lesson": 3,
+   "no": 24,
+   "hanzi": "很",
+   "pinyin": "hěn",
+   "seg": "hěn",
+   "ja": "とても"
+  },
+  {
+   "id": "L03-25",
+   "lesson": 3,
+   "no": 25,
+   "hanzi": "也",
+   "pinyin": "yě",
+   "seg": "yě",
+   "ja": "～も"
+  },
+  {
+   "id": "L03-26",
+   "lesson": 3,
+   "no": 26,
+   "hanzi": "都",
+   "pinyin": "dōu",
+   "seg": "dōu",
+   "ja": "みな・全部"
+  },
+  {
+   "id": "L03-27",
+   "lesson": 3,
+   "no": 27,
+   "hanzi": "一起",
+   "pinyin": "yìqǐ",
+   "seg": "yì|qǐ",
+   "ja": "一緒に"
+  },
+  {
+   "id": "L03-28",
+   "lesson": 3,
+   "no": 28,
+   "hanzi": "太~了",
+   "pinyin": "tài~le",
+   "seg": "tài~le",
+   "ja": "とても～だ・～すぎる",
+   "tts": "太忙了"
+  },
+  {
+   "id": "L03-29",
+   "lesson": 3,
+   "no": 29,
+   "hanzi": "你早",
+   "pinyin": "nǐ zǎo",
+   "seg": "nǐ zǎo",
+   "ja": "おはよう"
+  },
+  {
+   "id": "L04-01",
+   "lesson": 4,
+   "no": 1,
+   "hanzi": "这儿",
+   "pinyin": "zhèr",
+   "seg": "zhèr",
+   "ja": "ここ"
+  },
+  {
+   "id": "L04-02",
+   "lesson": 4,
+   "no": 2,
+   "hanzi": "那儿",
+   "pinyin": "nàr",
+   "seg": "nàr",
+   "ja": "そこ・あそこ"
+  },
+  {
+   "id": "L04-03",
+   "lesson": 4,
+   "no": 3,
+   "hanzi": "哪儿",
+   "pinyin": "nǎr",
+   "seg": "nǎr",
+   "ja": "どこ"
+  },
+  {
+   "id": "L04-04",
+   "lesson": 4,
+   "no": 4,
+   "hanzi": "公园",
+   "pinyin": "gōngyuán",
+   "seg": "gōng|yuán",
+   "ja": "公園"
+  },
+  {
+   "id": "L04-05",
+   "lesson": 4,
+   "no": 5,
+   "hanzi": "食堂",
+   "pinyin": "shítáng",
+   "seg": "shí|táng",
+   "ja": "食堂"
+  },
+  {
+   "id": "L04-06",
+   "lesson": 4,
+   "no": 6,
+   "hanzi": "医院",
+   "pinyin": "yīyuàn",
+   "seg": "yī|yuàn",
+   "ja": "病院"
+  },
+  {
+   "id": "L04-07",
+   "lesson": 4,
+   "no": 7,
+   "hanzi": "邮局",
+   "pinyin": "yóujú",
+   "seg": "yóu|jú",
+   "ja": "郵便局"
+  },
+  {
+   "id": "L04-08",
+   "lesson": 4,
+   "no": 8,
+   "hanzi": "饭馆",
+   "pinyin": "fànguǎn",
+   "seg": "fàn|guǎn",
+   "ja": "レストラン"
+  },
+  {
+   "id": "L04-09",
+   "lesson": 4,
+   "no": 9,
+   "hanzi": "家",
+   "pinyin": "jiā",
+   "seg": "jiā",
+   "ja": "家"
+  },
+  {
+   "id": "L04-10",
+   "lesson": 4,
+   "no": 10,
+   "hanzi": "厕所",
+   "pinyin": "cèsuǒ",
+   "seg": "cè|suǒ",
+   "ja": "トイレ"
+  },
+  {
+   "id": "L04-11",
+   "lesson": 4,
+   "no": 11,
+   "hanzi": "哥哥",
+   "pinyin": "gēge",
+   "seg": "gē|ge",
+   "ja": "お兄さん"
+  },
+  {
+   "id": "L04-12",
+   "lesson": 4,
+   "no": 12,
+   "hanzi": "自行车",
+   "pinyin": "zìxíngchē",
+   "seg": "zì|xíng|chē",
+   "ja": "自転車"
+  },
+  {
+   "id": "L04-13",
+   "lesson": 4,
+   "no": 13,
+   "hanzi": "钱包",
+   "pinyin": "qiánbāo",
+   "seg": "qián|bāo",
+   "ja": "財布"
+  },
+  {
+   "id": "L04-14",
+   "lesson": 4,
+   "no": 14,
+   "hanzi": "同岁",
+   "pinyin": "tóngsuì",
+   "seg": "tóng|suì",
+   "ja": "同い年"
+  },
+  {
+   "id": "L04-15",
+   "lesson": 4,
+   "no": 15,
+   "hanzi": "双胞胎",
+   "pinyin": "shuāngbāotāi",
+   "seg": "shuāng|bāo|tāi",
+   "ja": "双子"
+  },
+  {
+   "id": "L04-16",
+   "lesson": 4,
+   "no": 16,
+   "hanzi": "北京",
+   "pinyin": "Běijīng",
+   "seg": "Běi|jīng",
+   "ja": "北京"
+  },
+  {
+   "id": "L04-17",
+   "lesson": 4,
+   "no": 17,
+   "hanzi": "上海",
+   "pinyin": "Shànghǎi",
+   "seg": "Shàng|hǎi",
+   "ja": "上海"
+  },
+  {
+   "id": "L04-18",
+   "lesson": 4,
+   "no": 18,
+   "hanzi": "西安",
+   "pinyin": "Xī'ān",
+   "seg": "Xī'ān",
+   "ja": "西安"
+  },
+  {
+   "id": "L04-19",
+   "lesson": 4,
+   "no": 19,
+   "hanzi": "东京",
+   "pinyin": "Dōngjīng",
+   "seg": "Dōng|jīng",
+   "ja": "東京"
+  },
+  {
+   "id": "L04-20",
+   "lesson": 4,
+   "no": 20,
+   "hanzi": "在",
+   "pinyin": "zài",
+   "seg": "zài",
+   "ja": "（～に）いる・ある"
+  },
+  {
+   "id": "L04-21",
+   "lesson": 4,
+   "no": 21,
+   "hanzi": "休息",
+   "pinyin": "xiūxi",
+   "seg": "xiū|xi",
+   "ja": "休む"
+  },
+  {
+   "id": "L04-22",
+   "lesson": 4,
+   "no": 22,
+   "hanzi": "等",
+   "pinyin": "děng",
+   "seg": "děng",
+   "ja": "待つ"
+  },
+  {
+   "id": "L04-23",
+   "lesson": 4,
+   "no": 23,
+   "hanzi": "猜",
+   "pinyin": "cāi",
+   "seg": "cāi",
+   "ja": "当てる・推測する"
+  },
+  {
+   "id": "L04-24",
+   "lesson": 4,
+   "no": 24,
+   "hanzi": "介绍",
+   "pinyin": "jièshào",
+   "seg": "jiè|shào",
+   "ja": "紹介する"
+  },
+  {
+   "id": "L04-25",
+   "lesson": 4,
+   "no": 25,
+   "hanzi": "商量",
+   "pinyin": "shāngliang",
+   "seg": "shāng|liang",
+   "ja": "相談する"
+  },
+  {
+   "id": "L04-26",
+   "lesson": 4,
+   "no": 26,
+   "hanzi": "玩儿",
+   "pinyin": "wánr",
+   "seg": "wánr",
+   "ja": "遊ぶ"
+  },
+  {
+   "id": "L04-27",
+   "lesson": 4,
+   "no": 27,
+   "hanzi": "一下",
+   "pinyin": "yíxià",
+   "seg": "yí|xià",
+   "ja": "ちょっと（～する）"
+  },
+  {
+   "id": "L04-28",
+   "lesson": 4,
+   "no": 28,
+   "hanzi": "和",
+   "pinyin": "hé",
+   "seg": "hé",
+   "ja": "～と"
+  },
+  {
+   "id": "L04-29",
+   "lesson": 4,
+   "no": 29,
+   "hanzi": "为什么",
+   "pinyin": "wèi shénme",
+   "seg": "wèi shén|me",
+   "ja": "なぜ"
+  },
+  {
+   "id": "L04-30",
+   "lesson": 4,
+   "no": 30,
+   "hanzi": "呢",
+   "pinyin": "ne",
+   "seg": "ne",
+   "ja": "～は？"
+  },
+  {
+   "id": "L04-31",
+   "lesson": 4,
+   "no": 31,
+   "hanzi": "欸",
+   "pinyin": "éi",
+   "seg": "éi",
+   "ja": "えっ（意外・驚き）"
+  },
+  {
+   "id": "L04-32",
+   "lesson": 4,
+   "no": 32,
+   "hanzi": "哦",
+   "pinyin": "ò",
+   "seg": "ò",
+   "ja": "ああ（納得）"
+  },
+  {
+   "id": "L04-33",
+   "lesson": 4,
+   "no": 33,
+   "hanzi": "啊",
+   "pinyin": "a",
+   "seg": "a",
+   "ja": "（文末の語気）～よ・～ね"
+  },
+  {
+   "id": "L05-01",
+   "lesson": 5,
+   "no": 1,
+   "hanzi": "人",
+   "pinyin": "rén",
+   "seg": "rén",
+   "ja": "人"
+  },
+  {
+   "id": "L05-02",
+   "lesson": 5,
+   "no": 2,
+   "hanzi": "领带",
+   "pinyin": "lǐngdài",
+   "seg": "lǐng|dài",
+   "ja": "ネクタイ"
+  },
+  {
+   "id": "L05-03",
+   "lesson": 5,
+   "no": 3,
+   "hanzi": "裤子",
+   "pinyin": "kùzi",
+   "seg": "kù|zi",
+   "ja": "ズボン"
+  },
+  {
+   "id": "L05-04",
+   "lesson": 5,
+   "no": 4,
+   "hanzi": "裙子",
+   "pinyin": "qúnzi",
+   "seg": "qún|zi",
+   "ja": "スカート"
+  },
+  {
+   "id": "L05-05",
+   "lesson": 5,
+   "no": 5,
+   "hanzi": "鞋",
+   "pinyin": "xié",
+   "seg": "xié",
+   "ja": "靴"
+  },
+  {
+   "id": "L05-06",
+   "lesson": 5,
+   "no": 6,
+   "hanzi": "袜子",
+   "pinyin": "wàzi",
+   "seg": "wà|zi",
+   "ja": "靴下"
+  },
+  {
+   "id": "L05-07",
+   "lesson": 5,
+   "no": 7,
+   "hanzi": "杂志",
+   "pinyin": "zázhì",
+   "seg": "zá|zhì",
+   "ja": "雑誌"
+  },
+  {
+   "id": "L05-08",
+   "lesson": 5,
+   "no": 8,
+   "hanzi": "筷子",
+   "pinyin": "kuàizi",
+   "seg": "kuài|zi",
+   "ja": "箸"
+  },
+  {
+   "id": "L05-09",
+   "lesson": 5,
+   "no": 9,
+   "hanzi": "苹果",
+   "pinyin": "píngguǒ",
+   "seg": "píng|guǒ",
+   "ja": "リンゴ"
+  },
+  {
+   "id": "L05-10",
+   "lesson": 5,
+   "no": 10,
+   "hanzi": "书店",
+   "pinyin": "shūdiàn",
+   "seg": "shū|diàn",
+   "ja": "本屋"
+  },
+  {
+   "id": "L05-11",
+   "lesson": 5,
+   "no": 11,
+   "hanzi": "电子词典",
+   "pinyin": "diànzǐ cídiǎn",
+   "seg": "diàn|zǐ cí|diǎn",
+   "ja": "電子辞書"
+  },
+  {
+   "id": "L05-12",
+   "lesson": 5,
+   "no": 12,
+   "hanzi": "个",
+   "pinyin": "ge",
+   "seg": "ge",
+   "ja": "～個・～人（量詞）"
+  },
+  {
+   "id": "L05-13",
+   "lesson": 5,
+   "no": 13,
+   "hanzi": "本",
+   "pinyin": "běn",
+   "seg": "běn",
+   "ja": "～冊（量詞）"
+  },
+  {
+   "id": "L05-14",
+   "lesson": 5,
+   "no": 14,
+   "hanzi": "条",
+   "pinyin": "tiáo",
+   "seg": "tiáo",
+   "ja": "～本・～枚（細長いもの）"
+  },
+  {
+   "id": "L05-15",
+   "lesson": 5,
+   "no": 15,
+   "hanzi": "杯",
+   "pinyin": "bēi",
+   "seg": "bēi",
+   "ja": "～杯（コップ）"
+  },
+  {
+   "id": "L05-16",
+   "lesson": 5,
+   "no": 16,
+   "hanzi": "双",
+   "pinyin": "shuāng",
+   "seg": "shuāng",
+   "ja": "～足・～膳（ペア）"
+  },
+  {
+   "id": "L05-17",
+   "lesson": 5,
+   "no": 17,
+   "hanzi": "块",
+   "pinyin": "kuài",
+   "seg": "kuài",
+   "ja": "～元（話し言葉）"
+  },
+  {
+   "id": "L05-18",
+   "lesson": 5,
+   "no": 18,
+   "hanzi": "元",
+   "pinyin": "yuán",
+   "seg": "yuán",
+   "ja": "～元（書き言葉）"
+  },
+  {
+   "id": "L05-19",
+   "lesson": 5,
+   "no": 19,
+   "hanzi": "毛",
+   "pinyin": "máo",
+   "seg": "máo",
+   "ja": "～角（0.1元・話し言葉）"
+  },
+  {
+   "id": "L05-20",
+   "lesson": 5,
+   "no": 20,
+   "hanzi": "角",
+   "pinyin": "jiǎo",
+   "seg": "jiǎo",
+   "ja": "～角（0.1元・書き言葉）"
+  },
+  {
+   "id": "L05-21",
+   "lesson": 5,
+   "no": 21,
+   "hanzi": "分",
+   "pinyin": "fēn",
+   "seg": "fēn",
+   "ja": "～分（0.01元）"
+  },
+  {
+   "id": "L05-22",
+   "lesson": 5,
+   "no": 22,
+   "hanzi": "两",
+   "pinyin": "liǎng",
+   "seg": "liǎng",
+   "ja": "2つ（数量の2）"
+  },
+  {
+   "id": "L05-23",
+   "lesson": 5,
+   "no": 23,
+   "hanzi": "走",
+   "pinyin": "zǒu",
+   "seg": "zǒu",
+   "ja": "歩く・行く"
+  },
+  {
+   "id": "L05-24",
+   "lesson": 5,
+   "no": 24,
+   "hanzi": "买",
+   "pinyin": "mǎi",
+   "seg": "mǎi",
+   "ja": "買う"
+  },
+  {
+   "id": "L05-25",
+   "lesson": 5,
+   "no": 25,
+   "hanzi": "快",
+   "pinyin": "kuài",
+   "seg": "kuài",
+   "ja": "速い・早く"
+  },
+  {
+   "id": "L05-26",
+   "lesson": 5,
+   "no": 26,
+   "hanzi": "贵",
+   "pinyin": "guì",
+   "seg": "guì",
+   "ja": "（値段が）高い"
+  },
+  {
+   "id": "L05-27",
+   "lesson": 5,
+   "no": 27,
+   "hanzi": "便宜",
+   "pinyin": "piányi",
+   "seg": "pián|yi",
+   "ja": "安い"
+  },
+  {
+   "id": "L05-28",
+   "lesson": 5,
+   "no": 28,
+   "hanzi": "方便",
+   "pinyin": "fāngbiàn",
+   "seg": "fāng|biàn",
+   "ja": "便利だ"
+  },
+  {
+   "id": "L05-29",
+   "lesson": 5,
+   "no": 29,
+   "hanzi": "大概",
+   "pinyin": "dàgài",
+   "seg": "dà|gài",
+   "ja": "たぶん"
+  },
+  {
+   "id": "L05-30",
+   "lesson": 5,
+   "no": 30,
+   "hanzi": "多",
+   "pinyin": "duō",
+   "seg": "duō",
+   "ja": "多い"
+  },
+  {
+   "id": "L05-31",
+   "lesson": 5,
+   "no": 31,
+   "hanzi": "几",
+   "pinyin": "jǐ",
+   "seg": "jǐ",
+   "ja": "いくつ（10以下を予想）"
+  },
+  {
+   "id": "L05-32",
+   "lesson": 5,
+   "no": 32,
+   "hanzi": "多少",
+   "pinyin": "duōshao",
+   "seg": "duō|shao",
+   "ja": "どれくらい・いくら"
+  },
+  {
+   "id": "L05-33",
+   "lesson": 5,
+   "no": 33,
+   "hanzi": "那么",
+   "pinyin": "nàme",
+   "seg": "nà|me",
+   "ja": "それでは・そんなに"
+  },
+  {
+   "id": "L05-34",
+   "lesson": 5,
+   "no": 34,
+   "hanzi": "吧",
+   "pinyin": "ba",
+   "seg": "ba",
+   "ja": "～でしょう・～しよう"
+  },
+  {
+   "id": "L06-01",
+   "lesson": 6,
+   "no": 1,
+   "hanzi": "百货商店",
+   "pinyin": "bǎihuò shāngdiàn",
+   "seg": "bǎi|huò shāng|diàn",
+   "ja": "デパート（＝商场）"
+  },
+  {
+   "id": "L06-02",
+   "lesson": 6,
+   "no": 2,
+   "hanzi": "超市",
+   "pinyin": "chāoshì",
+   "seg": "chāo|shì",
+   "ja": "スーパーマーケット"
+  },
+  {
+   "id": "L06-03",
+   "lesson": 6,
+   "no": 3,
+   "hanzi": "停车场",
+   "pinyin": "tíngchēchǎng",
+   "seg": "tíng|chē|chǎng",
+   "ja": "駐車場"
+  },
+  {
+   "id": "L06-04",
+   "lesson": 6,
+   "no": 4,
+   "hanzi": "游泳池",
+   "pinyin": "yóuyǒngchí",
+   "seg": "yóu|yǒng|chí",
+   "ja": "プール"
+  },
+  {
+   "id": "L06-05",
+   "lesson": 6,
+   "no": 5,
+   "hanzi": "客人",
+   "pinyin": "kèren",
+   "seg": "kè|ren",
+   "ja": "客"
+  },
+  {
+   "id": "L06-06",
+   "lesson": 6,
+   "no": 6,
+   "hanzi": "附近",
+   "pinyin": "fùjìn",
+   "seg": "fù|jìn",
+   "ja": "付近"
+  },
+  {
+   "id": "L06-07",
+   "lesson": 6,
+   "no": 7,
+   "hanzi": "东西",
+   "pinyin": "dōngxi",
+   "seg": "dōng|xi",
+   "ja": "物・品物"
+  },
+  {
+   "id": "L06-08",
+   "lesson": 6,
+   "no": 8,
+   "hanzi": "生日",
+   "pinyin": "shēngri",
+   "seg": "shēng|ri",
+   "ja": "誕生日"
+  },
+  {
+   "id": "L06-09",
+   "lesson": 6,
+   "no": 9,
+   "hanzi": "男朋友",
+   "pinyin": "nánpéngyou",
+   "seg": "nán|péng|you",
+   "ja": "ボーイフレンド・彼氏"
+  },
+  {
+   "id": "L06-10",
+   "lesson": 6,
+   "no": 10,
+   "hanzi": "秘密",
+   "pinyin": "mìmì",
+   "seg": "mì|mì",
+   "ja": "秘密"
+  },
+  {
+   "id": "L06-11",
+   "lesson": 6,
+   "no": 11,
+   "hanzi": "那边",
+   "pinyin": "nàbiān",
+   "seg": "nà|biān",
+   "ja": "あちら"
+  },
+  {
+   "id": "L06-12",
+   "lesson": 6,
+   "no": 12,
+   "hanzi": "烤鸭",
+   "pinyin": "kǎoyā",
+   "seg": "kǎo|yā",
+   "ja": "北京ダック"
+  },
+  {
+   "id": "L06-13",
+   "lesson": 6,
+   "no": 13,
+   "hanzi": "空儿",
+   "pinyin": "kòngr",
+   "seg": "kòngr",
+   "ja": "暇"
+  },
+  {
+   "id": "L06-14",
+   "lesson": 6,
+   "no": 14,
+   "hanzi": "月",
+   "pinyin": "yuè",
+   "seg": "yuè",
+   "ja": "～月"
+  },
+  {
+   "id": "L06-15",
+   "lesson": 6,
+   "no": 15,
+   "hanzi": "号",
+   "pinyin": "hào",
+   "seg": "hào",
+   "ja": "～日（日付）"
+  },
+  {
+   "id": "L06-16",
+   "lesson": 6,
+   "no": 16,
+   "hanzi": "星期一",
+   "pinyin": "xīngqīyī",
+   "seg": "xīng|qī|yī",
+   "ja": "月曜日"
+  },
+  {
+   "id": "L06-17",
+   "lesson": 6,
+   "no": 17,
+   "hanzi": "星期二",
+   "pinyin": "xīngqī'èr",
+   "seg": "xīng|qī'èr",
+   "ja": "火曜日"
+  },
+  {
+   "id": "L06-18",
+   "lesson": 6,
+   "no": 18,
+   "hanzi": "星期三",
+   "pinyin": "xīngqīsān",
+   "seg": "xīng|qī|sān",
+   "ja": "水曜日"
+  },
+  {
+   "id": "L06-19",
+   "lesson": 6,
+   "no": 19,
+   "hanzi": "星期四",
+   "pinyin": "xīngqīsì",
+   "seg": "xīng|qī|sì",
+   "ja": "木曜日"
+  },
+  {
+   "id": "L06-20",
+   "lesson": 6,
+   "no": 20,
+   "hanzi": "星期五",
+   "pinyin": "xīngqīwǔ",
+   "seg": "xīng|qī|wǔ",
+   "ja": "金曜日"
+  },
+  {
+   "id": "L06-21",
+   "lesson": 6,
+   "no": 21,
+   "hanzi": "星期六",
+   "pinyin": "xīngqīliù",
+   "seg": "xīng|qī|liù",
+   "ja": "土曜日"
+  },
+  {
+   "id": "L06-22",
+   "lesson": 6,
+   "no": 22,
+   "hanzi": "星期日",
+   "pinyin": "xīngqīrì",
+   "seg": "xīng|qī|rì",
+   "ja": "日曜日"
+  },
+  {
+   "id": "L06-23",
+   "lesson": 6,
+   "no": 23,
+   "hanzi": "星期天",
+   "pinyin": "xīngqītiān",
+   "seg": "xīng|qī|tiān",
+   "ja": "日曜日（口語）"
+  },
+  {
+   "id": "L06-24",
+   "lesson": 6,
+   "no": 24,
+   "hanzi": "点",
+   "pinyin": "diǎn",
+   "seg": "diǎn",
+   "ja": "～時"
+  },
+  {
+   "id": "L06-25",
+   "lesson": 6,
+   "no": 25,
+   "hanzi": "分",
+   "pinyin": "fēn",
+   "seg": "fēn",
+   "ja": "～分"
+  },
+  {
+   "id": "L06-26",
+   "lesson": 6,
+   "no": 26,
+   "hanzi": "刻",
+   "pinyin": "kè",
+   "seg": "kè",
+   "ja": "15分"
+  },
+  {
+   "id": "L06-27",
+   "lesson": 6,
+   "no": 27,
+   "hanzi": "半",
+   "pinyin": "bàn",
+   "seg": "bàn",
+   "ja": "30分・半"
+  },
+  {
+   "id": "L06-28",
+   "lesson": 6,
+   "no": 28,
+   "hanzi": "零",
+   "pinyin": "líng",
+   "seg": "líng",
+   "ja": "ゼロ"
+  },
+  {
+   "id": "L06-29",
+   "lesson": 6,
+   "no": 29,
+   "hanzi": "差",
+   "pinyin": "chà",
+   "seg": "chà",
+   "ja": "足りない・～前"
+  },
+  {
+   "id": "L06-30",
+   "lesson": 6,
+   "no": 30,
+   "hanzi": "钟",
+   "pinyin": "zhōng",
+   "seg": "zhōng",
+   "ja": "（時刻の）～時（一点钟）"
+  },
+  {
+   "id": "L06-31",
+   "lesson": 6,
+   "no": 31,
+   "hanzi": "口",
+   "pinyin": "kǒu",
+   "seg": "kǒu",
+   "ja": "～人（家族の人数）"
+  },
+  {
+   "id": "L06-32",
+   "lesson": 6,
+   "no": 32,
+   "hanzi": "家",
+   "pinyin": "jiā",
+   "seg": "jiā",
+   "ja": "家"
+  },
+  {
+   "id": "L06-33",
+   "lesson": 6,
+   "no": 33,
+   "hanzi": "有",
+   "pinyin": "yǒu",
+   "seg": "yǒu",
+   "ja": "ある・いる"
+  },
+  {
+   "id": "L06-34",
+   "lesson": 6,
+   "no": 34,
+   "hanzi": "没(有)",
+   "pinyin": "méi(yǒu)",
+   "seg": "méi(yǒu)",
+   "ja": "ない・いない",
+   "tts": "没有"
+  },
+  {
+   "id": "L06-35",
+   "lesson": 6,
+   "no": 35,
+   "hanzi": "来",
+   "pinyin": "lái",
+   "seg": "lái",
+   "ja": "来る"
+  },
+  {
+   "id": "L06-36",
+   "lesson": 6,
+   "no": 36,
+   "hanzi": "多",
+   "pinyin": "duō",
+   "seg": "duō",
+   "ja": "多い"
+  },
+  {
+   "id": "L06-37",
+   "lesson": 6,
+   "no": 37,
+   "hanzi": "行",
+   "pinyin": "xíng",
+   "seg": "xíng",
+   "ja": "よろしい・大丈夫"
+  },
+  {
+   "id": "L06-38",
+   "lesson": 6,
+   "no": 38,
+   "hanzi": "而且",
+   "pinyin": "érqiě",
+   "seg": "ér|qiě",
+   "ja": "その上"
+  },
+  {
+   "id": "L06-39",
+   "lesson": 6,
+   "no": 39,
+   "hanzi": "那",
+   "pinyin": "nà",
+   "seg": "nà",
+   "ja": "それでは"
+  },
+  {
+   "id": "L06-40",
+   "lesson": 6,
+   "no": 40,
+   "hanzi": "一定",
+   "pinyin": "yídìng",
+   "seg": "yí|dìng",
+   "ja": "きっと・必ず"
+  },
+  {
+   "id": "L06-41",
+   "lesson": 6,
+   "no": 41,
+   "hanzi": "下",
+   "pinyin": "xià",
+   "seg": "xià",
+   "ja": "次の"
+  },
+  {
+   "id": "L06-42",
+   "lesson": 6,
+   "no": 42,
+   "hanzi": "什么时候",
+   "pinyin": "shénme shíhou",
+   "seg": "shén|me shí|hou",
+   "ja": "いつ"
+  },
+  {
+   "id": "L06-43",
+   "lesson": 6,
+   "no": 43,
+   "hanzi": "里",
+   "pinyin": "li",
+   "seg": "li",
+   "ja": "～の中"
+  },
+  {
+   "id": "L06-44",
+   "lesson": 6,
+   "no": 44,
+   "hanzi": "嗯",
+   "pinyin": "ǹg",
+   "seg": "ǹg",
+   "ja": "うん"
+  },
+  {
+   "id": "L06-45",
+   "lesson": 6,
+   "no": 45,
+   "hanzi": "没问题",
+   "pinyin": "méi wèntí",
+   "seg": "méi wèn|tí",
+   "ja": "問題ない"
+  },
+  {
+   "id": "L07-01",
+   "lesson": 7,
+   "no": 1,
+   "hanzi": "电影",
+   "pinyin": "diànyǐng",
+   "seg": "diàn|yǐng",
+   "ja": "映画"
+  },
+  {
+   "id": "L07-02",
+   "lesson": 7,
+   "no": 2,
+   "hanzi": "乌龙茶",
+   "pinyin": "wūlóngchá",
+   "seg": "wū|lóng|chá",
+   "ja": "ウーロン茶"
+  },
+  {
+   "id": "L07-03",
+   "lesson": 7,
+   "no": 3,
+   "hanzi": "商店",
+   "pinyin": "shāngdiàn",
+   "seg": "shāng|diàn",
+   "ja": "店"
+  },
+  {
+   "id": "L07-04",
+   "lesson": 7,
+   "no": 4,
+   "hanzi": "门口",
+   "pinyin": "ménkǒu",
+   "seg": "mén|kǒu",
+   "ja": "入口"
+  },
+  {
+   "id": "L07-05",
+   "lesson": 7,
+   "no": 5,
+   "hanzi": "京剧",
+   "pinyin": "jīngjù",
+   "seg": "jīng|jù",
+   "ja": "京劇"
+  },
+  {
+   "id": "L07-06",
+   "lesson": 7,
+   "no": 6,
+   "hanzi": "车站",
+   "pinyin": "chēzhàn",
+   "seg": "chē|zhàn",
+   "ja": "駅"
+  },
+  {
+   "id": "L07-07",
+   "lesson": 7,
+   "no": 7,
+   "hanzi": "病",
+   "pinyin": "bìng",
+   "seg": "bìng",
+   "ja": "病気"
+  },
+  {
+   "id": "L07-08",
+   "lesson": 7,
+   "no": 8,
+   "hanzi": "菜",
+   "pinyin": "cài",
+   "seg": "cài",
+   "ja": "料理"
+  },
+  {
+   "id": "L07-09",
+   "lesson": 7,
+   "no": 9,
+   "hanzi": "信",
+   "pinyin": "xìn",
+   "seg": "xìn",
+   "ja": "手紙"
+  },
+  {
+   "id": "L07-10",
+   "lesson": 7,
+   "no": 10,
+   "hanzi": "校门",
+   "pinyin": "xiàomén",
+   "seg": "xiào|mén",
+   "ja": "校門"
+  },
+  {
+   "id": "L07-11",
+   "lesson": 7,
+   "no": 11,
+   "hanzi": "以后",
+   "pinyin": "yǐhòu",
+   "seg": "yǐ|hòu",
+   "ja": "～の後・以後"
+  },
+  {
+   "id": "L07-12",
+   "lesson": 7,
+   "no": 12,
+   "hanzi": "明天",
+   "pinyin": "míngtiān",
+   "seg": "míng|tiān",
+   "ja": "明日"
+  },
+  {
+   "id": "L07-13",
+   "lesson": 7,
+   "no": 13,
+   "hanzi": "准备",
+   "pinyin": "zhǔnbèi",
+   "seg": "zhǔn|bèi",
+   "ja": "準備する"
+  },
+  {
+   "id": "L07-14",
+   "lesson": 7,
+   "no": 14,
+   "hanzi": "见面",
+   "pinyin": "jiàn miàn",
+   "seg": "jiàn miàn",
+   "ja": "会う"
+  },
+  {
+   "id": "L07-15",
+   "lesson": 7,
+   "no": 15,
+   "hanzi": "开始",
+   "pinyin": "kāishǐ",
+   "seg": "kāi|shǐ",
+   "ja": "始まる・始める"
+  },
+  {
+   "id": "L07-16",
+   "lesson": 7,
+   "no": 16,
+   "hanzi": "做",
+   "pinyin": "zuò",
+   "seg": "zuò",
+   "ja": "する・作る"
+  },
+  {
+   "id": "L07-17",
+   "lesson": 7,
+   "no": 17,
+   "hanzi": "写",
+   "pinyin": "xiě",
+   "seg": "xiě",
+   "ja": "書く"
+  },
+  {
+   "id": "L07-18",
+   "lesson": 7,
+   "no": 18,
+   "hanzi": "寄",
+   "pinyin": "jì",
+   "seg": "jì",
+   "ja": "郵送する"
+  },
+  {
+   "id": "L07-19",
+   "lesson": 7,
+   "no": 19,
+   "hanzi": "出",
+   "pinyin": "chū",
+   "seg": "chū",
+   "ja": "出る"
+  },
+  {
+   "id": "L07-20",
+   "lesson": 7,
+   "no": 20,
+   "hanzi": "关门",
+   "pinyin": "guān mén",
+   "seg": "guān mén",
+   "ja": "（店が）閉まる・閉める"
+  },
+  {
+   "id": "L07-21",
+   "lesson": 7,
+   "no": 21,
+   "hanzi": "近",
+   "pinyin": "jìn",
+   "seg": "jìn",
+   "ja": "近い"
+  },
+  {
+   "id": "L07-22",
+   "lesson": 7,
+   "no": 22,
+   "hanzi": "远",
+   "pinyin": "yuǎn",
+   "seg": "yuǎn",
+   "ja": "遠い"
+  },
+  {
+   "id": "L07-23",
+   "lesson": 7,
+   "no": 23,
+   "hanzi": "小",
+   "pinyin": "xiǎo",
+   "seg": "xiǎo",
+   "ja": "小さい"
+  },
+  {
+   "id": "L07-24",
+   "lesson": 7,
+   "no": 24,
+   "hanzi": "要",
+   "pinyin": "yào",
+   "seg": "yào",
+   "ja": "～したい・～しなければならない"
+  },
+  {
+   "id": "L07-25",
+   "lesson": 7,
+   "no": 25,
+   "hanzi": "想",
+   "pinyin": "xiǎng",
+   "seg": "xiǎng",
+   "ja": "～したいと思う"
+  },
+  {
+   "id": "L07-26",
+   "lesson": 7,
+   "no": 26,
+   "hanzi": "一直",
+   "pinyin": "yìzhí",
+   "seg": "yì|zhí",
+   "ja": "まっすぐ・ずっと"
+  },
+  {
+   "id": "L07-27",
+   "lesson": 7,
+   "no": 27,
+   "hanzi": "已经",
+   "pinyin": "yǐjing",
+   "seg": "yǐ|jing",
+   "ja": "すでに"
+  },
+  {
+   "id": "L07-28",
+   "lesson": 7,
+   "no": 28,
+   "hanzi": "在",
+   "pinyin": "zài",
+   "seg": "zài",
+   "ja": "～で（場所）"
+  },
+  {
+   "id": "L07-29",
+   "lesson": 7,
+   "no": 29,
+   "hanzi": "从",
+   "pinyin": "cóng",
+   "seg": "cóng",
+   "ja": "～から（起点）"
+  },
+  {
+   "id": "L07-30",
+   "lesson": 7,
+   "no": 30,
+   "hanzi": "离",
+   "pinyin": "lí",
+   "seg": "lí",
+   "ja": "～から（距離）"
+  },
+  {
+   "id": "L07-31",
+   "lesson": 7,
+   "no": 31,
+   "hanzi": "怎么",
+   "pinyin": "zěnme",
+   "seg": "zěn|me",
+   "ja": "どうやって"
+  },
+  {
+   "id": "L07-32",
+   "lesson": 7,
+   "no": 32,
+   "hanzi": "了",
+   "pinyin": "le",
+   "seg": "le",
+   "ja": "（完了・変化）"
+  },
+  {
+   "id": "L07-33",
+   "lesson": 7,
+   "no": 33,
+   "hanzi": "啊",
+   "pinyin": "à",
+   "seg": "à",
+   "ja": "ああ（感嘆）"
+  },
+  {
+   "id": "L08-01",
+   "lesson": 8,
+   "no": 1,
+   "hanzi": "米",
+   "pinyin": "mǐ",
+   "seg": "mǐ",
+   "ja": "メートル"
+  },
+  {
+   "id": "L08-02",
+   "lesson": 8,
+   "no": 2,
+   "hanzi": "烟",
+   "pinyin": "yān",
+   "seg": "yān",
+   "ja": "タバコ"
+  },
+  {
+   "id": "L08-03",
+   "lesson": 8,
+   "no": 3,
+   "hanzi": "英语",
+   "pinyin": "Yīngyǔ",
+   "seg": "Yīng|yǔ",
+   "ja": "英語"
+  },
+  {
+   "id": "L08-04",
+   "lesson": 8,
+   "no": 4,
+   "hanzi": "报",
+   "pinyin": "bào",
+   "seg": "bào",
+   "ja": "新聞"
+  },
+  {
+   "id": "L08-05",
+   "lesson": 8,
+   "no": 5,
+   "hanzi": "小时",
+   "pinyin": "xiǎoshí",
+   "seg": "xiǎo|shí",
+   "ja": "～時間"
+  },
+  {
+   "id": "L08-06",
+   "lesson": 8,
+   "no": 6,
+   "hanzi": "地铁",
+   "pinyin": "dìtiě",
+   "seg": "dì|tiě",
+   "ja": "地下鉄"
+  },
+  {
+   "id": "L08-07",
+   "lesson": 8,
+   "no": 7,
+   "hanzi": "天",
+   "pinyin": "tiān",
+   "seg": "tiān",
+   "ja": "～日（日数）"
+  },
+  {
+   "id": "L08-08",
+   "lesson": 8,
+   "no": 8,
+   "hanzi": "年",
+   "pinyin": "nián",
+   "seg": "nián",
+   "ja": "～年・～年間"
+  },
+  {
+   "id": "L08-09",
+   "lesson": 8,
+   "no": 9,
+   "hanzi": "桂林",
+   "pinyin": "Guìlín",
+   "seg": "Guì|lín",
+   "ja": "桂林（地名）"
+  },
+  {
+   "id": "L08-10",
+   "lesson": 8,
+   "no": 10,
+   "hanzi": "自己",
+   "pinyin": "zìjǐ",
+   "seg": "zì|jǐ",
+   "ja": "自分"
+  },
+  {
+   "id": "L08-11",
+   "lesson": 8,
+   "no": 11,
+   "hanzi": "麻婆豆腐",
+   "pinyin": "mápó dòufu",
+   "seg": "má|pó dòu|fu",
+   "ja": "マーボー豆腐"
+  },
+  {
+   "id": "L08-12",
+   "lesson": 8,
+   "no": 12,
+   "hanzi": "担担面",
+   "pinyin": "dàndànmiàn",
+   "seg": "dàn|dàn|miàn",
+   "ja": "タンタン麺"
+  },
+  {
+   "id": "L08-13",
+   "lesson": 8,
+   "no": 13,
+   "hanzi": "四川人",
+   "pinyin": "Sìchuānrén",
+   "seg": "Sì|chuān|rén",
+   "ja": "四川人"
+  },
+  {
+   "id": "L08-14",
+   "lesson": 8,
+   "no": 14,
+   "hanzi": "只",
+   "pinyin": "zhī",
+   "seg": "zhī",
+   "ja": "～羽・～匹（量詞）"
+  },
+  {
+   "id": "L08-15",
+   "lesson": 8,
+   "no": 15,
+   "hanzi": "瓶",
+   "pinyin": "píng",
+   "seg": "píng",
+   "ja": "～本（瓶・量詞）"
+  },
+  {
+   "id": "L08-16",
+   "lesson": 8,
+   "no": 16,
+   "hanzi": "碗",
+   "pinyin": "wǎn",
+   "seg": "wǎn",
+   "ja": "～杯（お碗・量詞）"
+  },
+  {
+   "id": "L08-17",
+   "lesson": 8,
+   "no": 17,
+   "hanzi": "份",
+   "pinyin": "fèn",
+   "seg": "fèn",
+   "ja": "～人前（量詞）"
+  },
+  {
+   "id": "L08-18",
+   "lesson": 8,
+   "no": 18,
+   "hanzi": "游",
+   "pinyin": "yóu",
+   "seg": "yóu",
+   "ja": "泳ぐ"
+  },
+  {
+   "id": "L08-19",
+   "lesson": 8,
+   "no": 19,
+   "hanzi": "开",
+   "pinyin": "kāi",
+   "seg": "kāi",
+   "ja": "運転する"
+  },
+  {
+   "id": "L08-20",
+   "lesson": 8,
+   "no": 20,
+   "hanzi": "抽",
+   "pinyin": "chōu",
+   "seg": "chōu",
+   "ja": "吸う"
+  },
+  {
+   "id": "L08-21",
+   "lesson": 8,
+   "no": 21,
+   "hanzi": "说",
+   "pinyin": "shuō",
+   "seg": "shuō",
+   "ja": "話す"
+  },
+  {
+   "id": "L08-22",
+   "lesson": 8,
+   "no": 22,
+   "hanzi": "打",
+   "pinyin": "dǎ",
+   "seg": "dǎ",
+   "ja": "（電話を）かける"
+  },
+  {
+   "id": "L08-23",
+   "lesson": 8,
+   "no": 23,
+   "hanzi": "坐",
+   "pinyin": "zuò",
+   "seg": "zuò",
+   "ja": "乗る・座る"
+  },
+  {
+   "id": "L08-24",
+   "lesson": 8,
+   "no": 24,
+   "hanzi": "睡",
+   "pinyin": "shuì",
+   "seg": "shuì",
+   "ja": "寝る"
+  },
+  {
+   "id": "L08-25",
+   "lesson": 8,
+   "no": 25,
+   "hanzi": "点",
+   "pinyin": "diǎn",
+   "seg": "diǎn",
+   "ja": "注文する"
+  },
+  {
+   "id": "L08-26",
+   "lesson": 8,
+   "no": 26,
+   "hanzi": "用",
+   "pinyin": "yòng",
+   "seg": "yòng",
+   "ja": "使う・～で"
+  },
+  {
+   "id": "L08-27",
+   "lesson": 8,
+   "no": 27,
+   "hanzi": "要",
+   "pinyin": "yào",
+   "seg": "yào",
+   "ja": "ほしい"
+  },
+  {
+   "id": "L08-28",
+   "lesson": 8,
+   "no": 28,
+   "hanzi": "能",
+   "pinyin": "néng",
+   "seg": "néng",
+   "ja": "～できる（能力・条件）"
+  },
+  {
+   "id": "L08-29",
+   "lesson": 8,
+   "no": 29,
+   "hanzi": "会",
+   "pinyin": "huì",
+   "seg": "huì",
+   "ja": "～できる（習得して）"
+  },
+  {
+   "id": "L08-30",
+   "lesson": 8,
+   "no": 30,
+   "hanzi": "可以",
+   "pinyin": "kěyǐ",
+   "seg": "kě|yǐ",
+   "ja": "～してよい・～できる"
+  },
+  {
+   "id": "L08-31",
+   "lesson": 8,
+   "no": 31,
+   "hanzi": "过",
+   "pinyin": "guo",
+   "seg": "guo",
+   "ja": "～したことがある"
+  },
+  {
+   "id": "L08-32",
+   "lesson": 8,
+   "no": 32,
+   "hanzi": "好吃",
+   "pinyin": "hǎochī",
+   "seg": "hǎo|chī",
+   "ja": "おいしい"
+  },
+  {
+   "id": "L08-33",
+   "lesson": 8,
+   "no": 33,
+   "hanzi": "辣",
+   "pinyin": "là",
+   "seg": "là",
+   "ja": "辛い"
+  },
+  {
+   "id": "L08-34",
+   "lesson": 8,
+   "no": 34,
+   "hanzi": "够",
+   "pinyin": "gòu",
+   "seg": "gòu",
+   "ja": "十分である"
+  },
+  {
+   "id": "L08-35",
+   "lesson": 8,
+   "no": 35,
+   "hanzi": "次",
+   "pinyin": "cì",
+   "seg": "cì",
+   "ja": "～回"
+  },
+  {
+   "id": "L08-36",
+   "lesson": 8,
+   "no": 36,
+   "hanzi": "还",
+   "pinyin": "hái",
+   "seg": "hái",
+   "ja": "まだ・さらに"
+  },
+  {
+   "id": "L08-37",
+   "lesson": 8,
+   "no": 37,
+   "hanzi": "再",
+   "pinyin": "zài",
+   "seg": "zài",
+   "ja": "その上・さらに・また"
+  },
+  {
+   "id": "L08-38",
+   "lesson": 8,
+   "no": 38,
+   "hanzi": "又~又~",
+   "pinyin": "yòu~yòu~",
+   "seg": "yòu~yòu~",
+   "ja": "～でもあり～でもある",
+   "tts": "又好吃又便宜"
+  },
+  {
+   "id": "L09-01",
+   "lesson": 9,
+   "no": 1,
+   "hanzi": "电话",
+   "pinyin": "diànhuà",
+   "seg": "diàn|huà",
+   "ja": "電話"
+  },
+  {
+   "id": "L09-02",
+   "lesson": 9,
+   "no": 2,
+   "hanzi": "历史",
+   "pinyin": "lìshǐ",
+   "seg": "lì|shǐ",
+   "ja": "歴史"
+  },
+  {
+   "id": "L09-03",
+   "lesson": 9,
+   "no": 3,
+   "hanzi": "兴趣",
+   "pinyin": "xìngqù",
+   "seg": "xìng|qù",
+   "ja": "興味"
+  },
+  {
+   "id": "L09-04",
+   "lesson": 9,
+   "no": 4,
+   "hanzi": "毛衣",
+   "pinyin": "máoyī",
+   "seg": "máo|yī",
+   "ja": "セーター"
+  },
+  {
+   "id": "L09-05",
+   "lesson": 9,
+   "no": 5,
+   "hanzi": "火车",
+   "pinyin": "huǒchē",
+   "seg": "huǒ|chē",
+   "ja": "列車・汽車"
+  },
+  {
+   "id": "L09-06",
+   "lesson": 9,
+   "no": 6,
+   "hanzi": "春节",
+   "pinyin": "Chūnjié",
+   "seg": "Chūn|jié",
+   "ja": "春節（旧正月）"
+  },
+  {
+   "id": "L09-07",
+   "lesson": 9,
+   "no": 7,
+   "hanzi": "下周",
+   "pinyin": "xiàzhōu",
+   "seg": "xià|zhōu",
+   "ja": "来週"
+  },
+  {
+   "id": "L09-08",
+   "lesson": 9,
+   "no": 8,
+   "hanzi": "文化节",
+   "pinyin": "wénhuàjié",
+   "seg": "wén|huà|jié",
+   "ja": "文化祭"
+  },
+  {
+   "id": "L09-09",
+   "lesson": 9,
+   "no": 9,
+   "hanzi": "日语",
+   "pinyin": "Rìyǔ",
+   "seg": "Rì|yǔ",
+   "ja": "日本語"
+  },
+  {
+   "id": "L09-10",
+   "lesson": 9,
+   "no": 10,
+   "hanzi": "发音",
+   "pinyin": "fāyīn",
+   "seg": "fā|yīn",
+   "ja": "発音"
+  },
+  {
+   "id": "L09-11",
+   "lesson": 9,
+   "no": 11,
+   "hanzi": "长城",
+   "pinyin": "Chángchéng",
+   "seg": "Cháng|chéng",
+   "ja": "万里の長城"
+  },
+  {
+   "id": "L09-12",
+   "lesson": 9,
+   "no": 12,
+   "hanzi": "杭州",
+   "pinyin": "Hángzhōu",
+   "seg": "Háng|zhōu",
+   "ja": "杭州"
+  },
+  {
+   "id": "L09-13",
+   "lesson": 9,
+   "no": 13,
+   "hanzi": "昨天",
+   "pinyin": "zuótiān",
+   "seg": "zuó|tiān",
+   "ja": "昨日"
+  },
+  {
+   "id": "L09-14",
+   "lesson": 9,
+   "no": 14,
+   "hanzi": "武术",
+   "pinyin": "wǔshù",
+   "seg": "wǔ|shù",
+   "ja": "武術"
+  },
+  {
+   "id": "L09-15",
+   "lesson": 9,
+   "no": 15,
+   "hanzi": "寒假",
+   "pinyin": "hánjià",
+   "seg": "hán|jià",
+   "ja": "冬休み"
+  },
+  {
+   "id": "L09-16",
+   "lesson": 9,
+   "no": 16,
+   "hanzi": "感",
+   "pinyin": "gǎn",
+   "seg": "gǎn",
+   "ja": "感じる"
+  },
+  {
+   "id": "L09-17",
+   "lesson": 9,
+   "no": 17,
+   "hanzi": "上课",
+   "pinyin": "shàng kè",
+   "seg": "shàng kè",
+   "ja": "授業に出る・授業が始まる"
+  },
+  {
+   "id": "L09-18",
+   "lesson": 9,
+   "no": 18,
+   "hanzi": "下课",
+   "pinyin": "xià kè",
+   "seg": "xià kè",
+   "ja": "授業が終わる"
+  },
+  {
+   "id": "L09-19",
+   "lesson": 9,
+   "no": 19,
+   "hanzi": "聊天儿",
+   "pinyin": "liáotiānr",
+   "seg": "liáo|tiānr",
+   "ja": "おしゃべりする"
+  },
+  {
+   "id": "L09-20",
+   "lesson": 9,
+   "no": 20,
+   "hanzi": "拿",
+   "pinyin": "ná",
+   "seg": "ná",
+   "ja": "持つ"
+  },
+  {
+   "id": "L09-21",
+   "lesson": 9,
+   "no": 21,
+   "hanzi": "穿",
+   "pinyin": "chuān",
+   "seg": "chuān",
+   "ja": "着る・はく"
+  },
+  {
+   "id": "L09-22",
+   "lesson": 9,
+   "no": 22,
+   "hanzi": "站",
+   "pinyin": "zhàn",
+   "seg": "zhàn",
+   "ja": "立つ"
+  },
+  {
+   "id": "L09-23",
+   "lesson": 9,
+   "no": 23,
+   "hanzi": "到",
+   "pinyin": "dào",
+   "seg": "dào",
+   "ja": "着く"
+  },
+  {
+   "id": "L09-24",
+   "lesson": 9,
+   "no": 24,
+   "hanzi": "放假",
+   "pinyin": "fàng jià",
+   "seg": "fàng jià",
+   "ja": "休みになる"
+  },
+  {
+   "id": "L09-25",
+   "lesson": 9,
+   "no": 25,
+   "hanzi": "学",
+   "pinyin": "xué",
+   "seg": "xué",
+   "ja": "学ぶ"
+  },
+  {
+   "id": "L09-26",
+   "lesson": 9,
+   "no": 26,
+   "hanzi": "爬",
+   "pinyin": "pá",
+   "seg": "pá",
+   "ja": "登る"
+  },
+  {
+   "id": "L09-27",
+   "lesson": 9,
+   "no": 27,
+   "hanzi": "红",
+   "pinyin": "hóng",
+   "seg": "hóng",
+   "ja": "赤い"
+  },
+  {
+   "id": "L09-28",
+   "lesson": 9,
+   "no": 28,
+   "hanzi": "白",
+   "pinyin": "bái",
+   "seg": "bái",
+   "ja": "白い"
+  },
+  {
+   "id": "L09-29",
+   "lesson": 9,
+   "no": 29,
+   "hanzi": "高兴",
+   "pinyin": "gāoxìng",
+   "seg": "gāo|xìng",
+   "ja": "うれしい"
+  },
+  {
+   "id": "L09-30",
+   "lesson": 9,
+   "no": 30,
+   "hanzi": "漂亮",
+   "pinyin": "piàoliang",
+   "seg": "piào|liang",
+   "ja": "きれい"
+  },
+  {
+   "id": "L09-31",
+   "lesson": 9,
+   "no": 31,
+   "hanzi": "给",
+   "pinyin": "gěi",
+   "seg": "gěi",
+   "ja": "～に（介詞）"
+  },
+  {
+   "id": "L09-32",
+   "lesson": 9,
+   "no": 32,
+   "hanzi": "对",
+   "pinyin": "duì",
+   "seg": "duì",
+   "ja": "～に対して"
+  },
+  {
+   "id": "L09-33",
+   "lesson": 9,
+   "no": 33,
+   "hanzi": "正",
+   "pinyin": "zhèng",
+   "seg": "zhèng",
+   "ja": "ちょうど～している"
+  },
+  {
+   "id": "L09-34",
+   "lesson": 9,
+   "no": 34,
+   "hanzi": "在",
+   "pinyin": "zài",
+   "seg": "zài",
+   "ja": "～している（進行）"
+  },
+  {
+   "id": "L09-35",
+   "lesson": 9,
+   "no": 35,
+   "hanzi": "正在",
+   "pinyin": "zhèngzài",
+   "seg": "zhèng|zài",
+   "ja": "ちょうど～している"
+  },
+  {
+   "id": "L09-36",
+   "lesson": 9,
+   "no": 36,
+   "hanzi": "这么",
+   "pinyin": "zhème",
+   "seg": "zhè|me",
+   "ja": "こんなに"
+  },
+  {
+   "id": "L09-37",
+   "lesson": 9,
+   "no": 37,
+   "hanzi": "正好",
+   "pinyin": "zhènghǎo",
+   "seg": "zhèng|hǎo",
+   "ja": "ちょうどよく"
+  },
+  {
+   "id": "L09-38",
+   "lesson": 9,
+   "no": 38,
+   "hanzi": "真",
+   "pinyin": "zhēn",
+   "seg": "zhēn",
+   "ja": "本当に"
+  },
+  {
+   "id": "L09-39",
+   "lesson": 9,
+   "no": 39,
+   "hanzi": "呢",
+   "pinyin": "ne",
+   "seg": "ne",
+   "ja": "～している（進行の語気）"
+  },
+  {
+   "id": "L09-40",
+   "lesson": 9,
+   "no": 40,
+   "hanzi": "着",
+   "pinyin": "zhe",
+   "seg": "zhe",
+   "ja": "～している（持続）"
+  },
+  {
+   "id": "L09-41",
+   "lesson": 9,
+   "no": 41,
+   "hanzi": "要~了",
+   "pinyin": "yào~le",
+   "seg": "yào~le",
+   "ja": "もうすぐ～する",
+   "tts": "要放假了"
+  },
+  {
+   "id": "L09-42",
+   "lesson": 9,
+   "no": 42,
+   "hanzi": "快~了",
+   "pinyin": "kuài~le",
+   "seg": "kuài~le",
+   "ja": "もうすぐ～する",
+   "tts": "快下课了"
+  },
+  {
+   "id": "L10-01",
+   "lesson": 10,
+   "no": 1,
+   "hanzi": "午饭",
+   "pinyin": "wǔfàn",
+   "seg": "wǔ|fàn",
+   "ja": "昼食"
+  },
+  {
+   "id": "L10-02",
+   "lesson": 10,
+   "no": 2,
+   "hanzi": "飞机票",
+   "pinyin": "fēijīpiào",
+   "seg": "fēi|jī|piào",
+   "ja": "航空券"
+  },
+  {
+   "id": "L10-03",
+   "lesson": 10,
+   "no": 3,
+   "hanzi": "电影票",
+   "pinyin": "diànyǐngpiào",
+   "seg": "diàn|yǐng|piào",
+   "ja": "映画のチケット"
+  },
+  {
+   "id": "L10-04",
+   "lesson": 10,
+   "no": 4,
+   "hanzi": "话",
+   "pinyin": "huà",
+   "seg": "huà",
+   "ja": "話・言葉"
+  },
+  {
+   "id": "L10-05",
+   "lesson": 10,
+   "no": 5,
+   "hanzi": "卡拉OK",
+   "pinyin": "kǎlā OK",
+   "seg": "kǎ|lā OK",
+   "ja": "カラオケ"
+  },
+  {
+   "id": "L10-06",
+   "lesson": 10,
+   "no": 6,
+   "hanzi": "歌",
+   "pinyin": "gē",
+   "seg": "gē",
+   "ja": "歌"
+  },
+  {
+   "id": "L10-07",
+   "lesson": 10,
+   "no": 7,
+   "hanzi": "网球",
+   "pinyin": "wǎngqiú",
+   "seg": "wǎng|qiú",
+   "ja": "テニス"
+  },
+  {
+   "id": "L10-08",
+   "lesson": 10,
+   "no": 8,
+   "hanzi": "法国菜",
+   "pinyin": "Fǎguócài",
+   "seg": "Fǎ|guó|cài",
+   "ja": "フランス料理"
+  },
+  {
+   "id": "L10-09",
+   "lesson": 10,
+   "no": 9,
+   "hanzi": "听力",
+   "pinyin": "tīnglì",
+   "seg": "tīng|lì",
+   "ja": "聞き取り（リスニング）"
+  },
+  {
+   "id": "L10-10",
+   "lesson": 10,
+   "no": 10,
+   "hanzi": "最后",
+   "pinyin": "zuìhòu",
+   "seg": "zuì|hòu",
+   "ja": "最後"
+  },
+  {
+   "id": "L10-11",
+   "lesson": 10,
+   "no": 11,
+   "hanzi": "题",
+   "pinyin": "tí",
+   "seg": "tí",
+   "ja": "問題"
+  },
+  {
+   "id": "L10-12",
+   "lesson": 10,
+   "no": 12,
+   "hanzi": "平时",
+   "pinyin": "píngshí",
+   "seg": "píng|shí",
+   "ja": "ふだん"
+  },
+  {
+   "id": "L10-13",
+   "lesson": 10,
+   "no": 13,
+   "hanzi": "时候",
+   "pinyin": "shíhou",
+   "seg": "shí|hou",
+   "ja": "～の時"
+  },
+  {
+   "id": "L10-14",
+   "lesson": 10,
+   "no": 14,
+   "hanzi": "咱们",
+   "pinyin": "zánmen",
+   "seg": "zán|men",
+   "ja": "（相手を含めた）私たち"
+  },
+  {
+   "id": "L10-15",
+   "lesson": 10,
+   "no": 15,
+   "hanzi": "走累",
+   "pinyin": "zǒulèi",
+   "seg": "zǒu|lèi",
+   "ja": "歩き疲れる"
+  },
+  {
+   "id": "L10-16",
+   "lesson": 10,
+   "no": 16,
+   "hanzi": "说累",
+   "pinyin": "shuōlèi",
+   "seg": "shuō|lèi",
+   "ja": "話し疲れる"
+  },
+  {
+   "id": "L10-17",
+   "lesson": 10,
+   "no": 17,
+   "hanzi": "吃完",
+   "pinyin": "chīwán",
+   "seg": "chī|wán",
+   "ja": "食べ終わる"
+  },
+  {
+   "id": "L10-18",
+   "lesson": 10,
+   "no": 18,
+   "hanzi": "学完",
+   "pinyin": "xuéwán",
+   "seg": "xué|wán",
+   "ja": "学び終わる"
+  },
+  {
+   "id": "L10-19",
+   "lesson": 10,
+   "no": 19,
+   "hanzi": "做完",
+   "pinyin": "zuòwán",
+   "seg": "zuò|wán",
+   "ja": "やり終える"
+  },
+  {
+   "id": "L10-20",
+   "lesson": 10,
+   "no": 20,
+   "hanzi": "看懂",
+   "pinyin": "kàndǒng",
+   "seg": "kàn|dǒng",
+   "ja": "見て（読んで）わかる"
+  },
+  {
+   "id": "L10-21",
+   "lesson": 10,
+   "no": 21,
+   "hanzi": "听懂",
+   "pinyin": "tīngdǒng",
+   "seg": "tīng|dǒng",
+   "ja": "聞いてわかる"
+  },
+  {
+   "id": "L10-22",
+   "lesson": 10,
+   "no": 22,
+   "hanzi": "买到",
+   "pinyin": "mǎidào",
+   "seg": "mǎi|dào",
+   "ja": "買える・手に入れる"
+  },
+  {
+   "id": "L10-23",
+   "lesson": 10,
+   "no": 23,
+   "hanzi": "做到",
+   "pinyin": "zuòdào",
+   "seg": "zuò|dào",
+   "ja": "成し遂げる・できる"
+  },
+  {
+   "id": "L10-24",
+   "lesson": 10,
+   "no": 24,
+   "hanzi": "跑",
+   "pinyin": "pǎo",
+   "seg": "pǎo",
+   "ja": "走る"
+  },
+  {
+   "id": "L10-25",
+   "lesson": 10,
+   "no": 25,
+   "hanzi": "唱",
+   "pinyin": "chàng",
+   "seg": "chàng",
+   "ja": "歌う"
+  },
+  {
+   "id": "L10-26",
+   "lesson": 10,
+   "no": 26,
+   "hanzi": "考",
+   "pinyin": "kǎo",
+   "seg": "kǎo",
+   "ja": "試験を受ける"
+  },
+  {
+   "id": "L10-27",
+   "lesson": 10,
+   "no": 27,
+   "hanzi": "及格",
+   "pinyin": "jígé",
+   "seg": "jí|gé",
+   "ja": "合格する"
+  },
+  {
+   "id": "L10-28",
+   "lesson": 10,
+   "no": 28,
+   "hanzi": "运动",
+   "pinyin": "yùndòng",
+   "seg": "yùn|dòng",
+   "ja": "運動（する）"
+  },
+  {
+   "id": "L10-29",
+   "lesson": 10,
+   "no": 29,
+   "hanzi": "不错",
+   "pinyin": "búcuò",
+   "seg": "bú|cuò",
+   "ja": "なかなかよい"
+  },
+  {
+   "id": "L10-30",
+   "lesson": 10,
+   "no": 30,
+   "hanzi": "紧张",
+   "pinyin": "jǐnzhāng",
+   "seg": "jǐn|zhāng",
+   "ja": "緊張する"
+  },
+  {
+   "id": "L10-31",
+   "lesson": 10,
+   "no": 31,
+   "hanzi": "对",
+   "pinyin": "duì",
+   "seg": "duì",
+   "ja": "正しい"
+  },
+  {
+   "id": "L10-32",
+   "lesson": 10,
+   "no": 32,
+   "hanzi": "一块儿",
+   "pinyin": "yíkuàir",
+   "seg": "yí|kuàir",
+   "ja": "一緒に"
+  },
+  {
+   "id": "L10-33",
+   "lesson": 10,
+   "no": 33,
+   "hanzi": "得",
+   "pinyin": "de",
+   "seg": "de",
+   "ja": "（様態補語を導く助詞）"
+  },
+  {
+   "id": "L10-34",
+   "lesson": 10,
+   "no": 34,
+   "hanzi": "还是",
+   "pinyin": "háishi",
+   "seg": "hái|shi",
+   "ja": "それとも"
+  },
+  {
+   "id": "L10-35",
+   "lesson": 10,
+   "no": 35,
+   "hanzi": "呀",
+   "pinyin": "ya",
+   "seg": "ya",
+   "ja": "（語気助詞）"
+  },
+  {
+   "id": "L10-36",
+   "lesson": 10,
+   "no": 36,
+   "hanzi": "怎么样",
+   "pinyin": "zěnmeyàng",
+   "seg": "zěn|me|yàng",
+   "ja": "どうですか"
+  },
+  {
+   "id": "L10-37",
+   "lesson": 10,
+   "no": 37,
+   "hanzi": "怎么回事",
+   "pinyin": "zěnme huí shì",
+   "seg": "zěn|me huí shì",
+   "ja": "どうしたのか"
+  },
+  {
+   "id": "L11-01",
+   "lesson": 11,
+   "no": 1,
+   "hanzi": "作业",
+   "pinyin": "zuòyè",
+   "seg": "zuò|yè",
+   "ja": "宿題"
+  },
+  {
+   "id": "L11-02",
+   "lesson": 11,
+   "no": 2,
+   "hanzi": "教室",
+   "pinyin": "jiàoshì",
+   "seg": "jiào|shì",
+   "ja": "教室"
+  },
+  {
+   "id": "L11-03",
+   "lesson": 11,
+   "no": 3,
+   "hanzi": "冰箱",
+   "pinyin": "bīngxiāng",
+   "seg": "bīng|xiāng",
+   "ja": "冷蔵庫"
+  },
+  {
+   "id": "L11-04",
+   "lesson": 11,
+   "no": 4,
+   "hanzi": "岁",
+   "pinyin": "suì",
+   "seg": "suì",
+   "ja": "～歳"
+  },
+  {
+   "id": "L11-05",
+   "lesson": 11,
+   "no": 5,
+   "hanzi": "相片",
+   "pinyin": "xiàngpiàn",
+   "seg": "xiàng|piàn",
+   "ja": "写真"
+  },
+  {
+   "id": "L11-06",
+   "lesson": 11,
+   "no": 6,
+   "hanzi": "西湖",
+   "pinyin": "Xīhú",
+   "seg": "Xī|hú",
+   "ja": "西湖"
+  },
+  {
+   "id": "L11-07",
+   "lesson": 11,
+   "no": 7,
+   "hanzi": "景色",
+   "pinyin": "jǐngsè",
+   "seg": "jǐng|sè",
+   "ja": "景色"
+  },
+  {
+   "id": "L11-08",
+   "lesson": 11,
+   "no": 8,
+   "hanzi": "上海蟹",
+   "pinyin": "Shànghǎixiè",
+   "seg": "Shàng|hǎi|xiè",
+   "ja": "上海ガニ"
+  },
+  {
+   "id": "L11-09",
+   "lesson": 11,
+   "no": 9,
+   "hanzi": "回来",
+   "pinyin": "huílai",
+   "seg": "huí|lai",
+   "ja": "戻って来る"
+  },
+  {
+   "id": "L11-10",
+   "lesson": 11,
+   "no": 10,
+   "hanzi": "回去",
+   "pinyin": "huíqu",
+   "seg": "huí|qu",
+   "ja": "戻って行く"
+  },
+  {
+   "id": "L11-11",
+   "lesson": 11,
+   "no": 11,
+   "hanzi": "上来",
+   "pinyin": "shànglai",
+   "seg": "shàng|lai",
+   "ja": "上がって来る"
+  },
+  {
+   "id": "L11-12",
+   "lesson": 11,
+   "no": 12,
+   "hanzi": "上去",
+   "pinyin": "shàngqu",
+   "seg": "shàng|qu",
+   "ja": "上がって行く"
+  },
+  {
+   "id": "L11-13",
+   "lesson": 11,
+   "no": 13,
+   "hanzi": "下来",
+   "pinyin": "xiàlai",
+   "seg": "xià|lai",
+   "ja": "下りて来る"
+  },
+  {
+   "id": "L11-14",
+   "lesson": 11,
+   "no": 14,
+   "hanzi": "下去",
+   "pinyin": "xiàqu",
+   "seg": "xià|qu",
+   "ja": "下りて行く"
+  },
+  {
+   "id": "L11-15",
+   "lesson": 11,
+   "no": 15,
+   "hanzi": "进来",
+   "pinyin": "jìnlai",
+   "seg": "jìn|lai",
+   "ja": "入って来る"
+  },
+  {
+   "id": "L11-16",
+   "lesson": 11,
+   "no": 16,
+   "hanzi": "进去",
+   "pinyin": "jìnqu",
+   "seg": "jìn|qu",
+   "ja": "入って行く"
+  },
+  {
+   "id": "L11-17",
+   "lesson": 11,
+   "no": 17,
+   "hanzi": "出来",
+   "pinyin": "chūlai",
+   "seg": "chū|lai",
+   "ja": "出て来る"
+  },
+  {
+   "id": "L11-18",
+   "lesson": 11,
+   "no": 18,
+   "hanzi": "出去",
+   "pinyin": "chūqu",
+   "seg": "chū|qu",
+   "ja": "出て行く"
+  },
+  {
+   "id": "L11-19",
+   "lesson": 11,
+   "no": 19,
+   "hanzi": "过来",
+   "pinyin": "guòlai",
+   "seg": "guò|lai",
+   "ja": "（こちらへ）やって来る"
+  },
+  {
+   "id": "L11-20",
+   "lesson": 11,
+   "no": 20,
+   "hanzi": "过去",
+   "pinyin": "guòqu",
+   "seg": "guò|qu",
+   "ja": "（向こうへ）行く"
+  },
+  {
+   "id": "L11-21",
+   "lesson": 11,
+   "no": 21,
+   "hanzi": "起来",
+   "pinyin": "qǐlai",
+   "seg": "qǐ|lai",
+   "ja": "起き上がる"
+  },
+  {
+   "id": "L11-22",
+   "lesson": 11,
+   "no": 22,
+   "hanzi": "丢",
+   "pinyin": "diū",
+   "seg": "diū",
+   "ja": "なくす"
+  },
+  {
+   "id": "L11-23",
+   "lesson": 11,
+   "no": 23,
+   "hanzi": "给",
+   "pinyin": "gěi",
+   "seg": "gěi",
+   "ja": "あげる・与える"
+  },
+  {
+   "id": "L11-24",
+   "lesson": 11,
+   "no": 24,
+   "hanzi": "放在",
+   "pinyin": "fàngzài",
+   "seg": "fàng|zài",
+   "ja": "～に置く"
+  },
+  {
+   "id": "L11-25",
+   "lesson": 11,
+   "no": 25,
+   "hanzi": "问好",
+   "pinyin": "wènhǎo",
+   "seg": "wèn|hǎo",
+   "ja": "よろしく伝える"
+  },
+  {
+   "id": "L11-26",
+   "lesson": 11,
+   "no": 26,
+   "hanzi": "取",
+   "pinyin": "qǔ",
+   "seg": "qǔ",
+   "ja": "取る・受け取る"
+  },
+  {
+   "id": "L11-27",
+   "lesson": 11,
+   "no": 27,
+   "hanzi": "觉得",
+   "pinyin": "juéde",
+   "seg": "jué|de",
+   "ja": "～と思う・感じる"
+  },
+  {
+   "id": "L11-28",
+   "lesson": 11,
+   "no": 28,
+   "hanzi": "把",
+   "pinyin": "bǎ",
+   "seg": "bǎ",
+   "ja": "～を（介詞）"
+  },
+  {
+   "id": "L11-29",
+   "lesson": 11,
+   "no": 29,
+   "hanzi": "比",
+   "pinyin": "bǐ",
+   "seg": "bǐ",
+   "ja": "～より"
+  },
+  {
+   "id": "L11-30",
+   "lesson": 11,
+   "no": 30,
+   "hanzi": "跟",
+   "pinyin": "gēn",
+   "seg": "gēn",
+   "ja": "～と"
+  },
+  {
+   "id": "L11-31",
+   "lesson": 11,
+   "no": 31,
+   "hanzi": "向",
+   "pinyin": "xiàng",
+   "seg": "xiàng",
+   "ja": "～に・～へ"
+  },
+  {
+   "id": "L11-32",
+   "lesson": 11,
+   "no": 32,
+   "hanzi": "张",
+   "pinyin": "zhāng",
+   "seg": "zhāng",
+   "ja": "～枚（量詞）"
+  },
+  {
+   "id": "L11-33",
+   "lesson": 11,
+   "no": 33,
+   "hanzi": "大",
+   "pinyin": "dà",
+   "seg": "dà",
+   "ja": "大きい・年上だ"
+  },
+  {
+   "id": "L11-34",
+   "lesson": 11,
+   "no": 34,
+   "hanzi": "高",
+   "pinyin": "gāo",
+   "seg": "gāo",
+   "ja": "高い"
+  },
+  {
+   "id": "L11-35",
+   "lesson": 11,
+   "no": 35,
+   "hanzi": "美",
+   "pinyin": "měi",
+   "seg": "měi",
+   "ja": "美しい"
+  },
+  {
+   "id": "L11-36",
+   "lesson": 11,
+   "no": 36,
+   "hanzi": "一样",
+   "pinyin": "yíyàng",
+   "seg": "yí|yàng",
+   "ja": "同じ"
+  },
+  {
+   "id": "L11-37",
+   "lesson": 11,
+   "no": 37,
+   "hanzi": "刚",
+   "pinyin": "gāng",
+   "seg": "gāng",
+   "ja": "～したばかり"
+  },
+  {
+   "id": "L11-38",
+   "lesson": 11,
+   "no": 38,
+   "hanzi": "更",
+   "pinyin": "gèng",
+   "seg": "gèng",
+   "ja": "さらに"
+  },
+  {
+   "id": "L12-01",
+   "lesson": 12,
+   "no": 1,
+   "hanzi": "广播",
+   "pinyin": "guǎngbō",
+   "seg": "guǎng|bō",
+   "ja": "放送"
+  },
+  {
+   "id": "L12-02",
+   "lesson": 12,
+   "no": 2,
+   "hanzi": "以前",
+   "pinyin": "yǐqián",
+   "seg": "yǐ|qián",
+   "ja": "～以前・前に"
+  },
+  {
+   "id": "L12-03",
+   "lesson": 12,
+   "no": 3,
+   "hanzi": "汉语",
+   "pinyin": "Hànyǔ",
+   "seg": "Hàn|yǔ",
+   "ja": "中国語"
+  },
+  {
+   "id": "L12-04",
+   "lesson": 12,
+   "no": 4,
+   "hanzi": "茶",
+   "pinyin": "chá",
+   "seg": "chá",
+   "ja": "お茶"
+  },
+  {
+   "id": "L12-05",
+   "lesson": 12,
+   "no": 5,
+   "hanzi": "礼物",
+   "pinyin": "lǐwù",
+   "seg": "lǐ|wù",
+   "ja": "プレゼント"
+  },
+  {
+   "id": "L12-06",
+   "lesson": 12,
+   "no": 6,
+   "hanzi": "飞机",
+   "pinyin": "fēijī",
+   "seg": "fēi|jī",
+   "ja": "飛行機"
+  },
+  {
+   "id": "L12-07",
+   "lesson": 12,
+   "no": 7,
+   "hanzi": "美国",
+   "pinyin": "Měiguó",
+   "seg": "Měi|guó",
+   "ja": "アメリカ"
+  },
+  {
+   "id": "L12-08",
+   "lesson": 12,
+   "no": 8,
+   "hanzi": "前年",
+   "pinyin": "qiánnián",
+   "seg": "qián|nián",
+   "ja": "おととし"
+  },
+  {
+   "id": "L12-09",
+   "lesson": 12,
+   "no": 9,
+   "hanzi": "最近",
+   "pinyin": "zuìjìn",
+   "seg": "zuì|jìn",
+   "ja": "最近"
+  },
+  {
+   "id": "L12-10",
+   "lesson": 12,
+   "no": 10,
+   "hanzi": "报告",
+   "pinyin": "bàogào",
+   "seg": "bào|gào",
+   "ja": "レポート・報告"
+  },
+  {
+   "id": "L12-11",
+   "lesson": 12,
+   "no": 11,
+   "hanzi": "问题",
+   "pinyin": "wèntí",
+   "seg": "wèn|tí",
+   "ja": "問題・質問"
+  },
+  {
+   "id": "L12-12",
+   "lesson": 12,
+   "no": 12,
+   "hanzi": "手机号",
+   "pinyin": "shǒujīhào",
+   "seg": "shǒu|jī|hào",
+   "ja": "携帯電話の番号"
+  },
+  {
+   "id": "L12-13",
+   "lesson": 12,
+   "no": 13,
+   "hanzi": "零",
+   "pinyin": "líng",
+   "seg": "líng",
+   "ja": "ゼロ"
+  },
+  {
+   "id": "L12-14",
+   "lesson": 12,
+   "no": 14,
+   "hanzi": "这样",
+   "pinyin": "zhèyàng",
+   "seg": "zhè|yàng",
+   "ja": "このような"
+  },
+  {
+   "id": "L12-15",
+   "lesson": 12,
+   "no": 15,
+   "hanzi": "教",
+   "pinyin": "jiāo",
+   "seg": "jiāo",
+   "ja": "教える"
+  },
+  {
+   "id": "L12-16",
+   "lesson": 12,
+   "no": 16,
+   "hanzi": "告诉",
+   "pinyin": "gàosu",
+   "seg": "gào|su",
+   "ja": "告げる・知らせる"
+  },
+  {
+   "id": "L12-17",
+   "lesson": 12,
+   "no": 17,
+   "hanzi": "送",
+   "pinyin": "sòng",
+   "seg": "sòng",
+   "ja": "贈る・送る"
+  },
+  {
+   "id": "L12-18",
+   "lesson": 12,
+   "no": 18,
+   "hanzi": "见到",
+   "pinyin": "jiàndào",
+   "seg": "jiàn|dào",
+   "ja": "会う（会える）"
+  },
+  {
+   "id": "L12-19",
+   "lesson": 12,
+   "no": 19,
+   "hanzi": "问",
+   "pinyin": "wèn",
+   "seg": "wèn",
+   "ja": "尋ねる"
+  },
+  {
+   "id": "L12-20",
+   "lesson": 12,
+   "no": 20,
+   "hanzi": "换",
+   "pinyin": "huàn",
+   "seg": "huàn",
+   "ja": "換える・替える"
+  },
+  {
+   "id": "L12-21",
+   "lesson": 12,
+   "no": 21,
+   "hanzi": "听得懂",
+   "pinyin": "tīngdedǒng",
+   "seg": "tīng|de|dǒng",
+   "ja": "聞いてわかる"
+  },
+  {
+   "id": "L12-22",
+   "lesson": 12,
+   "no": 22,
+   "hanzi": "听不懂",
+   "pinyin": "tīngbudǒng",
+   "seg": "tīng|bu|dǒng",
+   "ja": "聞いてもわからない"
+  },
+  {
+   "id": "L12-23",
+   "lesson": 12,
+   "no": 23,
+   "hanzi": "回得来",
+   "pinyin": "huídelái",
+   "seg": "huí|de|lái",
+   "ja": "戻って来られる"
+  },
+  {
+   "id": "L12-24",
+   "lesson": 12,
+   "no": 24,
+   "hanzi": "回不来",
+   "pinyin": "huíbulái",
+   "seg": "huí|bu|lái",
+   "ja": "戻って来られない"
+  },
+  {
+   "id": "L12-25",
+   "lesson": 12,
+   "no": 25,
+   "hanzi": "看得懂",
+   "pinyin": "kàndedǒng",
+   "seg": "kàn|de|dǒng",
+   "ja": "見て（読んで）わかる"
+  },
+  {
+   "id": "L12-26",
+   "lesson": 12,
+   "no": 26,
+   "hanzi": "买不到",
+   "pinyin": "mǎibudào",
+   "seg": "mǎi|bu|dào",
+   "ja": "買えない（手に入らない）"
+  },
+  {
+   "id": "L12-27",
+   "lesson": 12,
+   "no": 27,
+   "hanzi": "走得上去",
+   "pinyin": "zǒudeshàngqu",
+   "seg": "zǒu|de|shàng|qu",
+   "ja": "歩いて上がって行ける"
+  },
+  {
+   "id": "L12-28",
+   "lesson": 12,
+   "no": 28,
+   "hanzi": "学不完",
+   "pinyin": "xuébuwán",
+   "seg": "xué|bu|wán",
+   "ja": "学びきれない"
+  },
+  {
+   "id": "L12-29",
+   "lesson": 12,
+   "no": 29,
+   "hanzi": "打不通",
+   "pinyin": "dǎbutōng",
+   "seg": "dǎ|bu|tōng",
+   "ja": "（電話が）つながらない"
+  },
+  {
+   "id": "L12-30",
+   "lesson": 12,
+   "no": 30,
+   "hanzi": "新",
+   "pinyin": "xīn",
+   "seg": "xīn",
+   "ja": "新しい"
+  },
+  {
+   "id": "L12-31",
+   "lesson": 12,
+   "no": 31,
+   "hanzi": "一直",
+   "pinyin": "yìzhí",
+   "seg": "yì|zhí",
+   "ja": "ずっと"
+  },
+  {
+   "id": "L12-32",
+   "lesson": 12,
+   "no": 32,
+   "hanzi": "原来",
+   "pinyin": "yuánlái",
+   "seg": "yuán|lái",
+   "ja": "なんだ～だったのか"
+  },
+  {
+   "id": "L12-33",
+   "lesson": 12,
+   "no": 33,
+   "hanzi": "才",
+   "pinyin": "cái",
+   "seg": "cái",
+   "ja": "やっと・ようやく"
+  },
+  {
+   "id": "L12-34",
+   "lesson": 12,
+   "no": 34,
+   "hanzi": "得",
+   "pinyin": "de",
+   "seg": "de",
+   "ja": "（可能補語を作る助詞）"
+  },
+  {
+   "id": "L12-35",
+   "lesson": 12,
+   "no": 35,
+   "hanzi": "喂",
+   "pinyin": "wéi",
+   "seg": "wéi",
+   "ja": "もしもし"
+  },
+  {
+   "id": "L13-01",
+   "lesson": 13,
+   "no": 1,
+   "hanzi": "天气",
+   "pinyin": "tiānqì",
+   "seg": "tiān|qì",
+   "ja": "天気"
+  },
+  {
+   "id": "L13-02",
+   "lesson": 13,
+   "no": 2,
+   "hanzi": "香港",
+   "pinyin": "Xiānggǎng",
+   "seg": "Xiāng|gǎng",
+   "ja": "香港"
+  },
+  {
+   "id": "L13-03",
+   "lesson": 13,
+   "no": 3,
+   "hanzi": "夜景",
+   "pinyin": "yèjǐng",
+   "seg": "yè|jǐng",
+   "ja": "夜景"
+  },
+  {
+   "id": "L13-04",
+   "lesson": 13,
+   "no": 4,
+   "hanzi": "工作",
+   "pinyin": "gōngzuò",
+   "seg": "gōng|zuò",
+   "ja": "仕事・働く"
+  },
+  {
+   "id": "L13-05",
+   "lesson": 13,
+   "no": 5,
+   "hanzi": "身体",
+   "pinyin": "shēntǐ",
+   "seg": "shēn|tǐ",
+   "ja": "体"
+  },
+  {
+   "id": "L13-06",
+   "lesson": 13,
+   "no": 6,
+   "hanzi": "伞",
+   "pinyin": "sǎn",
+   "seg": "sǎn",
+   "ja": "傘"
+  },
+  {
+   "id": "L13-07",
+   "lesson": 13,
+   "no": 7,
+   "hanzi": "大家",
+   "pinyin": "dàjiā",
+   "seg": "dà|jiā",
+   "ja": "みんな"
+  },
+  {
+   "id": "L13-08",
+   "lesson": 13,
+   "no": 8,
+   "hanzi": "脸色",
+   "pinyin": "liǎnsè",
+   "seg": "liǎn|sè",
+   "ja": "顔色"
+  },
+  {
+   "id": "L13-09",
+   "lesson": 13,
+   "no": 9,
+   "hanzi": "时",
+   "pinyin": "shí",
+   "seg": "shí",
+   "ja": "～の時"
+  },
+  {
+   "id": "L13-10",
+   "lesson": 13,
+   "no": 10,
+   "hanzi": "车",
+   "pinyin": "chē",
+   "seg": "chē",
+   "ja": "車"
+  },
+  {
+   "id": "L13-11",
+   "lesson": 13,
+   "no": 11,
+   "hanzi": "旁边",
+   "pinyin": "pángbiān",
+   "seg": "páng|biān",
+   "ja": "そば・隣"
+  },
+  {
+   "id": "L13-12",
+   "lesson": 13,
+   "no": 12,
+   "hanzi": "交通",
+   "pinyin": "jiāotōng",
+   "seg": "jiāo|tōng",
+   "ja": "交通"
+  },
+  {
+   "id": "L13-13",
+   "lesson": 13,
+   "no": 13,
+   "hanzi": "管理员",
+   "pinyin": "guǎnlǐyuán",
+   "seg": "guǎn|lǐ|yuán",
+   "ja": "管理人"
+  },
+  {
+   "id": "L13-14",
+   "lesson": 13,
+   "no": 14,
+   "hanzi": "护照",
+   "pinyin": "hùzhào",
+   "seg": "hù|zhào",
+   "ja": "パスポート"
+  },
+  {
+   "id": "L13-15",
+   "lesson": 13,
+   "no": 15,
+   "hanzi": "学生证",
+   "pinyin": "xuéshēngzhèng",
+   "seg": "xué|shēng|zhèng",
+   "ja": "学生証"
+  },
+  {
+   "id": "L13-16",
+   "lesson": 13,
+   "no": 16,
+   "hanzi": "带",
+   "pinyin": "dài",
+   "seg": "dài",
+   "ja": "持つ・携帯する"
+  },
+  {
+   "id": "L13-17",
+   "lesson": 13,
+   "no": 17,
+   "hanzi": "回国",
+   "pinyin": "huí guó",
+   "seg": "huí guó",
+   "ja": "帰国する"
+  },
+  {
+   "id": "L13-18",
+   "lesson": 13,
+   "no": 18,
+   "hanzi": "批评",
+   "pinyin": "pīpíng",
+   "seg": "pī|píng",
+   "ja": "しかる・批判する"
+  },
+  {
+   "id": "L13-19",
+   "lesson": 13,
+   "no": 19,
+   "hanzi": "偷",
+   "pinyin": "tōu",
+   "seg": "tōu",
+   "ja": "盗む"
+  },
+  {
+   "id": "L13-20",
+   "lesson": 13,
+   "no": 20,
+   "hanzi": "弄坏",
+   "pinyin": "nònghuài",
+   "seg": "nòng|huài",
+   "ja": "壊す"
+  },
+  {
+   "id": "L13-21",
+   "lesson": 13,
+   "no": 21,
+   "hanzi": "表扬",
+   "pinyin": "biǎoyáng",
+   "seg": "biǎo|yáng",
+   "ja": "ほめる"
+  },
+  {
+   "id": "L13-22",
+   "lesson": 13,
+   "no": 22,
+   "hanzi": "骑走",
+   "pinyin": "qízǒu",
+   "seg": "qí|zǒu",
+   "ja": "乗って行ってしまう"
+  },
+  {
+   "id": "L13-23",
+   "lesson": 13,
+   "no": 23,
+   "hanzi": "许",
+   "pinyin": "xǔ",
+   "seg": "xǔ",
+   "ja": "許す"
+  },
+  {
+   "id": "L13-24",
+   "lesson": 13,
+   "no": 24,
+   "hanzi": "办",
+   "pinyin": "bàn",
+   "seg": "bàn",
+   "ja": "する・処理する"
+  },
+  {
+   "id": "L13-25",
+   "lesson": 13,
+   "no": 25,
+   "hanzi": "找到",
+   "pinyin": "zhǎodào",
+   "seg": "zhǎo|dào",
+   "ja": "見つける・見つかる"
+  },
+  {
+   "id": "L13-26",
+   "lesson": 13,
+   "no": 26,
+   "hanzi": "应该",
+   "pinyin": "yīnggāi",
+   "seg": "yīng|gāi",
+   "ja": "～すべきだ"
+  },
+  {
+   "id": "L13-27",
+   "lesson": 13,
+   "no": 27,
+   "hanzi": "得",
+   "pinyin": "děi",
+   "seg": "děi",
+   "ja": "～しなければならない"
+  },
+  {
+   "id": "L13-28",
+   "lesson": 13,
+   "no": 28,
+   "hanzi": "不用",
+   "pinyin": "búyòng",
+   "seg": "bú|yòng",
+   "ja": "～しなくてよい"
+  },
+  {
+   "id": "L13-29",
+   "lesson": 13,
+   "no": 29,
+   "hanzi": "结实",
+   "pinyin": "jiēshi",
+   "seg": "jiē|shi",
+   "ja": "丈夫だ"
+  },
+  {
+   "id": "L13-30",
+   "lesson": 13,
+   "no": 30,
+   "hanzi": "倒霉",
+   "pinyin": "dǎoméi",
+   "seg": "dǎo|méi",
+   "ja": "ついていない"
+  },
+  {
+   "id": "L13-31",
+   "lesson": 13,
+   "no": 31,
+   "hanzi": "被",
+   "pinyin": "bèi",
+   "seg": "bèi",
+   "ja": "～される（受身）"
+  },
+  {
+   "id": "L13-32",
+   "lesson": 13,
+   "no": 32,
+   "hanzi": "让",
+   "pinyin": "ràng",
+   "seg": "ràng",
+   "ja": "～される（受身）"
+  },
+  {
+   "id": "L13-33",
+   "lesson": 13,
+   "no": 33,
+   "hanzi": "叫",
+   "pinyin": "jiào",
+   "seg": "jiào",
+   "ja": "～される（受身）"
+  },
+  {
+   "id": "L13-34",
+   "lesson": 13,
+   "no": 34,
+   "hanzi": "也许",
+   "pinyin": "yěxǔ",
+   "seg": "yě|xǔ",
+   "ja": "もしかしたら"
+  },
+  {
+   "id": "L13-35",
+   "lesson": 13,
+   "no": 35,
+   "hanzi": "马上",
+   "pinyin": "mǎshàng",
+   "seg": "mǎ|shàng",
+   "ja": "すぐに"
+  },
+  {
+   "id": "L13-36",
+   "lesson": 13,
+   "no": 36,
+   "hanzi": "才",
+   "pinyin": "cái",
+   "seg": "cái",
+   "ja": "やっと・ようやく"
+  },
+  {
+   "id": "L13-37",
+   "lesson": 13,
+   "no": 37,
+   "hanzi": "或者",
+   "pinyin": "huòzhě",
+   "seg": "huò|zhě",
+   "ja": "または"
+  },
+  {
+   "id": "L13-38",
+   "lesson": 13,
+   "no": 38,
+   "hanzi": "欸",
+   "pinyin": "ēi",
+   "seg": "ēi",
+   "ja": "ねえ（呼びかけ）"
+  },
+  {
+   "id": "L14-01",
+   "lesson": 14,
+   "no": 1,
+   "hanzi": "酒",
+   "pinyin": "jiǔ",
+   "seg": "jiǔ",
+   "ja": "お酒"
+  },
+  {
+   "id": "L14-02",
+   "lesson": 14,
+   "no": 2,
+   "hanzi": "感冒",
+   "pinyin": "gǎnmào",
+   "seg": "gǎn|mào",
+   "ja": "風邪（をひく）"
+  },
+  {
+   "id": "L14-03",
+   "lesson": 14,
+   "no": 3,
+   "hanzi": "昨晚",
+   "pinyin": "zuówǎn",
+   "seg": "zuó|wǎn",
+   "ja": "昨晩"
+  },
+  {
+   "id": "L14-04",
+   "lesson": 14,
+   "no": 4,
+   "hanzi": "白酒",
+   "pinyin": "báijiǔ",
+   "seg": "bái|jiǔ",
+   "ja": "白酒（中国の蒸留酒）"
+  },
+  {
+   "id": "L14-05",
+   "lesson": 14,
+   "no": 5,
+   "hanzi": "头",
+   "pinyin": "tóu",
+   "seg": "tóu",
+   "ja": "頭"
+  },
+  {
+   "id": "L14-06",
+   "lesson": 14,
+   "no": 6,
+   "hanzi": "以后",
+   "pinyin": "yǐhòu",
+   "seg": "yǐ|hòu",
+   "ja": "今後"
+  },
+  {
+   "id": "L14-07",
+   "lesson": 14,
+   "no": 7,
+   "hanzi": "一会儿",
+   "pinyin": "yíhuìr",
+   "seg": "yí|huìr",
+   "ja": "しばらく・少しの間"
+  },
+  {
+   "id": "L14-08",
+   "lesson": 14,
+   "no": 8,
+   "hanzi": "情况",
+   "pinyin": "qíngkuàng",
+   "seg": "qíng|kuàng",
+   "ja": "状況"
+  },
+  {
+   "id": "L14-09",
+   "lesson": 14,
+   "no": 9,
+   "hanzi": "一点儿",
+   "pinyin": "yìdiǎnr",
+   "seg": "yì|diǎnr",
+   "ja": "少し"
+  },
+  {
+   "id": "L14-10",
+   "lesson": 14,
+   "no": 10,
+   "hanzi": "有点儿",
+   "pinyin": "yǒudiǎnr",
+   "seg": "yǒu|diǎnr",
+   "ja": "少し（望ましくない）"
+  },
+  {
+   "id": "L14-11",
+   "lesson": 14,
+   "no": 11,
+   "hanzi": "请",
+   "pinyin": "qǐng",
+   "seg": "qǐng",
+   "ja": "ごちそうする・招く"
+  },
+  {
+   "id": "L14-12",
+   "lesson": 14,
+   "no": 12,
+   "hanzi": "叫",
+   "pinyin": "jiào",
+   "seg": "jiào",
+   "ja": "～させる"
+  },
+  {
+   "id": "L14-13",
+   "lesson": 14,
+   "no": 13,
+   "hanzi": "让",
+   "pinyin": "ràng",
+   "seg": "ràng",
+   "ja": "～させる"
+  },
+  {
+   "id": "L14-14",
+   "lesson": 14,
+   "no": 14,
+   "hanzi": "回答",
+   "pinyin": "huídá",
+   "seg": "huí|dá",
+   "ja": "答える"
+  },
+  {
+   "id": "L14-15",
+   "lesson": 14,
+   "no": 15,
+   "hanzi": "浪费",
+   "pinyin": "làngfèi",
+   "seg": "làng|fèi",
+   "ja": "無駄にする"
+  },
+  {
+   "id": "L14-16",
+   "lesson": 14,
+   "no": 16,
+   "hanzi": "担心",
+   "pinyin": "dānxīn",
+   "seg": "dān|xīn",
+   "ja": "心配する"
+  },
+  {
+   "id": "L14-17",
+   "lesson": 14,
+   "no": 17,
+   "hanzi": "开玩笑",
+   "pinyin": "kāi wánxiào",
+   "seg": "kāi wán|xiào",
+   "ja": "冗談を言う"
+  },
+  {
+   "id": "L14-18",
+   "lesson": 14,
+   "no": 18,
+   "hanzi": "迟到",
+   "pinyin": "chídào",
+   "seg": "chí|dào",
+   "ja": "遅刻する"
+  },
+  {
+   "id": "L14-19",
+   "lesson": 14,
+   "no": 19,
+   "hanzi": "再说",
+   "pinyin": "zàishuō",
+   "seg": "zài|shuō",
+   "ja": "後回しにする・また考える"
+  },
+  {
+   "id": "L14-20",
+   "lesson": 14,
+   "no": 20,
+   "hanzi": "不要",
+   "pinyin": "búyào",
+   "seg": "bú|yào",
+   "ja": "～してはいけない"
+  },
+  {
+   "id": "L14-21",
+   "lesson": 14,
+   "no": 21,
+   "hanzi": "别",
+   "pinyin": "bié",
+   "seg": "bié",
+   "ja": "～するな"
+  },
+  {
+   "id": "L14-22",
+   "lesson": 14,
+   "no": 22,
+   "hanzi": "客气",
+   "pinyin": "kèqi",
+   "seg": "kè|qi",
+   "ja": "遠慮する"
+  },
+  {
+   "id": "L14-23",
+   "lesson": 14,
+   "no": 23,
+   "hanzi": "舒服",
+   "pinyin": "shūfu",
+   "seg": "shū|fu",
+   "ja": "気分がいい・心地よい"
+  },
+  {
+   "id": "L14-24",
+   "lesson": 14,
+   "no": 24,
+   "hanzi": "难",
+   "pinyin": "nán",
+   "seg": "nán",
+   "ja": "難しい"
+  },
+  {
+   "id": "L14-25",
+   "lesson": 14,
+   "no": 25,
+   "hanzi": "久",
+   "pinyin": "jiǔ",
+   "seg": "jiǔ",
+   "ja": "（時間が）長い"
+  },
+  {
+   "id": "L14-26",
+   "lesson": 14,
+   "no": 26,
+   "hanzi": "疼",
+   "pinyin": "téng",
+   "seg": "téng",
+   "ja": "痛い"
+  },
+  {
+   "id": "L14-27",
+   "lesson": 14,
+   "no": 27,
+   "hanzi": "只",
+   "pinyin": "zhǐ",
+   "seg": "zhǐ",
+   "ja": "ただ～だけ"
+  },
+  {
+   "id": "L14-28",
+   "lesson": 14,
+   "no": 28,
+   "hanzi": "刚才",
+   "pinyin": "gāngcái",
+   "seg": "gāng|cái",
+   "ja": "さっき"
+  },
+  {
+   "id": "L14-29",
+   "lesson": 14,
+   "no": 29,
+   "hanzi": "先",
+   "pinyin": "xiān",
+   "seg": "xiān",
+   "ja": "先に・まず"
+  },
+  {
+   "id": "L14-30",
+   "lesson": 14,
+   "no": 30,
+   "hanzi": "和",
+   "pinyin": "hé",
+   "seg": "hé",
+   "ja": "～と"
+  },
+  {
+   "id": "L14-31",
+   "lesson": 14,
+   "no": 31,
+   "hanzi": "可",
+   "pinyin": "kě",
+   "seg": "kě",
+   "ja": "本当に（強調）"
+  },
+  {
+   "id": "L15-01",
+   "lesson": 15,
+   "no": 1,
+   "hanzi": "墙",
+   "pinyin": "qiáng",
+   "seg": "qiáng",
+   "ja": "壁"
+  },
+  {
+   "id": "L15-02",
+   "lesson": 15,
+   "no": 2,
+   "hanzi": "画儿",
+   "pinyin": "huàr",
+   "seg": "huàr",
+   "ja": "絵"
+  },
+  {
+   "id": "L15-03",
+   "lesson": 15,
+   "no": 3,
+   "hanzi": "桌子",
+   "pinyin": "zhuōzi",
+   "seg": "zhuō|zi",
+   "ja": "机・テーブル"
+  },
+  {
+   "id": "L15-04",
+   "lesson": 15,
+   "no": 4,
+   "hanzi": "心情",
+   "pinyin": "xīnqíng",
+   "seg": "xīn|qíng",
+   "ja": "気持ち・気分"
+  },
+  {
+   "id": "L15-05",
+   "lesson": 15,
+   "no": 5,
+   "hanzi": "黑板",
+   "pinyin": "hēibǎn",
+   "seg": "hēi|bǎn",
+   "ja": "黒板"
+  },
+  {
+   "id": "L15-06",
+   "lesson": 15,
+   "no": 6,
+   "hanzi": "书架",
+   "pinyin": "shūjià",
+   "seg": "shū|jià",
+   "ja": "本棚"
+  },
+  {
+   "id": "L15-07",
+   "lesson": 15,
+   "no": 7,
+   "hanzi": "后",
+   "pinyin": "hòu",
+   "seg": "hòu",
+   "ja": "後ろ・後"
+  },
+  {
+   "id": "L15-08",
+   "lesson": 15,
+   "no": 8,
+   "hanzi": "生活费",
+   "pinyin": "shēnghuófèi",
+   "seg": "shēng|huó|fèi",
+   "ja": "生活費"
+  },
+  {
+   "id": "L15-09",
+   "lesson": 15,
+   "no": 9,
+   "hanzi": "决心",
+   "pinyin": "juéxīn",
+   "seg": "jué|xīn",
+   "ja": "決心"
+  },
+  {
+   "id": "L15-10",
+   "lesson": 15,
+   "no": 10,
+   "hanzi": "挂",
+   "pinyin": "guà",
+   "seg": "guà",
+   "ja": "掛ける・掛かる"
+  },
+  {
+   "id": "L15-11",
+   "lesson": 15,
+   "no": 11,
+   "hanzi": "了解",
+   "pinyin": "liǎojiě",
+   "seg": "liǎo|jiě",
+   "ja": "理解する・知る"
+  },
+  {
+   "id": "L15-12",
+   "lesson": 15,
+   "no": 12,
+   "hanzi": "请",
+   "pinyin": "qǐng",
+   "seg": "qǐng",
+   "ja": "どうぞ～してください"
+  },
+  {
+   "id": "L15-13",
+   "lesson": 15,
+   "no": 13,
+   "hanzi": "笑",
+   "pinyin": "xiào",
+   "seg": "xiào",
+   "ja": "笑う"
+  },
+  {
+   "id": "L15-14",
+   "lesson": 15,
+   "no": 14,
+   "hanzi": "哭",
+   "pinyin": "kū",
+   "seg": "kū",
+   "ja": "泣く"
+  },
+  {
+   "id": "L15-15",
+   "lesson": 15,
+   "no": 15,
+   "hanzi": "坚持",
+   "pinyin": "jiānchí",
+   "seg": "jiān|chí",
+   "ja": "頑張り続ける"
+  },
+  {
+   "id": "L15-16",
+   "lesson": 15,
+   "no": 16,
+   "hanzi": "起来",
+   "pinyin": "qǐlai",
+   "seg": "qǐ|lai",
+   "ja": "～し始める（派生用法）"
+  },
+  {
+   "id": "L15-17",
+   "lesson": 15,
+   "no": 17,
+   "hanzi": "下去",
+   "pinyin": "xiàqu",
+   "seg": "xià|qu",
+   "ja": "～し続ける（派生用法）"
+  },
+  {
+   "id": "L15-18",
+   "lesson": 15,
+   "no": 18,
+   "hanzi": "弹",
+   "pinyin": "tán",
+   "seg": "tán",
+   "ja": "弾く"
+  },
+  {
+   "id": "L15-19",
+   "lesson": 15,
+   "no": 19,
+   "hanzi": "拿下来",
+   "pinyin": "náxiàlai",
+   "seg": "ná|xià|lai",
+   "ja": "取って下ろす"
+  },
+  {
+   "id": "L15-20",
+   "lesson": 15,
+   "no": 20,
+   "hanzi": "毕业",
+   "pinyin": "bì yè",
+   "seg": "bì yè",
+   "ja": "卒業する"
+  },
+  {
+   "id": "L15-21",
+   "lesson": 15,
+   "no": 21,
+   "hanzi": "留学",
+   "pinyin": "liú xué",
+   "seg": "liú xué",
+   "ja": "留学する"
+  },
+  {
+   "id": "L15-22",
+   "lesson": 15,
+   "no": 22,
+   "hanzi": "听说",
+   "pinyin": "tīngshuō",
+   "seg": "tīng|shuō",
+   "ja": "聞くところによると"
+  },
+  {
+   "id": "L15-23",
+   "lesson": 15,
+   "no": 23,
+   "hanzi": "打工",
+   "pinyin": "dǎ gōng",
+   "seg": "dǎ gōng",
+   "ja": "アルバイトをする"
+  },
+  {
+   "id": "L15-24",
+   "lesson": 15,
+   "no": 24,
+   "hanzi": "上学",
+   "pinyin": "shàng xué",
+   "seg": "shàng xué",
+   "ja": "学校に通う"
+  },
+  {
+   "id": "L15-25",
+   "lesson": 15,
+   "no": 25,
+   "hanzi": "看起来",
+   "pinyin": "kànqǐlai",
+   "seg": "kàn|qǐ|lai",
+   "ja": "見たところ～"
+  },
+  {
+   "id": "L15-26",
+   "lesson": 15,
+   "no": 26,
+   "hanzi": "决定",
+   "pinyin": "juédìng",
+   "seg": "jué|dìng",
+   "ja": "決める"
+  },
+  {
+   "id": "L15-27",
+   "lesson": 15,
+   "no": 27,
+   "hanzi": "有意思",
+   "pinyin": "yǒu yìsi",
+   "seg": "yǒu yì|si",
+   "ja": "おもしろい"
+  },
+  {
+   "id": "L15-28",
+   "lesson": 15,
+   "no": 28,
+   "hanzi": "辛苦",
+   "pinyin": "xīnkǔ",
+   "seg": "xīn|kǔ",
+   "ja": "苦労する・大変だ"
+  },
+  {
+   "id": "L15-29",
+   "lesson": 15,
+   "no": 29,
+   "hanzi": "也",
+   "pinyin": "yě",
+   "seg": "yě",
+   "ja": "（一～也不）少しも～ない"
+  },
+  {
+   "id": "L15-30",
+   "lesson": 15,
+   "no": 30,
+   "hanzi": "都",
+   "pinyin": "dōu",
+   "seg": "dōu",
+   "ja": "（一～都不）少しも～ない"
+  },
+  {
+   "id": "L15-31",
+   "lesson": 15,
+   "no": 31,
+   "hanzi": "但",
+   "pinyin": "dàn",
+   "seg": "dàn",
+   "ja": "しかし"
+  },
+  {
+   "id": "L15-32",
+   "lesson": 15,
+   "no": 32,
+   "hanzi": "但是",
+   "pinyin": "dànshì",
+   "seg": "dàn|shì",
+   "ja": "しかし"
+  },
+  {
+   "id": "L15-33",
+   "lesson": 15,
+   "no": 33,
+   "hanzi": "一边~一边~",
+   "pinyin": "yìbiān~yìbiān~",
+   "seg": "yì|biān~yì|biān~",
+   "ja": "～しながら～する",
+   "tts": "一边吃饭一边看电视"
+  },
+  {
+   "id": "L16-01",
+   "lesson": 16,
+   "no": 1,
+   "hanzi": "伊妹儿",
+   "pinyin": "yīmèir",
+   "seg": "yī|mèir",
+   "ja": "Eメール"
+  },
+  {
+   "id": "L16-02",
+   "lesson": 16,
+   "no": 2,
+   "hanzi": "太极拳",
+   "pinyin": "tàijíquán",
+   "seg": "tài|jí|quán",
+   "ja": "太極拳"
+  },
+  {
+   "id": "L16-03",
+   "lesson": 16,
+   "no": 3,
+   "hanzi": "迪斯尼乐园",
+   "pinyin": "Dísīní lèyuán",
+   "seg": "Dí|sī|ní lè|yuán",
+   "ja": "ディズニーランド"
+  },
+  {
+   "id": "L16-04",
+   "lesson": 16,
+   "no": 4,
+   "hanzi": "一部分",
+   "pinyin": "yíbùfen",
+   "seg": "yí|bù|fen",
+   "ja": "一部分"
+  },
+  {
+   "id": "L16-05",
+   "lesson": 16,
+   "no": 5,
+   "hanzi": "主意",
+   "pinyin": "zhǔyi",
+   "seg": "zhǔ|yi",
+   "ja": "考え・アイデア"
+  },
+  {
+   "id": "L16-06",
+   "lesson": 16,
+   "no": 6,
+   "hanzi": "送别会",
+   "pinyin": "sòngbiéhuì",
+   "seg": "sòng|bié|huì",
+   "ja": "送別会"
+  },
+  {
+   "id": "L16-07",
+   "lesson": 16,
+   "no": 7,
+   "hanzi": "件",
+   "pinyin": "jiàn",
+   "seg": "jiàn",
+   "ja": "～件・～着（量詞）"
+  },
+  {
+   "id": "L16-08",
+   "lesson": 16,
+   "no": 8,
+   "hanzi": "骑",
+   "pinyin": "qí",
+   "seg": "qí",
+   "ja": "（またがって）乗る"
+  },
+  {
+   "id": "L16-09",
+   "lesson": 16,
+   "no": 9,
+   "hanzi": "拼音",
+   "pinyin": "pīnyīn",
+   "seg": "pīn|yīn",
+   "ja": "ピンイン"
+  },
+  {
+   "id": "L16-10",
+   "lesson": 16,
+   "no": 10,
+   "hanzi": "发",
+   "pinyin": "fā",
+   "seg": "fā",
+   "ja": "（メールを）送る・出す"
+  },
+  {
+   "id": "L16-11",
+   "lesson": 16,
+   "no": 11,
+   "hanzi": "忘",
+   "pinyin": "wàng",
+   "seg": "wàng",
+   "ja": "忘れる"
+  },
+  {
+   "id": "L16-12",
+   "lesson": 16,
+   "no": 12,
+   "hanzi": "锻炼",
+   "pinyin": "duànliàn",
+   "seg": "duàn|liàn",
+   "ja": "鍛える"
+  },
+  {
+   "id": "L16-13",
+   "lesson": 16,
+   "no": 13,
+   "hanzi": "整理",
+   "pinyin": "zhěnglǐ",
+   "seg": "zhěng|lǐ",
+   "ja": "整理する・片付ける"
+  },
+  {
+   "id": "L16-14",
+   "lesson": 16,
+   "no": 14,
+   "hanzi": "急用",
+   "pinyin": "jíyòng",
+   "seg": "jí|yòng",
+   "ja": "急用"
+  },
+  {
+   "id": "L16-15",
+   "lesson": 16,
+   "no": 15,
+   "hanzi": "海运",
+   "pinyin": "hǎiyùn",
+   "seg": "hǎi|yùn",
+   "ja": "船便"
+  },
+  {
+   "id": "L16-16",
+   "lesson": 16,
+   "no": 16,
+   "hanzi": "开",
+   "pinyin": "kāi",
+   "seg": "kāi",
+   "ja": "開く・開催する"
+  },
+  {
+   "id": "L16-17",
+   "lesson": 16,
+   "no": 17,
+   "hanzi": "请来",
+   "pinyin": "qǐnglai",
+   "seg": "qǐng|lai",
+   "ja": "招く・来てもらう"
+  },
+  {
+   "id": "L16-18",
+   "lesson": 16,
+   "no": 18,
+   "hanzi": "感谢",
+   "pinyin": "gǎnxiè",
+   "seg": "gǎn|xiè",
+   "ja": "感謝する"
+  },
+  {
+   "id": "L16-19",
+   "lesson": 16,
+   "no": 19,
+   "hanzi": "见",
+   "pinyin": "jiàn",
+   "seg": "jiàn",
+   "ja": "会う"
+  },
+  {
+   "id": "L16-20",
+   "lesson": 16,
+   "no": 20,
+   "hanzi": "重",
+   "pinyin": "zhòng",
+   "seg": "zhòng",
+   "ja": "重い"
+  },
+  {
+   "id": "L16-21",
+   "lesson": 16,
+   "no": 21,
+   "hanzi": "就",
+   "pinyin": "jiù",
+   "seg": "jiù",
+   "ja": "すぐ・～ならば"
+  },
+  {
+   "id": "L16-22",
+   "lesson": 16,
+   "no": 22,
+   "hanzi": "连",
+   "pinyin": "lián",
+   "seg": "lián",
+   "ja": "～さえ"
+  },
+  {
+   "id": "L16-23",
+   "lesson": 16,
+   "no": 23,
+   "hanzi": "为",
+   "pinyin": "wèi",
+   "seg": "wèi",
+   "ja": "～のために"
+  },
+  {
+   "id": "L16-24",
+   "lesson": 16,
+   "no": 24,
+   "hanzi": "要是",
+   "pinyin": "yàoshi",
+   "seg": "yào|shi",
+   "ja": "もし"
+  },
+  {
+   "id": "L16-25",
+   "lesson": 16,
+   "no": 25,
+   "hanzi": "因为",
+   "pinyin": "yīnwèi",
+   "seg": "yīn|wèi",
+   "ja": "～なので"
+  },
+  {
+   "id": "L16-26",
+   "lesson": 16,
+   "no": 26,
+   "hanzi": "所以",
+   "pinyin": "suǒyǐ",
+   "seg": "suǒ|yǐ",
+   "ja": "だから"
+  },
+  {
+   "id": "L16-27",
+   "lesson": 16,
+   "no": 27,
+   "hanzi": "虽然",
+   "pinyin": "suīrán",
+   "seg": "suī|rán",
+   "ja": "～だけれども"
+  },
+  {
+   "id": "L16-28",
+   "lesson": 16,
+   "no": 28,
+   "hanzi": "如果",
+   "pinyin": "rúguǒ",
+   "seg": "rú|guǒ",
+   "ja": "もし"
+  },
+  {
+   "id": "L16-29",
+   "lesson": 16,
+   "no": 29,
+   "hanzi": "~的话",
+   "pinyin": "~dehuà",
+   "seg": "~de|huà",
+   "ja": "～ならば",
+   "tts": "要是下雨的话"
+  },
+  {
+   "id": "L16-30",
+   "lesson": 16,
+   "no": 30,
+   "hanzi": "每",
+   "pinyin": "měi",
+   "seg": "měi",
+   "ja": "毎～・どの～も"
+  }
+ ],
+ "testList": [
+  {
+   "id": "T08-01",
+   "lesson": 8,
+   "hanzi": "报纸",
+   "pinyin": "bàozhǐ",
+   "seg": "bào|zhǐ",
+   "ja": "新聞",
+   "vocabIds": []
+  },
+  {
+   "id": "T08-02",
+   "lesson": 8,
+   "hanzi": "一个小时",
+   "pinyin": "yí ge xiǎoshí",
+   "seg": "yí ge xiǎo|shí",
+   "ja": "1時間",
+   "vocabIds": []
+  },
+  {
+   "id": "T08-03",
+   "lesson": 8,
+   "hanzi": "游",
+   "pinyin": "yóu",
+   "seg": "yóu",
+   "ja": "泳ぐ",
+   "vocabIds": [
+    "L08-18"
+   ]
+  },
+  {
+   "id": "T08-04",
+   "lesson": 8,
+   "hanzi": "抽烟",
+   "pinyin": "chōu yān",
+   "seg": "chōu yān",
+   "ja": "タバコを吸う",
+   "vocabIds": []
+  },
+  {
+   "id": "T08-05",
+   "lesson": 8,
+   "hanzi": "自己",
+   "pinyin": "zìjǐ",
+   "seg": "zì|jǐ",
+   "ja": "自分",
+   "vocabIds": [
+    "L08-10"
+   ]
+  },
+  {
+   "id": "T08-06",
+   "lesson": 8,
+   "hanzi": "坐地铁",
+   "pinyin": "zuò dìtiě",
+   "seg": "zuò dì|tiě",
+   "ja": "地下鉄に乗る",
+   "vocabIds": []
+  },
+  {
+   "id": "T08-07",
+   "lesson": 8,
+   "hanzi": "开车",
+   "pinyin": "kāi chē",
+   "seg": "kāi chē",
+   "ja": "車を運転する",
+   "vocabIds": []
+  },
+  {
+   "id": "T08-08",
+   "lesson": 8,
+   "hanzi": "两米",
+   "pinyin": "liǎng mǐ",
+   "seg": "liǎng mǐ",
+   "ja": "2メートル",
+   "vocabIds": []
+  },
+  {
+   "id": "T08-09",
+   "lesson": 8,
+   "hanzi": "米饭",
+   "pinyin": "mǐfàn",
+   "seg": "mǐ|fàn",
+   "ja": "ご飯（白いご飯）",
+   "vocabIds": []
+  },
+  {
+   "id": "T08-10",
+   "lesson": 8,
+   "hanzi": "一份",
+   "pinyin": "yí fèn",
+   "seg": "yí fèn",
+   "ja": "1人前",
+   "vocabIds": []
+  },
+  {
+   "id": "T08-11",
+   "lesson": 8,
+   "hanzi": "点菜",
+   "pinyin": "diǎn cài",
+   "seg": "diǎn cài",
+   "ja": "料理を注文する",
+   "vocabIds": []
+  },
+  {
+   "id": "T08-12",
+   "lesson": 8,
+   "hanzi": "够了",
+   "pinyin": "gòu le",
+   "seg": "gòu le",
+   "ja": "足りた・もう十分",
+   "vocabIds": []
+  },
+  {
+   "id": "T09-01",
+   "lesson": 9,
+   "hanzi": "春节",
+   "pinyin": "Chūnjié",
+   "seg": "Chūn|jié",
+   "ja": "春節（旧正月）",
+   "vocabIds": [
+    "L09-06"
+   ]
+  },
+  {
+   "id": "T09-02",
+   "lesson": 9,
+   "hanzi": "放假",
+   "pinyin": "fàng jià",
+   "seg": "fàng jià",
+   "ja": "休みになる",
+   "vocabIds": [
+    "L09-24"
+   ]
+  },
+  {
+   "id": "T09-03",
+   "lesson": 9,
+   "hanzi": "历史",
+   "pinyin": "lìshǐ",
+   "seg": "lì|shǐ",
+   "ja": "歴史",
+   "vocabIds": [
+    "L09-02"
+   ]
+  },
+  {
+   "id": "T09-04",
+   "lesson": 9,
+   "hanzi": "兴趣",
+   "pinyin": "xìngqù",
+   "seg": "xìng|qù",
+   "ja": "興味",
+   "vocabIds": [
+    "L09-03"
+   ]
+  },
+  {
+   "id": "T09-05",
+   "lesson": 9,
+   "hanzi": "打电话",
+   "pinyin": "dǎ diànhuà",
+   "seg": "dǎ diàn|huà",
+   "ja": "電話をかける",
+   "vocabIds": []
+  },
+  {
+   "id": "T09-06",
+   "lesson": 9,
+   "hanzi": "下周",
+   "pinyin": "xiàzhōu",
+   "seg": "xià|zhōu",
+   "ja": "来週",
+   "vocabIds": [
+    "L09-07"
+   ]
+  },
+  {
+   "id": "T09-07",
+   "lesson": 9,
+   "hanzi": "下星期",
+   "pinyin": "xià xīngqī",
+   "seg": "xià xīng|qī",
+   "ja": "来週",
+   "vocabIds": []
+  },
+  {
+   "id": "T09-08",
+   "lesson": 9,
+   "hanzi": "漂亮",
+   "pinyin": "piàoliang",
+   "seg": "piào|liang",
+   "ja": "きれい",
+   "vocabIds": [
+    "L09-30"
+   ]
+  },
+  {
+   "id": "T09-09",
+   "lesson": 9,
+   "hanzi": "火车",
+   "pinyin": "huǒchē",
+   "seg": "huǒ|chē",
+   "ja": "列車・汽車",
+   "vocabIds": [
+    "L09-05"
+   ]
+  },
+  {
+   "id": "T09-10",
+   "lesson": 9,
+   "hanzi": "正在",
+   "pinyin": "zhèngzài",
+   "seg": "zhèng|zài",
+   "ja": "ちょうど～している",
+   "vocabIds": [
+    "L09-35"
+   ]
+  },
+  {
+   "id": "T09-11",
+   "lesson": 9,
+   "hanzi": "聊天",
+   "pinyin": "liáo tiān",
+   "seg": "liáo tiān",
+   "ja": "おしゃべりする",
+   "vocabIds": []
+  },
+  {
+   "id": "T09-12",
+   "lesson": 9,
+   "hanzi": "毛衣",
+   "pinyin": "máoyī",
+   "seg": "máo|yī",
+   "ja": "セーター",
+   "vocabIds": [
+    "L09-04"
+   ]
+  },
+  {
+   "id": "T09-13",
+   "lesson": 9,
+   "hanzi": "高兴",
+   "pinyin": "gāoxìng",
+   "seg": "gāo|xìng",
+   "ja": "うれしい",
+   "vocabIds": [
+    "L09-29"
+   ]
+  },
+  {
+   "id": "T10-01",
+   "lesson": 10,
+   "hanzi": "看懂",
+   "pinyin": "kàndǒng",
+   "seg": "kàn|dǒng",
+   "ja": "見て（読んで）わかる",
+   "vocabIds": [
+    "L10-20"
+   ]
+  },
+  {
+   "id": "T10-02",
+   "lesson": 10,
+   "hanzi": "打网球",
+   "pinyin": "dǎ wǎngqiú",
+   "seg": "dǎ wǎng|qiú",
+   "ja": "テニスをする",
+   "vocabIds": []
+  },
+  {
+   "id": "T10-03",
+   "lesson": 10,
+   "hanzi": "最后两题",
+   "pinyin": "zuìhòu liǎng tí",
+   "seg": "zuì|hòu liǎng tí",
+   "ja": "最後の2問",
+   "vocabIds": []
+  },
+  {
+   "id": "T10-04",
+   "lesson": 10,
+   "hanzi": "飞机票",
+   "pinyin": "fēijīpiào",
+   "seg": "fēi|jī|piào",
+   "ja": "航空券",
+   "vocabIds": [
+    "L10-02"
+   ]
+  },
+  {
+   "id": "T10-05",
+   "lesson": 10,
+   "hanzi": "咱们",
+   "pinyin": "zánmen",
+   "seg": "zán|men",
+   "ja": "（相手を含めた）私たち",
+   "vocabIds": [
+    "L10-14"
+   ]
+  },
+  {
+   "id": "T10-06",
+   "lesson": 10,
+   "hanzi": "走累",
+   "pinyin": "zǒulèi",
+   "seg": "zǒu|lèi",
+   "ja": "歩き疲れる",
+   "vocabIds": [
+    "L10-15"
+   ]
+  },
+  {
+   "id": "T10-07",
+   "lesson": 10,
+   "hanzi": "紧张",
+   "pinyin": "jǐnzhāng",
+   "seg": "jǐn|zhāng",
+   "ja": "緊張する",
+   "vocabIds": [
+    "L10-30"
+   ]
+  },
+  {
+   "id": "T10-08",
+   "lesson": 10,
+   "hanzi": "几个",
+   "pinyin": "jǐ ge",
+   "seg": "jǐ ge",
+   "ja": "いくつ（10以下）",
+   "vocabIds": []
+  },
+  {
+   "id": "T10-09",
+   "lesson": 10,
+   "hanzi": "平时",
+   "pinyin": "píngshí",
+   "seg": "píng|shí",
+   "ja": "ふだん",
+   "vocabIds": [
+    "L10-12"
+   ]
+  },
+  {
+   "id": "T10-10",
+   "lesson": 10,
+   "hanzi": "午饭",
+   "pinyin": "wǔfàn",
+   "seg": "wǔ|fàn",
+   "ja": "昼食",
+   "vocabIds": [
+    "L10-01"
+   ]
+  },
+  {
+   "id": "T10-11",
+   "lesson": 10,
+   "hanzi": "时候",
+   "pinyin": "shíhou",
+   "seg": "shí|hou",
+   "ja": "～の時",
+   "vocabIds": [
+    "L10-13"
+   ]
+  },
+  {
+   "id": "T11-01",
+   "lesson": 11,
+   "hanzi": "冰箱",
+   "pinyin": "bīngxiāng",
+   "seg": "bīng|xiāng",
+   "ja": "冷蔵庫",
+   "vocabIds": [
+    "L11-03"
+   ]
+  },
+  {
+   "id": "T11-02",
+   "lesson": 11,
+   "hanzi": "作业",
+   "pinyin": "zuòyè",
+   "seg": "zuò|yè",
+   "ja": "宿題",
+   "vocabIds": [
+    "L11-01"
+   ]
+  },
+  {
+   "id": "T11-03",
+   "lesson": 11,
+   "hanzi": "教室",
+   "pinyin": "jiàoshì",
+   "seg": "jiào|shì",
+   "ja": "教室",
+   "vocabIds": [
+    "L11-02"
+   ]
+  },
+  {
+   "id": "T11-04",
+   "lesson": 11,
+   "hanzi": "丢",
+   "pinyin": "diū",
+   "seg": "diū",
+   "ja": "なくす",
+   "vocabIds": [
+    "L11-22"
+   ]
+  },
+  {
+   "id": "T11-05",
+   "lesson": 11,
+   "hanzi": "放在",
+   "pinyin": "fàngzài",
+   "seg": "fàng|zài",
+   "ja": "～に置く",
+   "vocabIds": [
+    "L11-24"
+   ]
+  },
+  {
+   "id": "T11-06",
+   "lesson": 11,
+   "hanzi": "相片",
+   "pinyin": "xiàngpiàn",
+   "seg": "xiàng|piàn",
+   "ja": "写真",
+   "vocabIds": [
+    "L11-05"
+   ]
+  },
+  {
+   "id": "T11-07",
+   "lesson": 11,
+   "hanzi": "照片",
+   "pinyin": "zhàopiàn",
+   "seg": "zhào|piàn",
+   "ja": "写真",
+   "vocabIds": []
+  },
+  {
+   "id": "T11-08",
+   "lesson": 11,
+   "hanzi": "觉得",
+   "pinyin": "juéde",
+   "seg": "jué|de",
+   "ja": "～と思う・感じる",
+   "vocabIds": [
+    "L11-27"
+   ]
+  },
+  {
+   "id": "T11-09",
+   "lesson": 11,
+   "hanzi": "一样",
+   "pinyin": "yíyàng",
+   "seg": "yí|yàng",
+   "ja": "同じ",
+   "vocabIds": [
+    "L11-36"
+   ]
+  },
+  {
+   "id": "T11-10",
+   "lesson": 11,
+   "hanzi": "问好",
+   "pinyin": "wènhǎo",
+   "seg": "wèn|hǎo",
+   "ja": "よろしく伝える",
+   "vocabIds": [
+    "L11-25"
+   ]
+  },
+  {
+   "id": "T11-11",
+   "lesson": 11,
+   "hanzi": "进来",
+   "pinyin": "jìnlai",
+   "seg": "jìn|lai",
+   "ja": "入って来る",
+   "vocabIds": [
+    "L11-15"
+   ]
+  },
+  {
+   "id": "T11-12",
+   "lesson": 11,
+   "hanzi": "刚走",
+   "pinyin": "gāng zǒu",
+   "seg": "gāng zǒu",
+   "ja": "行ったばかり",
+   "vocabIds": []
+  },
+  {
+   "id": "T12-01",
+   "lesson": 12,
+   "hanzi": "问老师",
+   "pinyin": "wèn lǎoshī",
+   "seg": "wèn lǎo|shī",
+   "ja": "先生に質問する",
+   "vocabIds": []
+  },
+  {
+   "id": "T12-02",
+   "lesson": 12,
+   "hanzi": "坐飞机",
+   "pinyin": "zuò fēijī",
+   "seg": "zuò fēi|jī",
+   "ja": "飛行機に乗る",
+   "vocabIds": []
+  },
+  {
+   "id": "T12-03",
+   "lesson": 12,
+   "hanzi": "前年",
+   "pinyin": "qiánnián",
+   "seg": "qián|nián",
+   "ja": "おととし",
+   "vocabIds": [
+    "L12-08"
+   ]
+  },
+  {
+   "id": "T12-04",
+   "lesson": 12,
+   "hanzi": "一直",
+   "pinyin": "yìzhí",
+   "seg": "yì|zhí",
+   "ja": "ずっと",
+   "vocabIds": [
+    "L07-26",
+    "L12-31"
+   ]
+  },
+  {
+   "id": "T12-05",
+   "lesson": 12,
+   "hanzi": "原来",
+   "pinyin": "yuánlái",
+   "seg": "yuán|lái",
+   "ja": "なんだ～だったのか",
+   "vocabIds": [
+    "L12-32"
+   ]
+  },
+  {
+   "id": "T12-06",
+   "lesson": 12,
+   "hanzi": "报告",
+   "pinyin": "bàogào",
+   "seg": "bào|gào",
+   "ja": "レポート",
+   "vocabIds": [
+    "L12-10"
+   ]
+  },
+  {
+   "id": "T12-07",
+   "lesson": 12,
+   "hanzi": "告诉",
+   "pinyin": "gàosu",
+   "seg": "gào|su",
+   "ja": "告げる・知らせる",
+   "vocabIds": [
+    "L12-16"
+   ]
+  },
+  {
+   "id": "T12-08",
+   "lesson": 12,
+   "hanzi": "换",
+   "pinyin": "huàn",
+   "seg": "huàn",
+   "ja": "換える・替える",
+   "vocabIds": [
+    "L12-20"
+   ]
+  },
+  {
+   "id": "T12-09",
+   "lesson": 12,
+   "hanzi": "回不来",
+   "pinyin": "huíbulái",
+   "seg": "huí|bu|lái",
+   "ja": "戻って来られない",
+   "vocabIds": [
+    "L12-24"
+   ]
+  },
+  {
+   "id": "T13-01",
+   "lesson": 13,
+   "hanzi": "大家",
+   "pinyin": "dàjiā",
+   "seg": "dà|jiā",
+   "ja": "みんな",
+   "vocabIds": [
+    "L13-07"
+   ]
+  },
+  {
+   "id": "T13-02",
+   "lesson": 13,
+   "hanzi": "工作",
+   "pinyin": "gōngzuò",
+   "seg": "gōng|zuò",
+   "ja": "仕事・働く",
+   "vocabIds": [
+    "L13-04"
+   ]
+  },
+  {
+   "id": "T13-03",
+   "lesson": 13,
+   "hanzi": "旁边",
+   "pinyin": "pángbiān",
+   "seg": "páng|biān",
+   "ja": "そば・隣",
+   "vocabIds": [
+    "L13-11"
+   ]
+  },
+  {
+   "id": "T13-04",
+   "lesson": 13,
+   "hanzi": "被偷",
+   "pinyin": "bèi tōu",
+   "seg": "bèi tōu",
+   "ja": "盗まれる",
+   "vocabIds": []
+  },
+  {
+   "id": "T13-05",
+   "lesson": 13,
+   "hanzi": "回国",
+   "pinyin": "huí guó",
+   "seg": "huí guó",
+   "ja": "帰国する",
+   "vocabIds": [
+    "L13-17"
+   ]
+  },
+  {
+   "id": "T13-06",
+   "lesson": 13,
+   "hanzi": "护照",
+   "pinyin": "hùzhào",
+   "seg": "hù|zhào",
+   "ja": "パスポート",
+   "vocabIds": [
+    "L13-14"
+   ]
+  },
+  {
+   "id": "T13-07",
+   "lesson": 13,
+   "hanzi": "马上",
+   "pinyin": "mǎshàng",
+   "seg": "mǎ|shàng",
+   "ja": "すぐに",
+   "vocabIds": [
+    "L13-35"
+   ],
+   "listedTwice": true
+  },
+  {
+   "id": "T13-08",
+   "lesson": 13,
+   "hanzi": "身体",
+   "pinyin": "shēntǐ",
+   "seg": "shēn|tǐ",
+   "ja": "体",
+   "vocabIds": [
+    "L13-05"
+   ]
+  },
+  {
+   "id": "T13-09",
+   "lesson": 13,
+   "hanzi": "应该",
+   "pinyin": "yīnggāi",
+   "seg": "yīng|gāi",
+   "ja": "～すべきだ",
+   "vocabIds": [
+    "L13-26"
+   ]
+  },
+  {
+   "id": "T13-10",
+   "lesson": 13,
+   "hanzi": "打伞",
+   "pinyin": "dǎ sǎn",
+   "seg": "dǎ sǎn",
+   "ja": "傘をさす",
+   "vocabIds": []
+  },
+  {
+   "id": "T13-11",
+   "lesson": 13,
+   "hanzi": "结实",
+   "pinyin": "jiēshi",
+   "seg": "jiē|shi",
+   "ja": "丈夫だ",
+   "vocabIds": [
+    "L13-29"
+   ]
+  },
+  {
+   "id": "T13-12",
+   "lesson": 13,
+   "hanzi": "表扬",
+   "pinyin": "biǎoyáng",
+   "seg": "biǎo|yáng",
+   "ja": "ほめる",
+   "vocabIds": [
+    "L13-21"
+   ]
+  },
+  {
+   "id": "T13-13",
+   "lesson": 13,
+   "hanzi": "批评",
+   "pinyin": "pīpíng",
+   "seg": "pī|píng",
+   "ja": "しかる・批判する",
+   "vocabIds": [
+    "L13-18"
+   ]
+  },
+  {
+   "id": "T13-14",
+   "lesson": 13,
+   "hanzi": "不用",
+   "pinyin": "búyòng",
+   "seg": "bú|yòng",
+   "ja": "～しなくてよい",
+   "vocabIds": [
+    "L13-28"
+   ]
+  },
+  {
+   "id": "T13-15",
+   "lesson": 13,
+   "hanzi": "也许",
+   "pinyin": "yěxǔ",
+   "seg": "yě|xǔ",
+   "ja": "もしかしたら",
+   "vocabIds": [
+    "L13-34"
+   ]
+  },
+  {
+   "id": "T13-16",
+   "lesson": 13,
+   "hanzi": "弄坏",
+   "pinyin": "nònghuài",
+   "seg": "nòng|huài",
+   "ja": "壊す",
+   "vocabIds": [
+    "L13-20"
+   ]
+  },
+  {
+   "id": "T14-01",
+   "lesson": 14,
+   "hanzi": "感冒",
+   "pinyin": "gǎnmào",
+   "seg": "gǎn|mào",
+   "ja": "風邪（をひく）",
+   "vocabIds": [
+    "L14-02"
+   ]
+  },
+  {
+   "id": "T14-02",
+   "lesson": 14,
+   "hanzi": "迟到",
+   "pinyin": "chídào",
+   "seg": "chí|dào",
+   "ja": "遅刻する",
+   "vocabIds": [
+    "L14-18"
+   ],
+   "listedTwice": true
+  },
+  {
+   "id": "T14-03",
+   "lesson": 14,
+   "hanzi": "不疼",
+   "pinyin": "bù téng",
+   "seg": "bù téng",
+   "ja": "痛くない",
+   "vocabIds": []
+  },
+  {
+   "id": "T14-04",
+   "lesson": 14,
+   "hanzi": "不难",
+   "pinyin": "bù nán",
+   "seg": "bù nán",
+   "ja": "難しくない",
+   "vocabIds": []
+  },
+  {
+   "id": "T14-05",
+   "lesson": 14,
+   "hanzi": "回答",
+   "pinyin": "huídá",
+   "seg": "huí|dá",
+   "ja": "答える",
+   "vocabIds": [
+    "L14-14"
+   ]
+  },
+  {
+   "id": "T14-06",
+   "lesson": 14,
+   "hanzi": "不许",
+   "pinyin": "bùxǔ",
+   "seg": "bù|xǔ",
+   "ja": "～してはいけない",
+   "vocabIds": []
+  },
+  {
+   "id": "T14-07",
+   "lesson": 14,
+   "hanzi": "舒服",
+   "pinyin": "shūfu",
+   "seg": "shū|fu",
+   "ja": "気分がいい・心地よい",
+   "vocabIds": [
+    "L14-23"
+   ]
+  },
+  {
+   "id": "T14-08",
+   "lesson": 14,
+   "hanzi": "客气",
+   "pinyin": "kèqi",
+   "seg": "kè|qi",
+   "ja": "遠慮する",
+   "vocabIds": [
+    "L14-22"
+   ]
+  },
+  {
+   "id": "T14-09",
+   "lesson": 14,
+   "hanzi": "玩笑",
+   "pinyin": "wánxiào",
+   "seg": "wán|xiào",
+   "ja": "冗談（开玩笑＝冗談を言う）",
+   "vocabIds": []
+  },
+  {
+   "id": "T14-10",
+   "lesson": 14,
+   "hanzi": "刚才",
+   "pinyin": "gāngcái",
+   "seg": "gāng|cái",
+   "ja": "さっき",
+   "vocabIds": [
+    "L14-28"
+   ]
+  },
+  {
+   "id": "T14-11",
+   "lesson": 14,
+   "hanzi": "浪费",
+   "pinyin": "làngfèi",
+   "seg": "làng|fèi",
+   "ja": "無駄にする",
+   "vocabIds": [
+    "L14-15"
+   ]
+  },
+  {
+   "id": "T14-12",
+   "lesson": 14,
+   "hanzi": "担心",
+   "pinyin": "dānxīn",
+   "seg": "dān|xīn",
+   "ja": "心配する",
+   "vocabIds": [
+    "L14-16"
+   ]
+  },
+  {
+   "id": "T15-01",
+   "lesson": 15,
+   "hanzi": "心情",
+   "pinyin": "xīnqíng",
+   "seg": "xīn|qíng",
+   "ja": "気持ち・気分",
+   "vocabIds": [
+    "L15-04"
+   ]
+  },
+  {
+   "id": "T15-02",
+   "lesson": 15,
+   "hanzi": "黑板",
+   "pinyin": "hēibǎn",
+   "seg": "hēi|bǎn",
+   "ja": "黒板",
+   "vocabIds": [
+    "L15-05"
+   ]
+  },
+  {
+   "id": "T15-03",
+   "lesson": 15,
+   "hanzi": "决心",
+   "pinyin": "juéxīn",
+   "seg": "jué|xīn",
+   "ja": "決心",
+   "vocabIds": [
+    "L15-09"
+   ]
+  },
+  {
+   "id": "T15-04",
+   "lesson": 15,
+   "hanzi": "坚持",
+   "pinyin": "jiānchí",
+   "seg": "jiān|chí",
+   "ja": "頑張り続ける",
+   "vocabIds": [
+    "L15-15"
+   ]
+  },
+  {
+   "id": "T15-05",
+   "lesson": 15,
+   "hanzi": "辛苦",
+   "pinyin": "xīnkǔ",
+   "seg": "xīn|kǔ",
+   "ja": "苦労する・大変だ",
+   "vocabIds": [
+    "L15-28"
+   ]
+  },
+  {
+   "id": "T15-06",
+   "lesson": 15,
+   "hanzi": "毕业",
+   "pinyin": "bì yè",
+   "seg": "bì yè",
+   "ja": "卒業する",
+   "vocabIds": [
+    "L15-20"
+   ]
+  },
+  {
+   "id": "T15-07",
+   "lesson": 15,
+   "hanzi": "有意思",
+   "pinyin": "yǒu yìsi",
+   "seg": "yǒu yì|si",
+   "ja": "おもしろい",
+   "vocabIds": [
+    "L15-27"
+   ]
+  },
+  {
+   "id": "T15-08",
+   "lesson": 15,
+   "hanzi": "暑假",
+   "pinyin": "shǔjià",
+   "seg": "shǔ|jià",
+   "ja": "夏休み",
+   "vocabIds": []
+  },
+  {
+   "id": "T15-09",
+   "lesson": 15,
+   "hanzi": "桌子",
+   "pinyin": "zhuōzi",
+   "seg": "zhuō|zi",
+   "ja": "机・テーブル",
+   "vocabIds": [
+    "L15-03"
+   ]
+  },
+  {
+   "id": "T15-10",
+   "lesson": 15,
+   "hanzi": "上学",
+   "pinyin": "shàng xué",
+   "seg": "shàng xué",
+   "ja": "学校に通う",
+   "vocabIds": [
+    "L15-24"
+   ]
+  },
+  {
+   "id": "T16-01",
+   "lesson": 16,
+   "hanzi": "拼音",
+   "pinyin": "pīnyīn",
+   "seg": "pīn|yīn",
+   "ja": "ピンイン",
+   "vocabIds": [
+    "L16-09"
+   ]
+  },
+  {
+   "id": "T16-02",
+   "lesson": 16,
+   "hanzi": "感谢",
+   "pinyin": "gǎnxiè",
+   "seg": "gǎn|xiè",
+   "ja": "感謝する",
+   "vocabIds": [
+    "L16-18"
+   ]
+  },
+  {
+   "id": "T16-03",
+   "lesson": 16,
+   "hanzi": "忘了",
+   "pinyin": "wàng le",
+   "seg": "wàng le",
+   "ja": "忘れた",
+   "vocabIds": []
+  },
+  {
+   "id": "T16-04",
+   "lesson": 16,
+   "hanzi": "整理",
+   "pinyin": "zhěnglǐ",
+   "seg": "zhěng|lǐ",
+   "ja": "整理する・片付ける",
+   "vocabIds": [
+    "L16-13"
+   ]
+  },
+  {
+   "id": "T16-05",
+   "lesson": 16,
+   "hanzi": "重",
+   "pinyin": "zhòng",
+   "seg": "zhòng",
+   "ja": "重い",
+   "vocabIds": [
+    "L16-20"
+   ]
+  },
+  {
+   "id": "T16-06",
+   "lesson": 16,
+   "hanzi": "要是",
+   "pinyin": "yàoshi",
+   "seg": "yào|shi",
+   "ja": "もし",
+   "vocabIds": [
+    "L16-24"
+   ]
+  },
+  {
+   "id": "T16-07",
+   "lesson": 16,
+   "hanzi": "锻炼",
+   "pinyin": "duànliàn",
+   "seg": "duàn|liàn",
+   "ja": "鍛える",
+   "vocabIds": [
+    "L16-12"
+   ]
+  },
+  {
+   "id": "T16-08",
+   "lesson": 16,
+   "hanzi": "主意",
+   "pinyin": "zhǔyi",
+   "seg": "zhǔ|yi",
+   "ja": "考え・アイデア",
+   "vocabIds": [
+    "L16-05"
+   ]
+  },
+  {
+   "id": "T16-09",
+   "lesson": 16,
+   "hanzi": "虽然",
+   "pinyin": "suīrán",
+   "seg": "suī|rán",
+   "ja": "～だけれども",
+   "vocabIds": [
+    "L16-27"
+   ]
+  },
+  {
+   "id": "T16-10",
+   "lesson": 16,
+   "hanzi": "骑自行车",
+   "pinyin": "qí zìxíngchē",
+   "seg": "qí zì|xíng|chē",
+   "ja": "自転車に乗る",
+   "vocabIds": []
+  }
+ ]
+}
