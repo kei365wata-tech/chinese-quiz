@@ -52,9 +52,11 @@ icons += `<link rel="manifest" href="data:application/manifest+json;charset=utf-
 
 html = html.replace('<!--ICONS-->', () => icons).replace('/*CSS*/', () => css).replace('<!--DATA-->', () => dataTags).replace('/*JS*/', () => js);
 
-// dist/ が本来の出力先。docs/ は GitHub Pages（main ブランチの /docs から公開）用の同じファイル。
-for (const dir of ['dist', 'docs']) {
-  mkdirSync(join(root, dir), { recursive: true });
-  writeFileSync(join(root, dir, 'index.html'), html);
+// dist/ が本来の出力先。リポジトリ直下の docs/index.html は GitHub Pages（main の /docs から公開）用の同じファイル。
+// このアプリだけは最初に公開したURLを変えないため docs/ 直下に置く（他のアプリは docs/<アプリ名>/）。
+const outputs = [join(root, 'dist'), join(root, '..', 'docs')];
+for (const dir of outputs) {
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, 'index.html'), html);
 }
-console.log(`dist/index.html と docs/index.html を出力しました（${(Buffer.byteLength(html) / 1024).toFixed(0)} KB）`);
+console.log(`chinese-quiz/dist/index.html と docs/index.html を出力しました（${(Buffer.byteLength(html) / 1024).toFixed(0)} KB）`);

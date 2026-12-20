@@ -1,42 +1,44 @@
-# CLAUDE.md — 中文 期末対策アプリ
+# CLAUDE.md — スマホ用アプリ置き場（全アプリ共通のルール）
 
-初級中国語（第1〜16課）の期末テスト対策Webアプリ。持ち主はスマホ（iPhone Safari）で使う。
-元の指示書は `SPEC.md`。このファイルはその後に決まった運用ルールをまとめたもの。ユーザーとのやりとりは日本語で。
+このリポジトリ（kei365wata-tech/chinese-quiz）は、持ち主がスマホで使うアプリをまとめて置く場所。
+**スマホ用のアプリ（Webアプリ）を新しく作るときは、新しいリポジトリを作らず、このリポジトリにフォルダを追加して作る。**
+（ユーザーが別のリポジトリを使うよう明示したときだけ例外。）ユーザーとのやりとりは日本語で。
 
-## 公開
-- GitHub Pages で公開中：https://kei365wata-tech.github.io/chinese-quiz/
-- Pages は `main` ブランチの `/docs` から配信している。**公開ページの実体は `docs/index.html`**。
-- 公開することはユーザー了承済み。変更を終えたら `main` に直接 push してよい（PR は不要）。push すると数分で公開ページに反映される。
-- コミットの作者は `kei365wata-tech <kei365wata-tech@users.noreply.github.com>` を使う（`git -c user.name=... -c user.email=... commit`）。
+各アプリ固有のことは、そのフォルダの `CLAUDE.md` に書く（例：`chinese-quiz/CLAUDE.md`）。作業前に必ず読む。
 
-## 変更したら毎回この順で
-```sh
-node scripts/make_questions.mjs   # scripts/qsrc/*.mjs を変えたときだけ（→ data/grammar_questions.json）
-node scripts/validate.mjs         # データチェック。すべて通ること
-node scripts/build.mjs            # dist/index.html と docs/index.html を両方出力
-node scripts/ui-test.mjs          # iPhone 13 / Pixel 7 の画面テスト。すべて通ること（screenshots/ はコミットしない）
-git add -A && git commit ... && git push origin main
-```
-- `docs/index.html` を必ず作り直してからコミットする（忘れると公開ページが古いまま）。
-- `ui-test.mjs` は環境に入っている Playwright を使う（`require('playwright')`。インストールし直さない）。
-- 見た目を変えたら `screenshots/` の画像を自分で見て確認し、主な画面をユーザーにも見せる。
-- 終わったら、何を変えたか・テスト結果・公開ページのURLを短く報告する。
+## フォルダと公開URL
+| 置き場所 | 内容 |
+| --- | --- |
+| `<アプリ名>/` | アプリのソース一式（`src/`、`scripts/`、データ、`CLAUDE.md`、`README.md`） |
+| `docs/<アプリ名>/index.html` | 公開ファイル。`https://kei365wata-tech.github.io/chinese-quiz/<アプリ名>/` で開ける |
+| `docs/index.html` | 例外：中国語クイズ（最初に公開したURL `https://kei365wata-tech.github.io/chinese-quiz/` を変えないため） |
+| `README.md` | アプリ一覧（名前・URL・フォルダ）。アプリを足したら必ず更新する |
 
-## 守ること
-- **`data/vocab.json` `data/grammar.json` `data/skits.json` は書き換えない。** 誤りらしきものを見つけたら直さずにユーザーに報告して確認を取る。
-- 自分で作った問題データ（`scripts/qsrc/*.mjs` → `data/grammar_questions.json`、`data/skit_questions.json`）は直してよい。作ったら validate を通し、全問を見直す（誤り・別解・不自然な中国語）。
-- 素の HTML/CSS/JS（ES2020）。フレームワーク・CDN・外部フォント・npm 依存は使わない。オフラインで動くこと。
-- スマホ前提：横スクロールなし（360px 幅でも）、タップ領域 44×44px 以上、本文 16px 以上、セーフエリア対応、ダークモード対応。
-- localStorage のキー（`zhq.settings` / `zhq.mistakes` / `zhq.stats` / `zhq.session`）と中身の形を壊さない。ユーザーの学習記録が残っているので、形を変えるときは古いデータも読めるようにする。新しい設定項目は `DEFAULT_SETTINGS` に足せば既存の保存データと自動で合わさる。
+- アプリ名は半角英小文字とハイフン（例：`kakeibo`、`word-cards`）。
+- GitHub Pages は `main` ブランチの `/docs` から配信している（設定済み）。`docs/` に置いて push すれば数分で公開される。
 
-## 構成メモ
-- `src/js/` の読み込み順は `scripts/build.mjs` の `JS_ORDER`（pinyin → core → quiz → vocab → listening → grammar → notes → app）。全部を1つの IIFE にまとめて1ファイルに埋め込む。
-- 問題は `Generators[mode](config)` が `{ title, questions, empty }` を返す。問題の type は `choice` / `judge` / `order` / `self` / `multi`（単語「残り2つを両方答える」の2段階）。
-- 画面の描画は `Quiz`（`src/js/quiz.js`）。セッションは `zhq.session` に保存して再読み込み後も再開できる。
-- リスニングの約6割は「単語テスト一覧表」（`vocab.json` の `testList`、第8〜16課・105語）から出る。リスニングは初期設定で一覧表のみ ON。
+## 公開と push
+- このリポジトリでの作業は、変更を終えたら `main` に直接 push してよい（ユーザー了承済み。PR は不要）。
+- コミットの作者は `kei365wata-tech <kei365wata-tech@users.noreply.github.com>`（`git -c user.name=... -c user.email=... commit`）。
+- 公開ページは **URL を知っている人なら誰でも見られる**。個人情報・他人の情報・秘密にしたい内容を含むアプリやデータは、push する前にユーザーに確認する。
+- 終わったら、何を作った／変えたか・テスト結果・公開URLを短く報告する。
 
-## ユーザーに確認待ちのデータの疑問（データは未修正）
-1. grammar.json 35番の例文のピンインが `méi(you)`（他は `méi(yǒu)`）。
-2. grammar.json 51番が `zhīdào`（単語帳は `zhīdao`）。
-3. skits.json に SPEC にない `challengeAudio` がある（リスニング L4・L7 の材料として使用中）。
-4. 指南・上星期・对不起・下雨 などは単語帳にない（文法問題では使っていない）。
+## 新しいアプリの作り方（既定）
+ユーザーから特に指定がなければ、中国語クイズと同じ作り方にする。
+- 最初に要件で迷う点を質問するか、短い計画を見せてから作る。
+- 素の HTML / CSS / JavaScript（ES2020）。フレームワーク・CDN・外部フォント・npm 依存なし。オフラインで動く。
+- `node <アプリ名>/scripts/build.mjs` で CSS・JS・データをすべて埋め込んだ1ファイルを `docs/<アプリ名>/index.html` に出力する（作りは `chinese-quiz/scripts/build.mjs` を参考に）。
+- ホーム画面に追加して使えるよう、manifest（data URI）、`apple-touch-icon`、`theme-color`、`apple-mobile-web-app-capable` を入れる。
+- 画面の文字は日本語。
+
+## スマホ向けのチェック（全アプリ必須）
+- `viewport-fit=cover` とセーフエリア（`env(safe-area-inset-*)`）対応。`100vh` は使わず `100dvh`。
+- 360px 幅でも横スクロールしない。
+- タップできるものは 44×44px 以上。本文 16px 以上、入力欄も 16px 以上（iPhone の自動ズーム防止）。
+- 片手で使える配置（主な操作は画面下）。ダークモード対応。
+- Playwright（環境に入っているものを `require('playwright')` で使う。インストールし直さない）で iPhone 13 と Pixel 7 を開き、主な操作を実際に動かして、横スクロールなし・タップ領域 44px 以上・コンソールエラーなしを確認する。スクリーンショットを自分で見て確認し、主な画面をユーザーにも見せる。`screenshots/` はコミットしない。
+
+## アプリどうしでぶつからないために
+- 全アプリが同じドメイン（kei365wata-tech.github.io）なので **localStorage は全アプリで共有**される。キーには必ずアプリごとの接頭辞をつけ（中国語クイズは `zhq.`）、他のアプリのキーには触らない。`localStorage.clear()` は使わない。
+- Service Worker を使う場合は、そのアプリのフォルダにスコープを限定する。
+- 他のアプリのフォルダや `docs/` の他のアプリのファイルは、頼まれない限り変更しない。
