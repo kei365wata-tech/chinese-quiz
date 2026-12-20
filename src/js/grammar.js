@@ -179,9 +179,16 @@ Generators.review = (cfg) => {
   for (const x of m.filter((x) => x.kind === 'word')) {
     const w = DATA.wordById.get(x.id);
     if (!w) continue;
-    let opts = DATA.polyphone.has(w.hanzi) ? dirs.filter((d) => !d.startsWith('audio')) : dirs;
-    if (!opts.length) opts = ['hanzi>ja'];
-    const q = makeWordQuestion(w, sample(opts), 'choice');
+    let q;
+    if (settings.vocab.style === 'both') {
+      let froms = settings.vocab.bothFrom.length ? settings.vocab.bothFrom : ['hanzi'];
+      if (DATA.polyphone.has(w.hanzi)) froms = froms.filter((f) => f !== 'audio');
+      q = makeWordBothQuestion(w, sample(froms.length ? froms : ['hanzi']), 'choice');
+    } else {
+      let opts = DATA.polyphone.has(w.hanzi) ? dirs.filter((d) => !d.startsWith('audio')) : dirs;
+      if (!opts.length) opts = ['hanzi>ja'];
+      q = makeWordQuestion(w, sample(opts), 'choice');
+    }
     if (q) qs.push(q);
   }
   for (const x of m.filter((x) => x.kind === 'grammarQ')) {

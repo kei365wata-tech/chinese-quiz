@@ -180,7 +180,7 @@ const DEFAULT_SETTINGS = {
   weakOnly: false,
   slow: false,
   tab: 'home',
-  vocab: { testListOnly: false, dirs: ['hanzi>ja', 'py>ja', 'ja>hanzi'], answerMode: 'choice' },
+  vocab: { testListOnly: false, dirs: ['hanzi>ja', 'py>ja', 'ja>hanzi'], answerMode: 'choice', style: 'single', bothFrom: ['hanzi', 'py', 'ja'] },
   listening: { testListOnly: true, sub: 'L1', l6Mode: 'mix', l7Mode: 'auto' },
   grammar: { types: ['choice', 'order', 'transform', 'judge', 'translate'] },
   notes: { showPy: true, showJa: true },

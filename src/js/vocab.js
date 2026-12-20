@@ -91,6 +91,30 @@ function makeWordQuestion(w, dir, mode, extra = {}) {
   return q;
 }
 
+// 「残り2つを両方答える」：問題に出すもの → 答える2つ（この順に聞く）
+const BOTH_FROM = ['hanzi', 'py', 'ja', 'audio'];
+const BOTH_TARGETS = { hanzi: ['py', 'ja'], py: ['hanzi', 'ja'], ja: ['hanzi', 'py'], audio: ['hanzi', 'ja'] };
+function makeWordBothQuestion(w, from, mode) {
+  const targets = BOTH_TARGETS[from];
+  const base = {
+    kind: 'word',
+    mid: w.id,
+    label: `単語 ${FIELD_LABEL[from]}→${targets.map((t) => FIELD_LABEL[t]).join('＋')}`,
+    prompt: wordPrompt(w, from),
+    detail: wordDetail(w, null),
+    summary: (from === 'audio' ? `🔊 ${w.hanzi}` : wordField(w, from)) + ' → ' + targets.map((t) => wordField(w, t)).join(' ／ '),
+  };
+  if (mode === 'self') return { ...base, type: 'self' };
+  const steps = [];
+  for (const to of targets) {
+    const ds = wordDistractors(w, from, to);
+    if (ds.length < 3) return null;
+    const { choices, answer } = makeChoices(wordField(w, to), ds, FIELD_LANG[to]);
+    steps.push({ to, title: `${FIELD_LABEL[to]}は？`, choices, answer });
+  }
+  return { ...base, type: 'multi', steps };
+}
+
 function vocabPool(cfg) {
   const lessons = new Set(cfg.lessons || ALL_LESSONS);
   let pool = (cfg.testListOnly ? DATA.testList : DATA.words).filter((w) => lessons.has(w.lesson));
@@ -106,7 +130,16 @@ Generators.vocab = (cfg) => {
   const dirs = (cfg.dirs && cfg.dirs.length ? cfg.dirs : ['hanzi>ja']).filter((d) => ALL_DIRS.includes(d));
   const picked = takeCount(shuffle(pool), cfg.count);
   const questions = [];
-  for (const w of picked) {
+  if (cfg.style === 'both') {
+    const froms = (cfg.bothFrom && cfg.bothFrom.length ? cfg.bothFrom : ['hanzi', 'py', 'ja']).filter((f) => BOTH_FROM.includes(f));
+    for (const w of picked) {
+      let options = DATA.polyphone.has(w.hanzi) ? froms.filter((f) => f !== 'audio') : froms; // 多音字は音声で出さない
+      if (!options.length) options = ['hanzi'];
+      const q = makeWordBothQuestion(w, sample(options), cfg.answerMode === 'self' ? 'self' : 'choice');
+      if (q) questions.push(q);
+    }
+  }
+  for (const w of cfg.style === 'both' ? [] : picked) {
     let options = dirs;
     if (DATA.polyphone.has(w.hanzi)) options = dirs.filter((d) => !d.startsWith('audio')); // 多音字は音声で出さない
     if (!options.length) options = ['hanzi>ja'];
@@ -124,6 +157,53 @@ function renderVocabTab(root) {
   const v = settings.vocab;
   root.appendChild(h('h2', null, '単語ランダム'));
   root.appendChild(rangePanel({ testListKey: 'vocab' }));
+
+  const styleCard = h(
+    'section',
+    { class: 'card' },
+    h('h3', null, '出題の形式'),
+    segmented(
+      [
+        ['single', '1つ答える'],
+        ['both', '残り2つを両方答える'],
+      ],
+      v.style,
+      (val) => {
+        v.style = val;
+        saveSettings();
+        syncStyle();
+      },
+    ),
+    h('p', { class: 'muted small' }, '「残り2つを両方答える」：たとえば簡体字が出たら、ピンインと意味を続けて答えます（音声のときは簡体字と意味）。両方正解で○。'),
+  );
+  root.appendChild(styleCard);
+
+  const fromBox = h('div', { class: 'chips' });
+  const drawFrom = () => {
+    fromBox.innerHTML = '';
+    for (const f of BOTH_FROM) {
+      const on = v.bothFrom.includes(f);
+      fromBox.appendChild(
+        h(
+          'button',
+          {
+            class: 'chip' + (on ? ' on' : ''),
+            type: 'button',
+            'aria-pressed': on ? 'true' : 'false',
+            onclick: () => {
+              v.bothFrom = on ? v.bothFrom.filter((x) => x !== f) : [...v.bothFrom, f];
+              saveSettings();
+              drawFrom();
+            },
+          },
+          `${FIELD_LABEL[f]} → ${BOTH_TARGETS[f].map((t) => FIELD_LABEL[t]).join('＋')}`,
+        ),
+      );
+    }
+  };
+  drawFrom();
+  const fromCard = h('section', { class: 'card' }, h('h3', null, '問題に出すもの'), h('p', { class: 'muted small' }, '複数選ぶと毎問ランダムに変わります。'), fromBox);
+  root.appendChild(fromCard);
 
   const dirBox = h('div', { class: 'dir-grid' });
   const draw = () => {
@@ -157,8 +237,7 @@ function renderVocabTab(root) {
     }
   };
   draw();
-  root.appendChild(
-    h(
+  const dirCard = h(
       'section',
       { class: 'card' },
       h('h3', null, '出題方向（問題 → 答え）'),
@@ -194,8 +273,13 @@ function renderVocabTab(root) {
           'クリア',
         ),
       ),
-    ),
   );
+  root.appendChild(dirCard);
+  const syncStyle = () => {
+    fromCard.hidden = v.style !== 'both';
+    dirCard.hidden = v.style === 'both';
+  };
+  syncStyle();
   root.appendChild(
     h(
       'section',
@@ -221,7 +305,8 @@ function renderVocabTab(root) {
         class: 'btn-primary btn-start',
         type: 'button',
         onclick: () => {
-          if (!v.dirs.length) return toast('出題方向を1つ以上選んでください。');
+          if (v.style === 'both' && !v.bothFrom.length) return toast('問題に出すものを1つ以上選んでください。');
+          if (v.style !== 'both' && !v.dirs.length) return toast('出題方向を1つ以上選んでください。');
           startQuiz('vocab', vocabConfig());
         },
       },
@@ -230,5 +315,5 @@ function renderVocabTab(root) {
   );
 }
 function vocabConfig() {
-  return { lessons: settings.lessons.slice(), count: settings.count, weakOnly: settings.weakOnly, testListOnly: settings.vocab.testListOnly, dirs: settings.vocab.dirs.slice(), answerMode: settings.vocab.answerMode };
+  return { lessons: settings.lessons.slice(), count: settings.count, weakOnly: settings.weakOnly, testListOnly: settings.vocab.testListOnly, dirs: settings.vocab.dirs.slice(), answerMode: settings.vocab.answerMode, style: settings.vocab.style, bothFrom: settings.vocab.bothFrom.slice() };
 }

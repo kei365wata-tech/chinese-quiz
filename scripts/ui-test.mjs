@@ -175,6 +175,27 @@ async function runDevice(browser, devName, scheme = 'light') {
     await p.locator('.quiz-top .btn-ghost').click();
   } else fail('結果画面まで到達しない');
 
+  // 単語：残り2つを両方答える
+  await p.click('.tabbar button[data-tab=vocab]');
+  await p.click('.seg-btn:has-text("残り2つを両方答える")');
+  await layoutCheck(p, '単語タブ（両方答える）');
+  await p.click('.btn-start');
+  await p.waitForSelector('.step-head');
+  await p.locator('.choice').first().click();
+  await p.waitForTimeout(300);
+  if (await p.locator('.choice.correct, .choice.wrong').count()) fail('両方答える: 1つ目で正誤が出てしまう');
+  if (!(await p.locator('.step-done').count())) fail('両方答える: 1つ目の答えが表示されない');
+  await shot(p, dev, 'quiz-vocab-both-step2');
+  await p.locator('.choice').first().click();
+  await p.waitForTimeout(700);
+  if (await p.locator('.feedback').count() && (await p.locator('.step-res').count()) === 2) ok(`両方答える: 2段階で解答 → ${(await p.locator('.fb-head').innerText()).trim()}`);
+  else fail('両方答える: 2段階目のあとに答え合わせが出ない');
+  await layoutCheck(p, '両方答える 解答後');
+  await shot(p, dev, 'quiz-vocab-both-a');
+  await quitQuiz(p);
+  await p.click('.tabbar button[data-tab=vocab]');
+  await p.click('.seg-btn:has-text("1つ答える")');
+
   // リスニング L1〜L7
   await p.click('.tabbar button[data-tab=listening]');
   for (let i = 0; i < 7; i++) {

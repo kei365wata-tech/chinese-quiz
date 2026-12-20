@@ -50,6 +50,13 @@ function reshuffleQuestion(q) {
     c.answer = c.choices.indexOf(correct);
   }
   if (c.type === 'order') c.shuffled = shuffle(c.tokens.map((_, i) => i));
+  if (Array.isArray(c.steps)) {
+    for (const st of c.steps) {
+      const correct = st.choices[st.answer];
+      st.choices = shuffle(st.choices);
+      st.answer = st.choices.indexOf(correct);
+    }
+  }
   return c;
 }
 
@@ -96,7 +103,7 @@ const Quiz = {
   },
   start(sess) {
     TTS.stop();
-    this.s = { ...sess, index: 0, answers: [], done: false, revealed: false, orderPlaced: [], startedAt: Date.now() };
+    this.s = { ...sess, index: 0, answers: [], done: false, revealed: false, orderPlaced: [], stepPicks: [], startedAt: Date.now() };
     this.save();
     this.open();
     this.render(true);
@@ -107,6 +114,7 @@ const Quiz = {
     this.s = s;
     if (!Array.isArray(this.s.answers)) this.s.answers = [];
     if (!Array.isArray(this.s.orderPlaced)) this.s.orderPlaced = [];
+    if (!Array.isArray(this.s.stepPicks)) this.s.stepPicks = [];
     this.open();
     if (s.done) this.renderResult();
     else this.render(false);
@@ -166,6 +174,7 @@ const Quiz = {
     if (q.type === 'choice' || q.type === 'judge') this.renderChoices(q, a, body);
     else if (q.type === 'order') this.renderOrder(q, a, body, actions);
     else if (q.type === 'self') this.renderSelf(q, a, body, actions);
+    else if (q.type === 'multi') this.renderMulti(q, a, body);
 
     if (a) {
       body.appendChild(this.renderFeedback(q, a));
@@ -244,40 +253,73 @@ const Quiz = {
     return wrap;
   },
 
-  renderChoices(q, a, body) {
-    const list = h('div', { class: 'choices' + (q.type === 'judge' ? ' judge' : '') });
-    const choices = q.type === 'judge' ? [{ text: '○ 正しい', lang: 'ja' }, { text: '× 誤り', lang: 'ja' }] : q.choices;
-    const correctIdx = q.type === 'judge' ? (q.judgeAnswer ? 0 : 1) : q.answer;
+  // 4択のボタン列。picked＝選んだ番号、showResult＝正誤の色をつける
+  choiceList(choices, correctIdx, picked, showResult, onPick, extraClass = '') {
+    const list = h('div', { class: 'choices' + extraClass });
+    const locked = showResult || picked != null;
     choices.forEach((c, i) => {
       const cls = ['choice', 'lang-' + (c.lang || 'ja')];
-      if (a) {
+      if (showResult) {
         if (i === correctIdx) cls.push('correct');
-        else if (i === a.choice) cls.push('wrong');
-      }
+        else if (i === picked) cls.push('wrong');
+      } else if (i === picked) cls.push('picked');
       const inner = [];
       if (c.lang === 'zh') inner.push(zh(c.text));
       else if (c.lang === 'py') inner.push(py(c.text));
       else inner.push(h('span', null, c.text));
       if (c.sub) inner.push(h('span', { class: 'choice-sub' }, py(c.sub)));
-      if (a && i === correctIdx) inner.unshift(h('span', { class: 'mark', 'aria-label': '正解' }, '◯'));
-      if (a && i === a.choice && i !== correctIdx) inner.unshift(h('span', { class: 'mark', 'aria-label': '不正解' }, '✕'));
-      list.appendChild(
-        h(
-          'button',
-          {
-            class: cls.join(' '),
-            type: 'button',
-            disabled: !!a,
-            onclick: () => {
-              if (this.ans()) return;
-              this.commit({ choice: i, correct: i === correctIdx });
-            },
-          },
-          inner,
-        ),
-      );
+      if (showResult && i === correctIdx) inner.unshift(h('span', { class: 'mark', 'aria-label': '正解' }, '◯'));
+      if (showResult && i === picked && i !== correctIdx) inner.unshift(h('span', { class: 'mark', 'aria-label': '不正解' }, '✕'));
+      list.appendChild(h('button', { class: cls.join(' '), type: 'button', disabled: locked, onclick: () => onPick(i) }, inner));
     });
-    body.appendChild(list);
+    return list;
+  },
+
+  renderChoices(q, a, body) {
+    const choices = q.type === 'judge' ? [{ text: '○ 正しい', lang: 'ja' }, { text: '× 誤り', lang: 'ja' }] : q.choices;
+    const correctIdx = q.type === 'judge' ? (q.judgeAnswer ? 0 : 1) : q.answer;
+    body.appendChild(
+      this.choiceList(choices, correctIdx, a ? a.choice : null, !!a, (i) => {
+        if (this.ans()) return;
+        this.commit({ choice: i, correct: i === correctIdx });
+      }, q.type === 'judge' ? ' judge' : ''),
+    );
+  },
+
+  // 2段階で答える問題（単語「残り2つを両方答える」）。両方答えるまで正誤は出さない
+  renderMulti(q, a, body) {
+    const picks = a ? a.picks : this.s.stepPicks || [];
+    q.steps.forEach((st, k) => {
+      const head = h('div', { class: 'step-head' }, h('span', { class: 'step-no' }, `${k + 1}/${q.steps.length}`), st.title);
+      if (a) {
+        const ok = picks[k] === st.answer;
+        head.appendChild(h('span', { class: 'step-res ' + (ok ? 'ok' : 'ng') }, ok ? '◯' : '✕'));
+        body.append(head, this.choiceList(st.choices, st.answer, picks[k], true, () => {}));
+      } else if (k < picks.length) {
+        // 答えた段：選んだものだけ小さく表示（正誤はまだ出さない）
+        const c = st.choices[picks[k]];
+        body.appendChild(h('div', { class: 'step-done' }, h('span', { class: 'muted small' }, st.title.replace('は？', '')), c.lang === 'zh' ? zh(c.text) : c.lang === 'py' ? py(c.text) : h('span', null, c.text)));
+      } else if (k === picks.length) {
+        body.append(
+          head,
+          this.choiceList(st.choices, st.answer, null, false, (i) => {
+            if (this.ans()) return;
+            const next = [...picks, i];
+            if (next.length < q.steps.length) {
+              this.s.stepPicks = next;
+              this.save();
+              this.render(false);
+              const h2 = this.root().querySelectorAll('.step-head');
+              const last = h2[h2.length - 1];
+              if (last && last.scrollIntoView) last.scrollIntoView({ block: 'start', behavior: 'smooth' });
+              return;
+            }
+            this.s.stepPicks = [];
+            this.commit({ picks: next, correct: q.steps.every((s2, j) => next[j] === s2.answer) });
+          }),
+        );
+      }
+    });
   },
 
   renderOrder(q, a, body, actions) {
@@ -419,6 +461,7 @@ const Quiz = {
     }
     this.s.index++;
     this.s.orderPlaced = [];
+    this.s.stepPicks = [];
     this.s.revealed = false;
     this.save();
     this.render(true);
@@ -455,7 +498,7 @@ const Quiz = {
     return h(
       'section',
       { class: 'feedback ' + (ok ? 'ok' : 'ng'), 'aria-live': 'polite' },
-      h('div', { class: 'fb-head' }, ok ? '正解！' : q.type === 'self' ? 'まだ — 間違いノートに入れました' : '不正解'),
+      h('div', { class: 'fb-head' }, ok ? '正解！' : q.type === 'self' ? 'まだ — 間違いノートに入れました' : q.type === 'multi' ? `不正解（${q.steps.filter((st, j) => a.picks[j] === st.answer).length}/${q.steps.length}）` : '不正解'),
       this.renderDetailLines(q.detail, q.type !== 'self' || !ok),
     );
   },
